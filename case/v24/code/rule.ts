@@ -438,7 +438,11 @@ export function nearGraph(group: Array<Root>) {
   return edge
 }
 
-export function ceiling(roots: Array<Root>, first?: Set<string>) {
+export function ceiling(
+  roots: Array<Root>,
+  first?: Set<string>,
+  second?: Set<string>,
+) {
   const byTemplate = new Map<string, Array<Root>>()
   for (const one of roots) {
     const key = templateOf(one)
@@ -451,18 +455,40 @@ export function ceiling(roots: Array<Root>, first?: Set<string>) {
   for (const [key, group] of byTemplate) {
     const n = group.length
     const edge = nearGraph(group)
-    const seated = (i: number) => (first?.has(group[i].text) ? 0 : 1)
-    const order = [...Array(n).keys()].sort(
-      (a, b) =>
-        seated(a) - seated(b) || edge[a].length - edge[b].length || a - b,
-    )
     const blocked = new Int32Array(n)
     let count = 0
-    for (const k of order) {
-      if (blocked[k]) continue
-      kept.push(group[k])
-      count++
-      for (const other of edge[k]) blocked[other]++
+    if (second) {
+      // Tier 0: pins always keep their form and block all neighbours
+      // before any echo or dealt root is considered.
+      for (let i = 0; i < n; i++) {
+        if (!first?.has(group[i].text)) continue
+        kept.push(group[i])
+        count++
+        blocked[i]++
+        for (const other of edge[i]) blocked[other]++
+      }
+      const tier = (i: number) => (second.has(group[i].text) ? 0 : 1)
+      const order = [...Array(n).keys()].sort(
+        (a, b) => tier(a) - tier(b) || edge[a].length - edge[b].length || a - b,
+      )
+      for (const k of order) {
+        if (blocked[k]) continue
+        kept.push(group[k])
+        count++
+        for (const other of edge[k]) blocked[other]++
+      }
+    } else {
+      const seated = (i: number) => (first?.has(group[i].text) ? 0 : 1)
+      const order = [...Array(n).keys()].sort(
+        (a, b) =>
+          seated(a) - seated(b) || edge[a].length - edge[b].length || a - b,
+      )
+      for (const k of order) {
+        if (blocked[k]) continue
+        kept.push(group[k])
+        count++
+        for (const other of edge[k]) blocked[other]++
+      }
     }
     per.set(key, count)
   }

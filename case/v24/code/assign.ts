@@ -55,7 +55,7 @@ const note = (term: string) => {
   return got
 }
 
-/** Load figures come from the English list. */
+/** Load figures and canonical base vocabulary come from `english.csv`. */
 const load = new Map<string, [number, number]>()
 for (const line of readFileSync(resolve(TERM, 'english.csv'), 'utf-8')
   .split('\n')
@@ -66,32 +66,46 @@ for (const line of readFileSync(resolve(TERM, 'english.csv'), 'utf-8')
   load.set(one, [Number(cut[2] ?? 0) || 0, Number(cut[3] ?? 0) || 0])
 }
 
-for (const line of readFileSync(resolve(OUT, 'choose-seated.csv'), 'utf-8')
-  .split('\n')
-  .slice(1)) {
-  const one = (line.split(',')[0] ?? '').trim().toLowerCase()
-  const got = note(one)
-  if (!got) continue
-  const had = load.get(one)
-  if (had) {
+// When `english.csv` holds the canonical base set (<= 4,096 concepts,
+// aligned 1-to-1 with Code), seat exactly those concepts rather than
+// pulling extra rows from `choose-seated.csv`.
+if (load.size <= 4096) {
+  for (const [one, had] of load) {
+    const got = note(one)
+    if (!got) continue
     got.uses = had[0]
     got.head = had[1]
+  }
+} else {
+  for (const line of readFileSync(resolve(OUT, 'choose-seated.csv'), 'utf-8')
+    .split('\n')
+    .slice(1)) {
+    const one = (line.split(',')[0] ?? '').trim().toLowerCase()
+    const got = note(one)
+    if (!got) continue
+    const had = load.get(one)
+    if (had) {
+      got.uses = had[0]
+      got.head = had[1]
+    }
   }
 }
 
 /**
  * The concepts already promised a short form, which is a fixed list.
  *
- * **READ THE `.txt`, NEVER THE `.csv`.** Both hold the same 648
+ * **READ THE `.txt`, NEVER THE `.csv`.** Both hold the same
  * concepts and only the `.txt` carries the `said as X` column, which
- * the pin loop below reads. Reading the concepts from one file and
- * their intended forms from another is two sources of truth for one
- * decision, and the `.csv` is the half nobody edits.
+ * the pin loop below reads.
  */
 for (const line of readFileSync(resolve(TERM, 'word-short.txt'), 'utf-8')
   .split('\n')
   .slice(1)) {
   const one = (line.trim().split(/\s{2,}/)[0] ?? '').trim().toLowerCase()
+  if (!one) continue
+  if (load.size <= 4096 && !seat.has(one)) {
+    throw new Error(`word-short.txt concept not in english.csv: ${one}`)
+  }
   const got = note(one)
   if (got) got.short = true
 }
@@ -106,6 +120,9 @@ for (const line of readFileSync(resolve(TERM, 'pinned.csv'), 'utf-8')
   const concept = (cut[0] ?? '').trim().toLowerCase()
   const form = (cut[1] ?? '').trim()
   if (concept && form) {
+    if (load.size <= 4096 && !seat.has(concept)) {
+      throw new Error(`pinned.csv concept not in english.csv: ${concept}`)
+    }
     pinned.set(concept, form)
     note(concept)
   }
@@ -208,25 +225,31 @@ if (refused.length) {
  */
 const sound = new Map<string, string>()
 
-try {
-  for (const line of readFileSync(
-    resolve(
-      here,
-      '../../../../../base/export/language/english/cmu-pronunciations.jsonl',
-    ),
-    'utf-8',
-  ).split('\n')) {
-    if (!line.trim()) continue
-    const one = JSON.parse(line) as { term?: string; ipa?: string }
-    const english = (one.term ?? '').trim().toLowerCase()
-    const said = (one.ipa ?? '').trim()
-    // The first pronunciation of a word is the commonest, and a
-    // dictionary lists its variants after it.
-    if (english && said && !sound.has(english)) sound.set(english, said)
+const cmuPaths = [
+  resolve(
+    here,
+    '../../../../../base/export/language/english/cmu-pronunciations.jsonl',
+  ),
+  resolve(
+    here,
+    '../../../../../hold/base-old/export/language/english/cmu-pronunciations.jsonl',
+  ),
+]
+for (const cmuPath of cmuPaths) {
+  try {
+    for (const line of readFileSync(cmuPath, 'utf-8').split('\n')) {
+      if (!line.trim()) continue
+      const one = JSON.parse(line) as { term?: string; ipa?: string }
+      const english = (one.term ?? '').trim().toLowerCase()
+      const said = (one.ipa ?? '').trim()
+      // The first pronunciation of a word is the commonest, and a
+      // dictionary lists its variants after it.
+      if (english && said && !sound.has(english)) sound.set(english, said)
+    }
+    if (sound.size) break
+  } catch {
+    // Try next fallback path.
   }
-} catch {
-  // Optional: without it every root is dealt, which is worse and
-  // still correct.
 }
 
 /** The smaller curated list still wins where it disagrees. */
@@ -277,7 +300,8 @@ for (const [concept] of seat) {
 
 const roots: Array<string> = ceiling(
   everyRoot(),
-  new Set([...pinned.values(), ...wantEcho]),
+  new Set(pinned.values()),
+  wantEcho,
 ).kept.map(one => one.text)
 
 const taken = new Set(pinned.values())
@@ -384,10 +408,11 @@ const dealt: Array<string> = []
 const echoedAs = new Set<string>()
 
 // Echoes first, so a dealt root is never spent on a concept that
-// could have kept the sound of its own word.
+// could have kept the sound of its own word. Short-listed concepts
+// only accept echoes of four sounds or fewer.
 for (const one of order) {
   const form = echoFor(one.term)
-  if (!form) continue
+  if (!form || (one.short && form.length > 4)) continue
   gave.set(one.term, form)
   canEcho.delete(form)
   echoedAs.add(one.term)

@@ -29,7 +29,7 @@ import { dirname, resolve } from 'path'
 import { fileURLToPath } from 'url'
 import { parse } from 'csv-parse/sync'
 
-import { everyRoot } from './rule'
+import { everyRoot, nearGraph, templateOf, type Root } from './rule'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const TERM = resolve(here, '../base/term')
@@ -97,10 +97,39 @@ const longer = shortWant.filter(one => (got.get(one)?.form.length ?? 0) > 4)
  *
  * Matching the pin is not the same as the pin being possible.
  */
-const legal = new Set(everyRoot().map(one => one.text))
+const allRoots = everyRoot()
+const legal = new Set(allRoots.map(one => one.text))
 const illegal: Array<[string, string]> = []
 for (const [concept, has] of got) {
   if (!legal.has(has.form)) illegal.push([concept, has.form])
+}
+
+// Check pairwise articulatory distance across all seated forms in form.csv.
+const seatedForms = new Map<string, string>()
+for (const [concept, has] of got) seatedForms.set(has.form, concept)
+const byTemplate = new Map<string, Array<Root>>()
+for (const one of allRoots) {
+  if (!seatedForms.has(one.text)) continue
+  const key = templateOf(one)
+  const list = byTemplate.get(key) ?? []
+  list.push(one)
+  byTemplate.set(key, list)
+}
+const nearPinPairs: Array<[string, string, string, string]> = []
+const nearOtherPairs: Array<[string, string, string, string]> = []
+for (const group of byTemplate.values()) {
+  const edge = nearGraph(group)
+  for (let i = 0; i < group.length; i++) {
+    for (const j of edge[i]) {
+      if (j <= i) continue
+      const fa = group[i].text
+      const fb = group[j].text
+      const ca = seatedForms.get(fa) ?? ''
+      const cb = seatedForms.get(fb) ?? ''
+      if (want.has(ca) && want.has(cb)) nearPinPairs.push([ca, fa, cb, fb])
+      else nearOtherPairs.push([ca, fa, cb, fb])
+    }
+  }
 }
 
 /**
@@ -159,6 +188,15 @@ process.stdout.write(
           .map(([form, who]) => `    ${form.padEnd(20)}${who.join(' and ')}\n`)
           .join('')}`
       : '\n') +
+    `  DISTANCE-1 OTHER  ${nearOtherPairs.length}` +
+    (nearOtherPairs.length
+      ? `\n${nearOtherPairs
+          .slice(0, 20)
+          .map(([a, fa, b, fb]) => `    ${a} (${fa})  ~  ${b} (${fb})\n`)
+          .join('')}`
+      : '\n') +
+    `  DISTANCE-1 PINS   ${nearPinPairs.length}\n` +
+    `  TOTAL SEATED      ${got.size.toLocaleString()}\n` +
     `\n` +
     `  pinned           ${want.size}\n` +
     `  held exactly     ${held}\n` +

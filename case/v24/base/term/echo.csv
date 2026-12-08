@@ -1,6 +1,5 @@
 english,ipa,form,shape,state,uses,head
 sound,saʊnd,saund,CDCC,free,192,153
-light,laɪt,lait,CDC,free,199,68
 cloth,klɔːθ,kloc,CCVC,free,61,51
 land,lænd,land,CVCC,free,64,43
 sign,saɪn,sain,CDC,free,52,40
@@ -14,6 +13,7 @@ base,beɪs,bes,CVC,free,27,24
 wind,wɪnd,wind,CVCC,free,32,17
 tube,tuːb,tub,CVC,free,28,15
 gas,ɡæs,gas,CVC,free,22,15
+sheet,ʃiːt,xit,CVC,free,18,16
 foot,fʊt,fut,CVC,free,30,12
 bright,bɹaɪt,brait,CCDC,free,28,11
 dog,dɔːɡ,dog,CVC,free,19,12
@@ -95,8 +95,6 @@ thumb,θʌm,cam,CVC,free,0,0
 wedge,wɛdʒ,wedj,CVCC,free,0,0
 wheat,wiːt,wit,CVC,free,0,0
 wound,wuːnd,wund,CVCC,free,0,0
-song,sɔːŋ,soq,CVC,free,0,0
-speech,spiːtʃ,spitx,CCVCC,free,0,0
 back,bæk,bak,CVC,crowded,151,104
 space,speɪs,spes,CCVC,crowded,87,73
 food,fuːd,fud,CVC,crowded,97,64
@@ -214,6 +212,7 @@ valve,vælv,valv,CVCC,crowded,0,0
 vine,vaɪn,vain,CDC,crowded,0,0
 zinc,zɪŋk,ziqk,CVCC,crowded,0,0
 tool,tuːl,tul,CVC,held by tool,121,110
+light,laɪt,lait,CDC,held by light_weight,199,68
 path,pæθ,pac,CVC,held by path,75,67
 lead,lɛd,led,CVC,held by threshold,56,43
 room,ɹuːm,rum,CVC,held by realm,46,43
@@ -224,7 +223,6 @@ face,feɪs,fes,CVC,held by face,35,21
 bone,boʊn,bon,CVC,held by exit,26,20
 seed,siːd,sid,CVC,held by seed,34,18
 bed,bɛd,bed,CVC,held by separate,36,15
-sheet,ʃiːt,xit,CVC,held by computation,18,16
 rock,ɹɑːk,rak,CVC,held by rock,25,14
 sun,sʌn,san,CVC,held by sun,59,4
 wave,weɪv,wev,CVC,held by wave,25,11
@@ -233,7 +231,7 @@ tone,toʊn,ton,CVC,held by contain,15,13
 pot,pɑːt,pat,CVC,held by passive,14,13
 wood,wʊd,wud,CVC,held by would,34,7
 wall,wɔːl,wol,CVC,held by we,17,10
-rain,ɹeɪn,ren,CVC,held by relation,12,7
+rain,ɹeɪn,ren,CVC,held by relate,12,7
 bread,bɹɛd,bred,CCVC,held by braid,14,6
 map,mæp,map,CVC,held by map,13,6
 shop,ʃɑːp,xap,CVC,held by chip,9,6
