@@ -23,15 +23,15 @@ word here reads back as exactly one root or compound.
 > 同謂之玄。
 > 玄之又玄，眾妙之門。
 
-zetx teCi taqa riz Cik taqa.
-zetx nami nama riz Cik nama.
-riznama sama zife xuma gije xoza.
-havnama nezga zife con ciqa.
-dape Cik riz bipi, jike visi hint wonda.
-Cik bipi, jike visi hint daja.
-kim noca komi frame sem plesa gije havi kor nama.
+miz mazi taqa zig Cik taqa.
+miz nami nama zig Cik nama.
+zignama sama vife xuma hije dosa.
+havnama mama vife con ciqa.
+debe Cik zig Caki, fibe visi hint wonda.
+Cik Caki, fibe visi hint daja.
+kim noca komi frame sem plesa hije havi kor nama.
 kugi con noca rama.
-rama zife rama geta zife con wonda.
+rama vife rama geta vife con wonda.
 
 ### 2
 
@@ -55,23 +55,23 @@ rama zife rama geta zife con wonda.
 > 功成而弗居。
 > 夫唯弗居，是以不去。
 
-con miza nomi wuga wugo,
-dape seqkca kesi.
+con leza nomi xofa xofo,
+debe twola kesi.
 con nomi tava tavo,
-dape riz tava kesi.
-dape kesa gije rizkesa meki temkora,
-harda gije fiba formi temkora,
-loqa gije xorta gimi temkora,
-piba gije nifa lini jike temkora,
-kupa gije voza riti temkora,
-kega gije goka sixi temkora.
-dape lud xeza mexi goqa zife rizmexa,
-mexi moma zife riz teCi,
-con ciqa rezi gije hina riz jaipi,
-meki gije riz havi,
-mexi gije riz lini,
-goqa bajo gije riz baCi pize hina.
-jat frame riz baCi, dape hina riz saCi.
+debe zig tava kesi.
+debe kesa hije zigzkesa meki zegzkora,
+harda hije fiba formi zegzkora,
+loqa hije xorta gimi zegzkora,
+wena hije xesa lini fibe zegzkora,
+kupa hije voza yiji zegzkora,
+kega hije goka neji zegzkora.
+debe yot weja foti goqa vife zigfota,
+foti toqa vife zig mazi,
+con ciqa rezi hije hina zig dauqi,
+meki hije zig havi,
+foti hije zig lini,
+goqa dizo hije zig saisi yibe hina.
+raz frame zig saisi, debe hina zig caqi.
 
 ### 3
 
@@ -91,21 +91,21 @@ jat frame riz baCi, dape hina riz saCi.
 > 為無為，
 > 則無不治。
 
-riz jari gej xeza,
-meki saja riz nazi.
-riz xidi hard gemi ciqa,
-meki saja riz Cikti.
-riz wexi zetx bipi ciqa,
-meki saj xeCa riz meso.
-dape lud xeza ruli,
-xuni Ceft xeCa,
-fimi Ceft xofta,
-bupi Ceft wula,
-stroqi Ceft geca.
-Cik meki saja riz nomi gije riz bipi,
-meki send xeza riz daCi mexi.
-mexi rizmexa,
-xene kimo, riz med ciqa riz rulo.
+zig jari zib weja,
+meki laza zig jovi.
+zig jabi hard gemi ciqa,
+meki laza zig laizi.
+zig nafi miz Caki ciqa,
+meki laz tida zig meso.
+debe yot weja ruli,
+xuni Ceft tida,
+fimi Ceft woiqa,
+hoCi Ceft wula,
+stroqi Ceft taza.
+Cik meki laza zig nomi hije zig Caki,
+meki raun weja zig godji foti.
+foti zigfota,
+pixe kimo, zig med ciqa zig rulo.
 
 ### 4
 
@@ -121,15 +121,15 @@ xene kimo, riz med ciqa riz rulo.
 > 象帝之先。
 
 taqa xuno,
-gije yuzi hina gije hina riz hep fimo.
-hifo, semo frame goCa zife con ciqa.
-maugi hint nesta,
-lusi hint huna,
-safti hint laita,
-riti hint yidja.
-rixo, sem kesi frame ciqa.
-musa riz nomi hina kika zife wecxeza,
-hina mor dep kesi frame gada.
+hije yuzi hina hije hina zig peC fimo.
+gego, semo frame xuca vife con ciqa.
+noipi hint xauga,
+lusi hint xaima,
+safti hint Cova,
+yiji hint taiCa.
+dexo, sem kesi frame ciqa.
+musa zig nomi hina kika vife wecweja,
+hina mor faC kesi frame gada.
 
 ### 5
 
@@ -143,15 +143,15 @@ hina mor dep kesi frame gada.
 > 多言數窮，
 > 不如守中。
 
-xuma gije xoza riz jaCo,
-hodi con ciqa yaum doga.
-lud xeza riz jaCo,
-hodi saja yaum doga.
-doz pesa pize moda zife xuma gije xoza semo frame vuzga?
-xuno gije riz yiqki,
-muvi gije mor tin komi.
-vet teCi gije nen neqi,
-weg mor tavo frame hodi moda.
+xuma hije dosa zig bexo,
+hodi con ciqa dazb doga.
+yot weja zig bexo,
+hodi laza dazb doga.
+hon pesa yibe moda vife xuma hije dosa semo frame tega?
+xuno hije zig gaizi,
+muvi hije mor tin komi.
+gin mazi hije nen neqi,
+zar mor tavo frame hodi moda.
 
 ### 6
 
@@ -159,9 +159,9 @@ weg mor tavo frame hodi moda.
 > 玄牝之門，是謂天地根。
 > 綿綿若存，用之不勤。
 
-jauc jaqa riz baiCi, kugi kima ram fema.
-geta zife ram fema, kugi kima goCa zife xuma gije xoza.
-sem koz kesi frame creda, yuzi hina gije hina riz cuso.
+daux jaqa zig hiCi, kugi kima ram fema.
+geta vife ram fema, kugi kima xuca vife xuma hije dosa.
+sem koz kesi frame creda, yuzi hina hije hina zig caimo.
 
 ### 7
 
@@ -176,16 +176,16 @@ sem koz kesi frame creda, yuzi hina gije hina riz cuso.
 > 非以其無私邪？
 > 故能成其私。
 
-xuma loqo gije xoza lasto.
-kaza zife xuma gije xoza zetx loqo gije lasto,
-hina frame Ceft riz Corni jike sefa,
-dape Cefa zetx loq Corni.
-dape lud xeza gok kuCi Ceft vasa
-gije Ceft vasa kego,
-tin kuCi Ceft vasa
-gije Ceft vasa kesi.
-doz riz frame Ceft riz havi sefa?
-dape Cefa zetx pizgi Ceft sefa.
+xuma loqo hije dosa lasto.
+kaza vife xuma hije dosa miz loqo hije lasto,
+hina frame Ceft zig Corni fibe sefa,
+debe Cefa miz loq Corni.
+debe yot weja gok jiki Ceft vasa
+hije Ceft vasa kego,
+tin jiki Ceft vasa
+hije Ceft vasa kesi.
+hon zig frame Ceft zig havi sefa?
+debe Cefa miz paumi Ceft sefa.
 
 ### 8
 
@@ -203,19 +203,19 @@ dape Cefa zetx pizgi Ceft sefa.
 > 夫唯不爭，
 > 故無尤。
 
-hiC tava semo frame wota.
-wota tav raCi con ciqa gije rixo,
-baCi pize con xeza heti plesa,
-dape hina loso jike taqa.
-baCi tav pize graunda,
-xeCa tav pize hifa,
-gevi tav pize jaCa,
-teCi tav pize toca,
-ruli tav pize dora,
-goqi tav pize geja,
-muvi tav pize kala.
-jat frame riz nazi,
-dape riz maja kesi.
+hix tava semo frame wota.
+wota tav koji con ciqa hije dexo,
+saisi yibe con weja heti plesa,
+debe hina loso fibe taqa.
+saisi tav yibe graunda,
+tida tav yibe gega,
+gevi tav yibe bexa,
+mazi tav yibe toca,
+ruli tav yibe dora,
+goqi tav yibe ziba,
+muvi tav yibe kala.
+raz frame zig jovi,
+debe zig piza kesi.
 
 ### 9
 
@@ -225,11 +225,11 @@ dape riz maja kesi.
 > 富貴而驕，自遺其咎。
 > 功遂身退，天之道。
 
-hodi gije fimi hina, weg mor tavo frame sopi hina.
-biti gije nesti hina, riz zetx Cik hoqi hina.
-guma gije xluza fimi vetxa, riz med xeza zetx hoqi hina.
-cendo gije pibo gije gozo, sefa pekti hint maja.
-goqa bajo gije vasa gok saCi, kima taqa zife xuma.
+hodi hije fimi hina, zar mor tavo frame sopi hina.
+biti hije xaugi hina, zig miz Cik pugi hina.
+guma hije jaca fimi dauma, zig med weja miz pugi hina.
+wizo hije weno hije siCo, sefa yaumi hint piza.
+goqa dizo hije vasa gok caqi, kima taqa vife xuma.
 
 ### 10
 
@@ -251,23 +251,23 @@ goqa bajo gije vasa gok saCi, kima taqa zife xuma.
 > 長而不宰，
 > 是謂玄德 。
 
-Coli vasa gije sola gije hodi meda,
-doz zetx riz pari?
-hazi ruca gije doCi safta,
-doz zetx semo frame pupa?
-bigdi gije glini ram yija,
-doz zetx riz havi jaspa?
-lavi saja gije ruli landa,
-doz zetx riz nomi?
-xum geta poni gije losi,
-doz zetx femo?
-maro gije doCi boq pima,
-doz zetx riz mexi?
-meki hina gije fidi hina,
-meki gije riz havi,
-mexi gije riz lini,
-viCi gije riz ruli,
-kugi kima ram faiqka.
+sumi vasa hije sola hije hodi meda,
+hon miz zig pari?
+poxi ruca hije nuxi safta,
+hon miz semo frame pupa?
+maifi hije glini ram xefa,
+hon miz zig havi feza?
+lavi laza hije ruli landa,
+hon miz zig nomi?
+xum geta poni hije losi,
+hon miz femo?
+maro hije nuxi boq xima,
+hon miz zig foti?
+meki hina hije galki hina,
+meki hije zig havi,
+foti hije zig lini,
+peqi hije zig ruli,
+kugi kima ram kwuba.
 
 ### 11
 
@@ -280,14 +280,14 @@ kugi kima ram faiqka.
 > 故有之以為利，
 > 無之以為用。
 
-demvop hifta rofi med lita,
-pize hint rizkesa, yuza zife mula kesi.
-gimi laiza jike meki woza,
-pize hint rizkesa, yuza zife woza kesi.
-xefi caiga gije yaita jike meki vora,
-pize hint rizkesa, yuza zife vora kesi.
-dape kesa gevi gama,
-rizkesa gevi yuza.
+demvop Carna kidi med jiska,
+yibe hint zigzkesa, yuza vife maima kesi.
+gimi wumpa fibe meki foCa,
+yibe hint zigzkesa, yuza vife foCa kesi.
+roxi voiba hije lauCa fibe meki maqa,
+yibe hint zigzkesa, yuza vife maqa kesi.
+debe kesa gevi gama,
+zigzkesa gevi yuza.
 
 ### 12
 
@@ -299,13 +299,13 @@ rizkesa gevi yuza.
 > 是以聖人為腹不為目，
 > 故去彼取此。
 
-ten foka meki xez haqa lauqo,
-ten kupa meki xez nuCa defo,
-ten testa meki xez muca xaiqo,
-zuci gije hanti meki xez xeCa vitxo,
-hard gemi ciqa meki xez yeqa raqo.
-dape lud xeza goqi jike xofta gije riz jike haqa,
-dape pekti Cata gije vogi kima.
+ten foka meki wej haqa malpo,
+ten kupa meki wej xuqa treto,
+ten testa meki wej muca voiqo,
+dozi hije hanti meki wej tida haifo,
+hard gemi ciqa meki wej Ciga raqo.
+debe yot weja goqi fibe woiqa hije zig fibe haqa,
+debe yaumi Cata hije vogi kima.
 
 ### 13
 
@@ -323,19 +323,19 @@ dape pekti Cata gije vogi kima.
 > 愛以身為天下，
 > 若可託天下。
 
-paiba gije puqa semo frame fiCa,
-xidi big laCa semo frame vasa.
-weca jiti paiba gije puqa semo frame fiCa?
-paiba nifo.
+paiba hije toja semo frame fiCa,
+jabi big xoqa semo frame vasa.
+weca zevi paiba hije toja semo frame fiCa?
+paiba xeso.
 gemi hina semo frame fiCa, lomi hina semo frame fiCa,
-kugi kima paiba gije puqa semo frame fiCa.
-weca jiti xidi big laCa semo frame vasa?
-musa havi big laCa frame musa havi vasa.
-xene musa riz havi vasa, musa havi wec laCa?
-dape xidi miza semo frame vasa,
-xene kimo, zetx gevi miza jike hina.
-lavi miza semo frame vasa,
-xene kimo, zetx trasti miza jike hina.
+kugi kima paiba hije toja semo frame fiCa.
+weca zevi jabi big xoqa semo frame vasa?
+musa havi big xoqa frame musa havi vasa.
+pixe musa zig havi vasa, musa havi wec xoqa?
+debe jabi leza semo frame vasa,
+pixe kimo, miz gevi leza fibe hina.
+lavi leza semo frame vasa,
+pixe kimo, miz trasti leza fibe hina.
 
 ### 14
 
@@ -351,17 +351,17 @@ xene kimo, zetx trasti miza jike hina.
 > 執今之道以御今之有，能知古始，
 > 是謂道紀。
 
-luki pize hina gije riz visi, kugi hina wupa.
-xofi jike hina gije riz boji, kugi hina cina.
-graspi hina gije riz gemi, kugi hina smola.
-kim dema riz zetx nuqi jike neqa, dape mimi gije medo.
-hint niqa riz maro, hint yisa riz ramo,
-koz kozo gije riz zetx nami, gok saCi jike rizciqa,
-kugi kima gima zife rizgima, forma zife rizciqa,
-kugi kima frima gije muba.
-Cupi hina gije riz visi hint heda, sixi hina gije riz visi hint goka.
-hodi taqa zife xoma jike gaCi kesa zife xoma, zetx nomi men sama,
-kugi kima creda zife taqa.
+luki yibe hina hije zig visi, kugi hina yaxa.
+yafi fibe hina hije zig mugi, kugi hina cina.
+graspi hina hije zig gemi, kugi hina smola.
+kim dema zig miz xogi fibe neqa, debe mimi hije medo.
+hint cema zig maro, hint geba zig ramo,
+koz kozo hije zig miz nami, gok caqi fibe zigciqa,
+kugi kima gima vife zigima, forma vife zigciqa,
+kugi kima xluza hije kruCa.
+loni hina hije zig visi hint zova, neji hina hije zig visi hint goka.
+hodi taqa vife xoma fibe noji kesa vife xoma, miz nomi cez sama,
+kugi kima creda vife taqa.
 
 ### 15
 
@@ -380,20 +380,20 @@ kugi kima creda zife taqa.
 > 保此道不欲盈。
 > 夫唯不盈，故能蔽而新成。
 
-men tav mexi taqa xeza, smol wondo,
-ram doCo, hifo gije riz zetx nomo.
-jat frame riz zetx nomo, dape fosi gima jike hina.
-yojo, semo frame kasi pikta pize nifka.
+cez tav foti taqa weja, smol wondo,
+ram nuxo, gego hije zig miz nomo.
+raz frame zig miz nomo, debe fosi gima fibe hina.
+raimo, semo frame kasi vanta yibe gaixa.
 yuCo, semo frame fiCi boq paiga.
-nitxo, semo frame gesta.
-luso, semo frame diqka nen xeqki.
-pleno, semo frame giC woda.
-pono, semo frame jauca.
+yaizo, semo frame gesta.
+luso, semo frame nauma nen vafki.
+pleno, semo frame kund woda.
+pono, semo frame dauxa.
 nibo, semo frame xag wota.
-wecxeza zetx rixi xaga jike yoj ximo?
-wecxeza zetx muvi reqa jike yoj Corno?
-hoqi kim taqa gije riz bipi fimi.
-jat frame riz fimi, dape zetx sulo gije giq bajo.
+wecweja miz dexi xaga fibe raim pemo?
+wecweja miz muvi reqa fibe raim Corno?
+pugi kim taqa hije zig Caki fimi.
+raz frame zig fimi, debe miz bofo hije nex dizo.
 
 ### 16
 
@@ -414,22 +414,22 @@ jat frame riz fimi, dape zetx sulo gije giq bajo.
 > 道乃久，
 > 沒身不殆。
 
-doCi hiC xuna. hoqi hif rixa.
-con ciqa gez rezi,
+nuxi hix xuna. pugi geg dexa.
+con ciqa zob rezi,
 musa wime kima visi xuva.
-ciqa vet veto, tema gok saCi jike hint goCa,
-kugi gok saCi jike goCa rixa,
-kugi kima xuva jike vita.
-kugi xuva jike vita Cika,
+ciqa gin gino, zega gok caqi fibe hint xuca,
+kugi gok caqi fibe xuca dexa,
+kugi kima xuva fibe vita.
+kugi xuva fibe vita Cika,
 kugi nomi Cika mara.
-riz nomi Cika gije vitx mexi, vato.
-nomi Cika gije hodo.
-hodo gije dape cogo,
-cogo gije dape zikto,
-zikto gije dape xumo,
-xumo gije dape taqo,
-taqo gije dape lasto,
-lomi vasa gije riz visko.
+zig nomi Cika hije haif foti, vato.
+nomi Cika hije hodo.
+hodo hije debe fuzo,
+fuzo hije debe cigo,
+cigo hije debe xumo,
+xumo hije debe taqo,
+taqo hije debe lasto,
+lomi vasa hije zig zadjo.
 
 ### 17
 
@@ -442,14 +442,14 @@ lomi vasa gije riz visko.
 > 功成事遂，
 > 百姓皆謂我自然。
 
-hiC pib raca, nif xeza nomi hina kesi.
-gena, Cefa loso gije dosi hina.
+hix wen raca, xes weja nomi hina kesi.
+gena, Cefa loso hije poCi hina.
 gena, Cefa fiCi hina.
-gena, Cefa voifi hina.
-trasta riz fizo, gije riztrasta kesi.
-yojo, hina xidi ceva,
-goqa bajo gije ciqa kreco,
-con saja teCi wola sefCaso.
+gena, Cefa cogdi hina.
+trasta zig dezo, hije zigtrasta kesi.
+raimo, hina jabi yeba,
+goqa dizo hije ciqa wifo,
+con laza mazi wola sefdago.
 
 ### 18
 
@@ -458,10 +458,10 @@ con saja teCi wola sefCaso.
 > 六親不和有孝慈，
 > 國家昏亂有忠臣。
 
-big taqa zori, gije jaCa gije poba kesi.
-senda tin komi, gije big ceta kesi.
-kon xauCa riz rito, gije kik lava gije sas lava kesi.
-landa ramo gije meso, gije toc sliga kesi.
+big taqa zori, hije bexa hije yiqa kesi.
+rauna tin komi, hije big ceta kesi.
+kon Caikta zig yijo, hije kik lava hije sas lava kesi.
+landa ramo hije meso, hije toc cisa kesi.
 
 ### 19
 
@@ -473,13 +473,13 @@ landa ramo gije meso, gije toc sliga kesi.
 > 見素抱樸，
 > 少私寡欲。
 
-xefi luda gije drapi senda, saja gami yemp kala.
-xefi jaCa gije drapi poba, saja gok saCi jike kik lava gije sas lava.
-xefi yega gije drapi gama, cifa riz kesi.
-kim dema, hodi hina ceva gije riz fizo,
-dape meki hina havi plesa:
-visi plena gije hodi giC woda,
-smol sefa gije jec bipa.
+roxi yota hije drapi rauna, laza gami yemp kala.
+roxi bexa hije drapi yiqa, laza gok caqi fibe kik lava hije sas lava.
+roxi soza hije drapi gama, kefa zig kesi.
+kim dema, hodi hina yeba hije zig dezo,
+debe meki hina havi plesa:
+visi plena hije hodi kund woda,
+smol sefa hije kij Caka.
 
 ### 20
 
@@ -505,27 +505,27 @@ smol sefa gije jec bipa.
 > 我獨異於人，
 > 而貴求食於母。
 
-xefi zata gije riz paCa kesi.
-yasa gije noqa, pari frame temkora wecnato?
-tava gije vata, pari frame temkora wecnato?
-xeza fiCi ciqa, doz riz zetx riz fiCi?
-wido gije hina riz hep neqi.
-con xeza mar maro,
-semo frame keci big fista,
-semo frame liqki spriq gendja.
-musa jat rixo gije riz hep wexi,
-semo frame pupa riz hep lindi,
-drift drifto gije semo frame riz havi saCi hom plesa.
-con xeza havi mora,
-gije musa jat semo frame lomi ciqa.
-musa havi ful xeCa. dal dalo.
-damp xeza mar maro, musa jat ram ramo.
-damp xeza nest nesto, musa jat frim frimo.
-rixo gije semo frame ram toza,
-xuso gije semo frame riz havi sop plesa.
-con xeza havi yuza, musa jat hardo gije nifo.
-musa jat koro frame xeza,
-gije musa xidi keci frame nezga.
+roxi higa hije zig Cufa kesi.
+yasa hije noqa, pari frame zegzkora wecnato?
+tava hije vata, pari frame zegzkora wecnato?
+weja fiCi ciqa, hon zig miz zig fiCi?
+wido hije hina zig peC neqi.
+con weja mar maro,
+semo frame foki big fista,
+semo frame woisi spriq kwoxa.
+musa raz dexo hije zig peC nafi,
+semo frame pupa zig peC kaixi,
+drift drifto hije semo frame zig havi caqi hom plesa.
+con weja havi mora,
+hije musa raz semo frame lomi ciqa.
+musa havi ful tida. dal dalo.
+kofk weja mar maro, musa raz ram ramo.
+kofk weja xaug xaugo, musa raz xluz xluzo.
+dexo hije semo frame ram coba,
+xuso hije semo frame zig havi sop plesa.
+con weja havi yuza, musa raz hardo hije xeso.
+musa raz koro frame weja,
+hije musa jabi foki frame mama.
 
 ### 21
 
@@ -544,19 +544,19 @@ gije musa xidi keci frame nezga.
 > 吾何以知眾甫之然哉？
 > 以此。
 
-gima zife big faiqka,
-jat sixi taqa.
-taqa pize ciqa,
-jat mubo gije jat frimo.
-frimo gije mubo, gije forma kesi pize hint moda.
-mubo gije frimo, gije ciqa kesi pize hint moda.
-hifo gije ramo,
-gije bixa kesi pize hint moda.
-hint bixa pem toco, gije trasta kesi pize hint moda.
-frame men kala jike xoma,
-hint nama riz saCi,
-jike visi con sama.
-musa nomi con sama Caso wime weca?
+gima vife big kwuba,
+raz neji taqa.
+taqa yibe ciqa,
+raz kruCo hije raz xluzo.
+xluzo hije kruCo, hije forma kesi yibe hint moda.
+kruCo hije xluzo, hije ciqa kesi yibe hint moda.
+gego hije ramo,
+hije Ceda kesi yibe hint moda.
+hint Ceda cit toco, hije trasta kesi yibe hint moda.
+frame cez kala fibe xoma,
+hint nama zig caqi,
+fibe visi con sama.
+musa nomi con sama dago wime weca?
 wime kima.
 
 ### 22
@@ -579,23 +579,23 @@ wime kima.
 > 豈虛言哉！
 > 誠全而歸之。
 
-xene zufko, holo.
-xene Corgo, yaCo.
-xene kaino, falo.
-xene zapo, giqo.
-xene jeco, gemi.
-xene veto, losto.
-dape lud xeza hodi meda,
-gije mada zife miza.
-riz wexi sefa, dape maro.
-riz dosi sefa, dape woqi.
-riz pobi sefa, dape havi goqa.
-riz nagi sefa, dape lasti.
-jat frame riz nazi,
-dape riz med xeza pize miza zetx nazi wime hina.
-men xeza sut teCi ciqa, xene zufko holo,
-doz xun cevo?
-toc holo gije gok saCi jike hina.
+pixe laCo, holo.
+pixe krivo, gofo.
+pixe xauso, falo.
+pixe zapo, nexo.
+pixe kijo, gemi.
+pixe gino, miCo.
+debe yot weja hodi meda,
+hije mada vife leza.
+zig nafi sefa, debe maro.
+zig poCi sefa, debe hadi.
+zig yiqi sefa, debe havi goqa.
+zig plini sefa, debe lasti.
+raz frame zig jovi,
+debe zig med weja yibe leza miz jovi wime hina.
+cez weja sut mazi ciqa, pixe laCo holo,
+hon xun yebo?
+toc holo hije gok caqi fibe hina.
 
 ### 23
 
@@ -615,21 +615,21 @@ toc holo gije gok saCi jike hina.
 > 信不足焉，
 > 有不信焉。
 
-jec ceva sefCaso.
-dape vitx winda riz lasti jike neqa zife sagda,
-hard rexa riz lasti jike neqa zife yama.
-wecxeza mexi kima?
-xeq xuma gije xoza riz zetx lasti,
-doz gije xeza moro?
-dape sixi taqa xeza,
-taq xeza semo wime taqa,
-faiqk xeza semo wime faiqka,
-lom xeza semo wime loma.
-semo wime taqa xeza, taqa peq glad gemi hina.
-semo wime faiqka xeza, faiqka peq glad gemi hina.
-semo wime loma xeza, loma peq glad gemi hina.
-trasta riz fizo,
-gije riztrasta kesi.
+kij yeba sefdago.
+debe haif winda zig lasti fibe neqa vife donda,
+hard rexa zig lasti fibe neqa vife yama.
+wecweja foti kima?
+gib xuma hije dosa zig miz lasti,
+hon hije weja moro?
+debe neji taqa weja,
+taq weja semo wime taqa,
+kwub weja semo wime kwuba,
+lom weja semo wime loma.
+semo wime taqa weja, taqa sej bab gemi hina.
+semo wime kwuba weja, kwuba sej bab gemi hina.
+semo wime loma weja, loma sej bab gemi hina.
+trasta zig dezo,
+hije zigtrasta kesi.
 
 ### 24
 
@@ -644,16 +644,16 @@ gije riztrasta kesi.
 > 物或惡之，
 > 故有道者不處也。
 
-standi pize venta xeza riz standi.
-wiCi xeza riz woki.
-wexi sefa xeza riz maro.
-pobi sefa xeza riz woqi.
-dosi sefa xeza riz havi goqa.
-nagi sefa xeza riz lasti.
-kima pize taqa,
-kugi hina bep fuda gije heb yeqa.
-ciqa hep heti hina,
-dape havi taqa xeza riz baCi pize hina.
+standi yibe hauma weja zig standi.
+wiCi weja zig woki.
+nafi sefa weja zig maro.
+yiqi sefa weja zig hadi.
+poCi sefa weja zig havi goqa.
+plini sefa weja zig lasti.
+kima yibe taqa,
+kugi hina bep fuda hije hoqk Ciga.
+ciqa peC heti hina,
+debe havi taqa weja zig saisi yibe hina.
 
 ### 25
 
@@ -681,27 +681,27 @@ dape havi taqa xeza riz baCi pize hina.
 > 道法自然。
 
 ciqa kesi, mim formo,
-mor dep sut komi frame xuma gije xoza,
-xuso gije rixo,
-jat standi gije riz kani,
-moq saCi gije riz cusi,
-zetx nezgo zife miza.
-musa riz nomi hint nama,
+mor faC sut komi frame xuma hije dosa,
+xuso hije dexo,
+raz standi hije zig kani,
+xod caqi hije zig caimi,
+miz mamo vife leza.
+musa zig nomi hint nama,
 kugi hina taqa,
-fosi nama jike hina gije kugi hina biga.
-kugi biga saCa,
-kugi saCa fada,
+fosi nama fibe hina hije kugi hina biga.
+kugi biga caqa,
+kugi caqa fada,
 kugi fada xuva.
-dape taqa bigo,
+debe taqa bigo,
 xuma bigo,
-xoza bigo,
-zikta peq bigo.
-boq biga kesi pize moda zife cona,
-gije zikta baCi pize meda.
-xeza sixi xoza,
-xoza sixi xuma,
-xuma sixi taqa,
-taqa sixi sefCasa.
+dosa bigo,
+ciga sej bigo.
+boq biga kesi yibe moda vife cona,
+hije ciga saisi yibe meda.
+weja neji dosa,
+dosa neji xuma,
+xuma neji taqa,
+taqa neji sefdaga.
 
 ### 26
 
@@ -715,15 +715,15 @@ taqa sixi sefCasa.
 > 輕則失根，
 > 躁則失君。
 
-wempa goCa zife laita,
-rixa maima zife raxa,
-dape jaid xeza woki con yama gije riz pekti mula.
-xeq xene havi guf saita,
-reqo gije baCi pize niqa zife hina.
-wectaqa meki maima zife vopmont mula
-laito wime vasa pize miza?
-xene laito, lomi goCa.
-xene raxo, lomi maima.
+cauna xuca vife Cova,
+dexa rauta vife raxa,
+debe laun weja woki con yama hije zig yaumi maima.
+gib pixe havi xain deCa,
+reqo hije saisi yibe cema vife hina.
+wectaqa meki rauta vife vopmont maima
+Covo wime vasa yibe leza?
+pixe Covo, lomi xuca.
+pixe raxo, lomi rauta.
 
 ### 27
 
@@ -744,21 +744,21 @@ xene raxo, lomi maima.
 > 雖智大迷。
 > 是謂要妙。
 
-tav woka, riz havi draka.
-tav ceva, riz havi jaspa.
-tav wisa, riz yuzi daza.
-tav losa, riz havi jiska gije riz zetx poni.
-tav wuza, riz havi ropa gije riz zetx lusi.
-dape lud xeza Cik tav giqki xeza,
-dape riz havi bep xeza.
-tav giqki ciqa,
-dape riz havi bep ciqa,
-kugi kima frax mara.
-dape tav xeza zada zife riz tav xeza.
-riz tav xeza xauga zife tav xeza.
-riz xidi hint zada,
-riz lavi hint xauga,
-xeq xene sendo, pem losto.
+tav woka, zig havi draka.
+tav yeba, zig havi feza.
+tav heba, zig yuzi zota.
+tav losa, zig havi taixa hije zig miz poni.
+tav doja, zig havi ropa hije zig miz lusi.
+debe yot weja Cik tav raizi weja,
+debe zig havi bep weja.
+tav raizi ciqa,
+debe zig havi bep ciqa,
+kugi kima yarm mara.
+debe tav weja zada vife zig tav weja.
+zig tav weja cafta vife tav weja.
+zig jabi hint zada,
+zig lavi hint cafta,
+gib pixe rauno, cit miCo.
 kugi kima cux wonda.
 
 ### 28
@@ -783,23 +783,23 @@ kugi kima cux wonda.
 > 故大制不割。
 
 nomi hint mofa,
-hoqi hint fema,
-strimo zife miza.
-strimo zife miza, gije Cik faiqka riz pekti,
-gok saCi jike pupa.
+pugi hint fema,
+strimo vife leza.
+strimo vife leza, hije Cik kwuba zig yaumi,
+gok caqi fibe pupa.
 nomi hint wiqa,
-hoqi hint bula,
-mado zife miza.
-mado zife miza, gije Cik faiqka riz gifi,
-gok saCi jike rizneqa.
-nomi hint zaspa,
-hoqi hint puqa,
-jauco zife miza.
-jauco zife miza, gije dape Cik faiqka fizo,
-gok saCi jike giC woda.
-xene giC woda jali, tulo.
-xene lud xeza yuzi hina, txifo.
-dape big xefa riz xefi.
+pugi hint bula,
+mado vife leza.
+mado vife leza, hije Cik kwuba zig gifi,
+gok caqi fibe zigneqa.
+nomi hint sagda,
+pugi hint toja,
+dauxo vife leza.
+dauxo vife leza, hije debe Cik kwuba dezo,
+gok caqi fibe kund woda.
+pixe kund woda beji, tulo.
+pixe yot weja yuzi hina, txifo.
+debe big roxa zig roxi.
 
 ### 29
 
@@ -816,18 +816,18 @@ dape big xefa riz xefi.
 > 是以聖人去甚。
 > 去奢、去泰。
 
-tis bipi vogi miza gije mexi hina,
-musa visi hina riz zetxo.
-miza jaq tula,
-riz zetx mexi hina.
-mexi xeza jali hina,
-hodi xeza lomi hina.
-dape ciqa, ceqa ladi gije ceqa sixi,
-ceqa hidji worma gije ceqa hidji fuCa,
-ceqa stroqo gije ceqa bupo,
-ceqa Coli gije ceqa zori.
-dape lud xeza pekti nij matxa.
-pekti coma, pekti kiCa.
+tis Caki vogi leza hije foti hina,
+musa visi hina zig mizo.
+leza jaq tula,
+zig miz foti hina.
+foti weja beji hina,
+hodi weja lomi hina.
+debe ciqa, giza ladi hije giza neji,
+giza saizi worma hije giza saizi wefta,
+giza stroqo hije giza hoCo,
+giza sumi hije giza zori.
+debe yot weja yaumi pib matxa.
+yaumi feqa, yaumi pifa.
 
 ### 30
 
@@ -847,21 +847,21 @@ pekti coma, pekti kiCa.
 > 是謂不道，
 > 不道早已。
 
-raCi maima wime taqa xeza,
-riz fosi miza wime jova,
-hint goqa glad xuvi.
-keba baCi plesa, corna viCi pize hina.
-pize goka zife big keba, can kesi vat yeza.
-dape tav xeza pizgi gije baj sopi,
-riz daCi vogi fosa.
-pizgi gije yus riz nagi,
-pizgi gije yus riz dosi sefa,
-pizgi gije yus riz gozo,
-pizgi gije riz zetxo kora,
-pizgi gije yus riz fosi.
-xene ciqa stroqo, meno.
-kugi kima riz taqa,
-riz taqa dep neqi.
+koji rauta wime taqa weja,
+zig fosi leza wime yefa,
+hint goqa bab xuvi.
+kaisa saisi plesa, corna peqi yibe hina.
+yibe goka vife big kaisa, bib kesi vat yeza.
+debe tav weja paumi hije diz sopi,
+zig godji vogi fosa.
+paumi hije faiq zig plini,
+paumi hije faiq zig poCi sefa,
+paumi hije faiq zig siCo,
+paumi hije zig mizo kora,
+paumi hije faiq zig fosi.
+pixe ciqa stroqo, cezo.
+kugi kima zig taqa,
+zig taqa faC neqi.
 
 ### 31
 
@@ -886,26 +886,26 @@ riz taqa dep neqi.
 > 殺人之眾，以悲哀蒞之。
 > 戰勝，以喪禮處之。
 
-guf jova tula zife vat saina,
-ciqa hep heti hina,
-dape havi taqa xeza riz baCi pize hina.
-dape xene jaid xeza reqi, xidi bepa.
-xene yuzi jova, xidi poba.
-jova tula zife vat saina,
-riz tula zife jaid xeza.
-riz zetxo kora gije yuzi hina,
-kama hiC tavo,
-moxi gije riz wugi hina.
-wugi hina xeza, kima glado pize tami xeza.
-glado pize tami xeza xeza,
-riz zetx gemi wula pize miza.
-dape tav ciqa jari bepa,
-vat ciqa jari poba.
-dape nif geqa baCi pize bepa,
-pib geqa baCi pize poba,
-hodi hina wime Cis xanda.
-tami vet xeza, Cupi hina wime cosa.
-moxi hoja, hodi hina wime Cis xanda.
+xain yefa tula vife vat saina,
+ciqa peC heti hina,
+debe havi taqa weja zig saisi yibe hina.
+debe pixe laun weja reqi, jabi bepa.
+pixe yuzi yefa, jabi yiqa.
+yefa tula vife vat saina,
+zig tula vife laun weja.
+zig mizo kora hije yuzi hina,
+kama hix tavo,
+nuzi hije zig xofi hina.
+xofi hina weja, kima babo yibe fofi weja.
+babo yibe fofi weja weja,
+zig miz gemi wula yibe leza.
+debe tav ciqa jari bepa,
+vat ciqa jari yiqa.
+debe xes geqa saisi yibe bepa,
+wen geqa saisi yibe yiqa,
+hodi hina wime tuv fexa.
+fofi gin weja, loni hina wime luma.
+nuzi tuxa, hodi hina wime tuv fexa.
 
 ### 32
 
@@ -923,19 +923,19 @@ moxi hoja, hodi hina wime Cis xanda.
 > 譬道之在天下，
 > 由川谷之於江海。
 
-taqa Cik riz havi nama.
-xeq xene giC woda smolo,
-miza riz daCi ruli hina.
-xene lora zetx hoqi hina,
+taqa Cik zig havi nama.
+gib pixe kund woda smolo,
+leza zig godji ruli hina.
+pixe feda miz pugi hina,
 con ciqa tis sefa komi.
-xuma gije xoza riti temkora,
-jike drapi pug koida,
-riz med xeza dori hina gije hina sefa xeqo.
-biz xefi gije nama kesi.
-nama baj kesi, gije tis nomi sopi.
-nomi sopi kaza zife riz visko.
-taqa pize miza semo
-frame strima gije jauca pize pikta gije xana.
+xuma hije dosa yiji zegzkora,
+fibe drapi yaC sugda,
+zig med weja dori hina hije hina sefa gibo.
+kex roxi hije nama kesi.
+nama diz kesi, hije tis nomi sopi.
+nomi sopi kaza vife zig zadjo.
+taqa yibe leza semo
+frame strima hije dauxa yibe vanta hije xana.
 
 ### 33
 
@@ -948,14 +948,14 @@ frame strima gije jauca pize pikta gije xana.
 > 不失其所者久，
 > 死而不亡者壽。
 
-nomi xeza xeza sendo.
-nomi sefa xeza maro.
-moxi xeza xeza havi fosa.
-moxi sefa xeza stroqo.
-nomi fiza xeza cendo.
-fos woki xeza havi wula.
-riz lomi hint plesa xeza lasti.
-baiCi gije riz jedo xeza loq Corni.
+nomi weja weja rauno.
+nomi sefa weja maro.
+nuzi weja weja havi fosa.
+nuzi sefa weja stroqo.
+nomi deza weja wizo.
+fos woki weja havi wula.
+zig lomi hint plesa weja lasti.
+hiCi hije zig jedo weja loq Corni.
 
 ### 34
 
@@ -972,16 +972,16 @@ baiCi gije riz jedo xeza loq Corni.
 > 故能成其大。
 
 big taqa flado,
-hina zetx bepo zeve pobo.
-con ciqa lini jike hina jike Corni gije hina riz jaipi,
-goqa bajo gije riz nami havi.
-hefi con ciqa gije riz maimo,
-Cik riz bipi,
-zetx kugi hina smola.
-con ciqa saCi jike hina gije hina riz maimo,
-zetx kugi hina biga.
-dape lud xeza jike neqa riz bigi,
-dape zetx pizgi hint biga.
+hina miz bepo dene yiqo.
+con ciqa lini fibe hina fibe Corni hije hina zig dauqi,
+goqa dizo hije zig nami havi.
+nimi con ciqa hije zig rauto,
+Cik zig Caki,
+miz kugi hina smola.
+con ciqa caqi fibe hina hije hina zig rauto,
+miz kugi hina biga.
+debe yot weja fibe neqa zig bigi,
+debe miz paumi hint biga.
 
 ### 35
 
@@ -998,16 +998,16 @@ dape zetx pizgi hint biga.
 > 用之不可既。
 
 hodi big forma,
-miza komi.
-komi gije riz harmo,
-reqo gije tido gije kamo.
-mupa gije fuda,
+leza komi.
+komi hije zig harmo,
+reqo hije fafo hije kamo.
+cofa hije fuda,
 pasi gesta sopi.
 taqa tin komi frame muca,
-pleno gije riz havi testa,
-luki pize hina gije riz zetx visi,
-xofi jike hina gije riz zetx boji,
-yuzi hina gije riz zetx neqi.
+pleno hije zig havi testa,
+luki yibe hina hije zig miz visi,
+yafi fibe hina hije zig miz mugi,
+yuzi hina hije zig miz neqi.
 
 ### 36
 
@@ -1020,14 +1020,14 @@ yuzi hina gije riz zetx neqi.
 > 魚不可脫於淵，
 > 國之利器不可以示人。
 
-xene tis bipi losi hina, can bug poni hina.
-xene tis bipi bupi hina, can bug stroqi hina.
-xene tis bipi drapi hina, can bug buxi hina.
-xene tis bipi vogi hina, can bug gevi hina.
+pixe tis Caki losi hina, bib bug poni hina.
+pixe tis Caki hoCi hina, bib bug stroqi hina.
+pixe tis Caki drapi hina, bib bug sefti hina.
+pixe tis Caki vogi hina, bib bug gevi hina.
 kugi kima smol mara,
-safta moxi harda gije bupa moxi stroqa.
-fixa riz zetx pekti hif wota,
-nest tula zife landa riz zetx wexi jike xeza.
+safta nuzi harda hije hoCa nuzi stroqa.
+moga zig miz yaumi geg wota,
+xaug tula vife landa zig miz nafi fibe weja.
 
 ### 37
 
@@ -1040,14 +1040,14 @@ nest tula zife landa riz zetx wexi jike xeza.
 > 不欲以靜，
 > 天下將自正。
 
-taqa Cik riz mexi gije riz med ciqa riz mexo.
-xene lora zetx hoqi hina,
+taqa Cik zig foti hije zig med ciqa zig foto.
+pixe feda miz pugi hina,
 con ciqa tis sefa kani.
-kani gije bipa rezi,
-musa tis presi hina wime riznam giC woda.
-riznam giC woda, peq tis riz bipi.
-riz bipi jike rixo,
-miza tis sefa pobo.
+kani hije Caka rezi,
+musa tis presi hina wime zignam kund woda.
+zignam kund woda, sej tis zig Caki.
+zig Caki fibe dexo,
+leza tis sefa yiqo.
 
 ## 下篇
 
@@ -1076,28 +1076,28 @@ miza tis sefa pobo.
 > 居其實，不居其華。
 > 故去彼取此。
 
-pib faiqka riz faiqki,
-dape havi faiqka.
-nif faiqka riz lomi faiqka,
-dape riz havi faiqka.
-pib faiqka riz mexi gije riz havi kaza jike mexi,
-nif faiqka mexi hina gije havi kaza jike mexi.
-pib jaCa mexi hina gije riz havi kaza jike mexi.
-pib poba mexi hina gije havi kaza jike mexi.
-pib xanda mexi hina gije riz med xeza zoki hina,
-xene kimo, jaiki suda gije xopi hina.
-dape lomi taqa gije faiqka sixi,
-lomi faiqka gije jaCa sixi,
-lomi jaCa gije poba sixi,
-lomi poba gije xanda sixi.
-xanda,
-cina zife toca gije trasta, gije heda zife mesa.
+wen kwuba zig kwubi,
+debe havi kwuba.
+xes kwuba zig lomi kwuba,
+debe zig havi kwuba.
+wen kwuba zig foti hije zig havi kaza fibe foti,
+xes kwuba foti hina hije havi kaza fibe foti.
+wen bexa foti hina hije zig havi kaza fibe foti.
+wen yiqa foti hina hije havi kaza fibe foti.
+wen fexa foti hina hije zig med weja rugi hina,
+pixe kimo, baubi doba hije xopi hina.
+debe lomi taqa hije kwuba neji,
+lomi kwuba hije bexa neji,
+lomi bexa hije yiqa neji,
+lomi yiqa hije fexa neji.
+fexa,
+cina vife toca hije trasta, hije zova vife mesa.
 keg noma,
-faja zife taqa gije sama zife fula.
-dape big xeza baCi pize hint cika,
-riz baCi pize hint cina.
-baCi pize hint fruta, riz baCi pize hint faja.
-dape pekti Cata gije vogi kima.
+foja vife taqa hije sama vife fula.
+debe big weja saisi yibe hint cika,
+zig saisi yibe hint cina.
+saisi yibe hint fruta, zig saisi yibe hint foja.
+debe yaumi Cata hije vogi kima.
 
 ### 39
 
@@ -1124,28 +1124,28 @@ dape pekti Cata gije vogi kima.
 > 不欲琭琭如玉，
 > 落落如石。
 
-men gemi meda ciqa:
-xuma gemi meda jike ximo,
-xoza gemi meda jike rixo,
-jaqa gemi meda jike kamo,
-jauca gemi meda jike falo,
-con ciqa gemi meda jike Corni,
-lora gemi meda jike pobo pize miza,
-Cefa doCi hina frame meda.
-xene xuma riz havi xima, tis fiCi jali.
-xene xoza riz havi rixa, tis fiCi vuvi.
-xene jaqa riz havi kama, tis fiCi sopi.
-xene jauca riz havi fala, tis fiCi paisi.
-xene con ciqa riz havi Corna, tis fiCi baiCi.
-xene lora riz havi poba gije piba,
+cez gemi meda ciqa:
+xuma gemi meda fibe pemo,
+dosa gemi meda fibe dexo,
+jaqa gemi meda fibe kamo,
+dauxa gemi meda fibe falo,
+con ciqa gemi meda fibe Corni,
+feda gemi meda fibe yiqo yibe leza,
+Cefa nuxi hina frame meda.
+pixe xuma zig havi pema, tis fiCi beji.
+pixe dosa zig havi dexa, tis fiCi yexi.
+pixe jaqa zig havi kama, tis fiCi sopi.
+pixe dauxa zig havi fala, tis fiCi hauji.
+pixe con ciqa zig havi Corna, tis fiCi hiCi.
+pixe feda zig havi yiqa hije wena,
 tis fiCi zori.
-dape piba hodi nifa goCa,
-tola hodi yisa besa.
-lora kugi sefa guxa gije jeca gije riz tava.
-doz kima hodi nifa goCa? doz rizo?
-dape wisi mula gije riz havi mula.
-riz bipi sem woqi frame xluza,
-sem pidji frame stona.
+debe wena hodi xesa xuca,
+mauja hodi geba besa.
+feda kugi sefa daina hije kija hije zig tava.
+hon kima hodi xesa xuca? hon zigo?
+debe hebi maima hije zig havi maima.
+zig Caki sem hadi frame jaca,
+sem zanti frame stona.
 
 ### 40
 
@@ -1154,10 +1154,10 @@ sem pidji frame stona.
 > 天下萬物生於有，
 > 有生於無。
 
-xuva muva zife taqa.
-bupa yuza zife taqa.
-con ciqa pize miza Corni frame kesa.
-kesa Corni frame rizkesa.
+xuva muva vife taqa.
+hoCa yuza vife taqa.
+con ciqa yibe leza Corni frame kesa.
+kesa Corni frame zigzkesa.
 
 ### 41
 
@@ -1180,24 +1180,24 @@ kesa Corni frame rizkesa.
 > 大象無形。
 > 夫惟道，善貸且成。
 
-pib jekta boji taqa, gije hard mexi hina.
-mod jekta boji taqa, gije sem hoqi hina frame lomi hina.
-nif jekta boji taqa, gije big lafi pize hina,
-xene riz lafi, riz fizo jike taqo.
-dape men ceva teCi hina:
+wen baiCa mugi taqa, hije hard foti hina.
+mod baiCa mugi taqa, hije sem pugi hina frame lomi hina.
+xes baiCa mugi taqa, hije big yaji yibe hina,
+pixe zig yaji, zig dezo fibe taqo.
+debe cez yeba mazi hina:
 mar taqa semo frame rama,
-frez taqa semo frame gok saCa,
-wup taqa semo frame rafa,
-pib faiqka semo frame jauca,
-big wiqa semo frame puqa,
-wid faiqka semo frame riz fiza,
-yaz faiqka semo frame bupa,
+gruz taqa semo frame gok caqa,
+yax taqa semo frame gaufa,
+wen kwuba semo frame dauxa,
+big wiqa semo frame toja,
+wid kwuba semo frame zig deza,
+gob kwuba semo frame hoCa,
 plen toca semo frame kana,
-big zoita riz havi coqa,
-big tula yix pizgo,
-big suma jec vozo,
-big forma riz havi gima.
-jat taqa, tav gevi gije pizgi.
+big moqka zig havi hoqa,
+big tula hex paumo,
+big fona kij vozo,
+big forma zig havi gima.
+raz taqa, tav gevi hije paumi.
 
 ### 42
 
@@ -1220,16 +1220,16 @@ taqa meki meda,
 meda meki noca,
 noca meki dema,
 dema meki con ciqa.
-con ciqa Coli rama gije hodi laita,
-mimi ruca jike rito.
-xeza heti ciqa,
-guxa gije jeca gije riz tava,
-gije zikta hodi hina nama.
-dape ciqa, ceqa lomi gije gami,
-ceqa gami gije lomi.
-xeza momi ciqa, musa peq momi hina:
-fosi xeza riz gemi hint Cisa,
-musa tis hodi hina mom gaita.
+con ciqa sumi rama hije hodi Cova,
+mimi ruca fibe yijo.
+weja heti ciqa,
+daina hije kija hije zig tava,
+hije ciga hodi hina nama.
+debe ciqa, giza lomi hije gami,
+giza gami hije lomi.
+weja toqi ciqa, musa sej toqi hina:
+fosi weja zig gemi hint tuva,
+musa tis hodi hina toq dada.
 
 ### 43
 
@@ -1241,13 +1241,13 @@ musa tis hodi hina mom gaita.
 > 無為之益，
 > 天下希及之。
 
-hiC safta zife miza,
-gaCi hiC harda zife miza,
-rizkesa nebi jike rizgapa,
-dape musa nomi gama zife rizmexa.
-moma zife riz teCi,
-gama zife rizmexa,
-jeca pize miza doCi hina.
+hix safta vife leza,
+noji hix harda vife leza,
+zigzkesa nebi fibe zigapa,
+debe musa nomi gama vife zigfota.
+toqa vife zig mazi,
+gama vife zigfota,
+kija yibe leza nuxi hina.
 
 ### 44
 
@@ -1259,13 +1259,13 @@ jeca pize miza doCi hina.
 > 知足不辱，
 > 知止不殆，可以長久。
 
-nama gije vasa, wecmeda mor loso?
-vasa gije ciqa, wecmeda mor matxo?
-gama gije loma, wecmeda mor vato?
-dape pem lavi gije can big spendi,
-vet hoqi gije can cik lomi.
-nomi fiza gije riz puqo,
-nomi sopi gije riz visko, zetx loq lasti.
+nama hije vasa, wecmeda mor loso?
+vasa hije ciqa, wecmeda mor matxo?
+gama hije loma, wecmeda mor vato?
+debe cit lavi hije bib big spendi,
+gin pugi hije bib cik lomi.
+nomi deza hije zig tojo,
+nomi sopi hije zig zadjo, miz loq lasti.
 
 ### 45
 
@@ -1280,16 +1280,16 @@ nomi sopi gije riz visko, zetx loq lasti.
 > 靜勝熱，
 > 清靜為天下正。
 
-big pizga semo frame lama,
-hint yuza riz suli.
+big pauma semo frame lama,
+hint yuza zig bofi.
 big fala semo frame xuna,
-hint yuza riz neqi.
-big yaCa semo frame zufka,
-big yega semo frame dafa,
-big spixa semo frame xala.
-muva moxi fuCa,
-rixa moxi daca,
-xim rixa pobo zife miza.
+hint yuza zig neqi.
+big gofa semo frame laCa,
+big soza semo frame yozba,
+big fiva semo frame xala.
+muva nuzi wefta,
+dexa nuzi naCa,
+pem dexa yiqo vife leza.
 
 ### 46
 
@@ -1302,14 +1302,14 @@ xim rixa pobo zife miza.
 > 咎莫大於欲得。
 > 故知之足，常足。
 
-xene miza havi taqa,
-yoCa gok saCi jike pradi cuva.
-xene miza riz havi taqa,
-hoj yoCa borno pize daja zife tauna.
-riz med doba mor bigo frame zetx bipi,
-riz med harma mor bigo frame riz nomi fiza,
-riz med maja mor bigo frame bipi gemi.
-dape nomi fiza zife fiza, Cik fizo.
+pixe leza havi taqa,
+Caupa gok caqi fibe xaCi cuva.
+pixe leza zig havi taqa,
+tux Caupa veto yibe daja vife tauna.
+zig med nuqa mor bigo frame miz Caki,
+zig med harma mor bigo frame zig nomi deza,
+zig med piza mor bigo frame Caki gemi.
+debe nomi deza vife deza, Cik dezo.
 
 ### 47
 
@@ -1322,14 +1322,14 @@ dape nomi fiza zife fiza, Cik fizo.
 > 不見而名，
 > 不為而成。
 
-riz tin saCi frame caiga,
-nomi miza.
-riz luki frame yaita,
-visi taqa zife xuma.
-xene hina saCi mor fado, hina nomi mor jeco.
-dape lud xeza riz woki gije nomi,
-riz visi gije nami,
-riz mexi gije pizgi.
+zig tin caqi frame voiba,
+nomi leza.
+zig luki frame lauCa,
+visi taqa vife xuma.
+pixe hina caqi mor fado, hina nomi mor kijo.
+debe yot weja zig woki hije nomi,
+zig visi hije nami,
+zig foti hije paumi.
 
 ### 48
 
@@ -1343,15 +1343,15 @@ riz mexi gije pizgi.
 > 及其有事，
 > 不足以取天下。
 
-mexi zata gije tem yama gami,
-mexi taqa gije tem yama lomi.
-lomi gije mor lomi,
-jike doCi rizmexa.
-riz mexi gije riz med ciqa riz mexo.
-dape vogi miza xeza,
-Cik yuzi rizgoqa.
-xene hina havi goqa,
-riz fizo jike vogi miza.
+foti higa hije zeg yama gami,
+foti taqa hije zeg yama lomi.
+lomi hije mor lomi,
+fibe nuxi zigfota.
+zig foti hije zig med ciqa zig foto.
+debe vogi leza weja,
+Cik yuzi zigoqa.
+pixe hina havi goqa,
+zig dezo fibe vogi leza.
 
 ### 49
 
@@ -1368,18 +1368,18 @@ riz fizo jike vogi miza.
 > 百姓皆注其耳目，
 > 聖人皆孩之。
 
-lud xeza riz havi Cik xeCa,
-hodi saj xeCa Ceft xeCa.
-tav xeza, musa tavi hina.
-riz tav xeza, musa peq tavi hina.
-faiqka tavo bajo.
-trast xeza, musa trasti hina.
-riz trast xeza, musa peq trasti hina.
-faiqka trasto bajo.
-lud xeza pize miza fiC fiCo,
-jike miza mimi Ceft xeCa.
-con saja zugi Ceft nuCa gije haqa,
-lud xeza con kiki hina.
+yot weja zig havi Cik tida,
+hodi laz tida Ceft tida.
+tav weja, musa tavi hina.
+zig tav weja, musa sej tavi hina.
+kwuba tavo dizo.
+trast weja, musa trasti hina.
+zig trast weja, musa sej trasti hina.
+kwuba trasto dizo.
+yot weja yibe leza fiC fiCo,
+fibe leza mimi Ceft tida.
+con laza haji Ceft xuqa hije haqa,
+yot weja con kiki hina.
 
 ### 50
 
@@ -1399,21 +1399,21 @@ lud xeza con kiki hina.
 > 夫何故？
 > 以其無死地。
 
-tin komi jike vita gije nut saCi jike Cisa.
-sixi vita xeza dema zife vopa.
-sixi Cisa xeza dema zife vopa.
-saja Corni, gije muvi jike Cis plesa,
-peq dema zife vopa.
+tin komi fibe vita hije nut caqi fibe tuva.
+neji vita weja dema vife vopa.
+neji tuva weja dema vife vopa.
+laza Corni, hije muvi fibe tuv plesa,
+sej dema vife vopa.
 frame wec kaza?
 frame Ceft cik Corni Corna.
-boji tav hoqi vita xeza,
-woki pize landa gije riz Cupi droxa zeve riqkca,
-nebi keba gije riz suli saba zeve jova.
-droxa riz havi pexi hint horna plesa,
-riqkca riz havi kuCi hint noida plesa,
-jova riz havi hodi hint daja plesa.
+mugi tav pugi vita weja,
+woki yibe landa hije zig loni dizba dene wegda,
+nebi kaisa hije zig bofi saba dene yefa.
+dizba zig havi pexi hint horna plesa,
+wegda zig havi jiki hint ludja plesa,
+yefa zig havi hodi hint daja plesa.
 frame wec kaza?
-frame Ceft riz havi Cis plesa.
+frame Ceft zig havi tuv plesa.
 
 ### 51
 
@@ -1436,22 +1436,22 @@ frame Ceft riz havi Cis plesa.
 > 是謂玄德。
 
 taqa meki hina,
-faiqka fidi hina,
+kwuba galki hina,
 ciqa gimi hina,
-fosa pizgi hina.
-dape con ciqa
-riz medo riz jari taqa gije xidi faiqka.
-jara zife taqa,
-xida zife faiqka,
-riz med xeza dori hina gije hina Cik sefCaso.
-dape taqa meki hina gije faiqka fidi hina,
-viCi hina gije buxi hina,
-pizgi hina gije skiti hina,
-fidi hina gije hoqi hina.
-meki gije riz havi,
-mexi gije riz lini,
-viCi gije riz ruli,
-kugi kima ram faiqka.
+fosa paumi hina.
+debe con ciqa
+zig medo zig jari taqa hije jabi kwuba.
+jara vife taqa,
+jaba vife kwuba,
+zig med weja dori hina hije hina Cik sefdago.
+debe taqa meki hina hije kwuba galki hina,
+peqi hina hije sefti hina,
+paumi hina hije druzi hina,
+galki hina hije pugi hina.
+meki hije zig havi,
+foti hije zig lini,
+peqi hije zig ruli,
+kugi kima ram kwuba.
 
 ### 52
 
@@ -1474,23 +1474,23 @@ kugi kima ram faiqka.
 > 無遺身殃，
 > 是謂習常。
 
-miza havi sama gije hodi hina nezga zife miza.
-baj gemi hint nezga,
-jike nomi hint kika.
-baj nomi hint kika,
-gok hoqi hint nezga,
-lomi vasa gije riz visko.
-blaki hint twesa,
-losi hint caiga,
-jike neqa zife vasa riz cuso.
-poni hint twesa,
-raCi hint goqa,
-jike neqa zife vasa riz giqko.
+leza havi sama hije hodi hina mama vife leza.
+diz gemi hint mama,
+fibe nomi hint kika.
+diz nomi hint kika,
+gok pugi hint mama,
+lomi vasa hije zig zadjo.
+blaki hint nita,
+losi hint voiba,
+fibe neqa vife vasa zig caimo.
+poni hint nita,
+koji hint goqa,
+fibe neqa vife vasa zig raizo.
 kugi visi smola mara,
-kugi hoqi safta stroqa.
-yuzi hint laita,
-gok saCi jike hint mara,
-riz pekti harma jike vasa,
+kugi pugi safta stroqa.
+yuzi hint Cova,
+gok caqi fibe hint mara,
+zig yaumi harma fibe vasa,
 kugi kima ripi Cika.
 
 ### 53
@@ -1509,19 +1509,19 @@ kugi kima ripi Cika.
 > 是謂盜夸。
 > 非道也哉！
 
-xene musa havi smol noma,
-woki pize big taqa,
-jat fiCi vupi.
-big taqa pem wupo,
-gije saja liki smol paca.
-baiza pem glino gije cuva pem vitxo,
-tora pem xuno,
-suli guf kloca,
-Coli nest guCa,
-falo frame driqka gije fuda,
+pixe musa havi smol noma,
+woki yibe big taqa,
+raz fiCi krodi.
+big taqa cit yaxo,
+hije laza liki smol paca.
+rauCa cit glino hije cuva cit haifo,
+tora cit xuno,
+bofi xain kloca,
+sumi xaug jauka,
+falo frame driqka hije fuda,
 havi mor ciqa,
-kugi kima cif naga.
-riz taqo!
+kugi kima kef plina.
+zig taqo!
 
 ### 54
 
@@ -1546,25 +1546,25 @@ riz taqo!
 > 吾何以知天下之然哉？
 > 以此。
 
-tav gexi xeza riz xopo tina,
-tav hodi xeza riz tezgo,
-kika gije keCa riz sopi xanda.
-xene viCi hina pize vasa,
-dape hint faiqka toco.
-xene viCi hina pize hausa,
-dape hint faiqka moro.
-xene viCi hina pize zaispa,
-dape hint faiqka loqo.
-xene viCi hina pize landa,
-dape hint faiqka cendo.
-xene viCi hina pize miza,
-dape hint faiqka wido.
-dape visi vasa wime vasa,
+tav Coli weja zig xopo tina,
+tav hodi weja zig kauso,
+kika hije keCa zig sopi fexa.
+pixe peqi hina yibe vasa,
+debe hint kwuba toco.
+pixe peqi hina yibe hausa,
+debe hint kwuba moro.
+pixe peqi hina yibe twuga,
+debe hint kwuba loqo.
+pixe peqi hina yibe landa,
+debe hint kwuba wizo.
+pixe peqi hina yibe leza,
+debe hint kwuba wido.
+debe visi vasa wime vasa,
 visi hausa wime hausa,
-visi zaispa wime zaispa,
+visi twuga wime twuga,
 visi landa wime landa,
-visi miza wime miza.
-musa nomi miza Caso wime weca?
+visi leza wime leza.
+musa nomi leza dago wime weca?
 wime kima.
 
 ### 55
@@ -1587,23 +1587,23 @@ wime kima.
 > 是謂不道，
 > 不道早已。
 
-cika zife hodi faiqka,
+cika vife hodi kwuba,
 semo frame red kika.
-doq naCa riz stiqi,
-vitx bista riz grabi,
-hant faxa riz jufi.
-geca bupo gije tada safto gije gripa yazo.
-riz hep nomi rita zife fema gije mofa gije hol rezi,
-hiCa zife bixa.
-poCi con yama gije crota riz broqo,
-hiCa zife rita.
-kugi nomi rita Cika,
+pof juba zig stiqi,
+haif bista zig grabi,
+hant paxa zig rusi.
+taza hoCo hije tada safto hije loCa gobo.
+zig peC nomi yija vife fema hije mofa hije hol rezi,
+hixa vife Ceda.
+yazi con yama hije crota zig zico,
+hixa vife yija.
+kugi nomi yija Cika,
 kugi nomi Cika mara,
-kugi lizi jike vita vat saina,
-kugi xeCa gaCi ruca fosa.
-xene ciqa stroqo, meno.
-kugi kima riz taqa,
-riz taqa dep neqi.
+kugi zadi fibe vita vat saina,
+kugi tida noji ruca fosa.
+pixe ciqa stroqo, cezo.
+kugi kima zig taqa,
+zig taqa faC neqi.
 
 ### 56
 
@@ -1624,22 +1624,22 @@ riz taqa dep neqi.
 > 不可得而賤。
 > 故為天下貴。
 
-nomi xeza riz teCi,
-teCi xeza riz nomi.
-blaki hint twesa,
-losi hint caiga,
-maugi hint nesta,
-lusi hint huna,
-safti hint laita,
-riti hint yidja,
+nomi weja zig mazi,
+mazi weja zig nomi.
+blaki hint nita,
+losi hint voiba,
+noipi hint xauga,
+lusi hint xaima,
+safti hint Cova,
+yiji hint taiCa,
 kugi kima ram sema.
-riz zetx gemi hina gije losi hina,
-riz zetx gemi hina gije fadi hina.
-riz zetx gemi hina gije raCi hina,
-riz zetx gemi hina gije harmi hina.
-riz zetx gemi hina gije xidi hina,
-riz zetx gemi hina gije sagi hina.
-dape hina hiC xido pize miza.
+zig miz gemi hina hije losi hina,
+zig miz gemi hina hije fadi hina.
+zig miz gemi hina hije koji hina,
+zig miz gemi hina hije harmi hina.
+zig miz gemi hina hije jabi hina,
+zig miz gemi hina hije skorni hina.
+debe hina hix jabo yibe leza.
 
 ### 57
 
@@ -1662,24 +1662,24 @@ dape hina hiC xido pize miza.
 > 我無事而民自富，
 > 我無欲而民自朴。
 
-ruli landa wime poba,
-yuzi jova wime canda,
-vogi miza wime rizgoqa.
-doz musa nomi hina Caso wime weca?
+ruli landa wime yiqa,
+yuzi yefa wime goica,
+vogi leza wime zigoqa.
+hon musa nomi hina dago wime weca?
 wime kima:
-miza havi vet gauna,
-gije saja mor xindo.
-saja havi vet nest tula,
-gije landa mor ramo.
-saja havi vet yega,
-gije cand ciqa mor rezi.
-wiza mor wexi,
-gije cifa vet kesi.
-dape lud xeza teCi:
-musa riz mexi gije saja sefa kani,
-musa liki rixa gije saja sefa pobo,
-musa riz goqi gije saja sefa cendo,
-musa riz bipi gije saja sefa pleno.
+leza havi gin vava,
+hije laza mor jiCo.
+laza havi gin xaug tula,
+hije landa mor ramo.
+laza havi gin soza,
+hije goic ciqa mor rezi.
+biqa mor nafi,
+hije kefa gin kesi.
+debe yot weja mazi:
+musa zig foti hije laza sefa kani,
+musa liki dexa hije laza sefa yiqo,
+musa zig goqi hije laza sefa wizo,
+musa zig Caki hije laza sefa pleno.
 
 ### 58
 
@@ -1700,20 +1700,20 @@ musa riz bipi gije saja sefa pleno.
 > 光而不耀。
 
 hint rula dal dalo,
-hint saja plen pleno.
-hint rula nest nesto,
-hint saja lam lamo.
-harma, wuja lini pize hina.
-wuja, harma haidi pize hina.
-wecxeza nomi hint neqa?
-hina riz havi poba.
-poba gok tuni jike canda,
-tava gok tuni jike vata, gije saja losto,
-gije Ceft yama loqo bajo.
-dape lud xeza zoito gije riz xefi,
-nesto gije riz Cuki,
-yaCo gije riz pexi,
-maro gije riz lauqi.
+hint laza plen pleno.
+hint rula xaug xaugo,
+hint laza lam lamo.
+harma, wuja lini yibe hina.
+wuja, harma haidi yibe hina.
+wecweja nomi hint neqa?
+hina zig havi yiqa.
+yiqa gok tuni fibe goica,
+tava gok tuni fibe vata, hije laza miCo,
+hije Ceft yama loqo dizo.
+debe yot weja moqko hije zig roxi,
+xaugo hije zig jufi,
+gofo hije zig pexi,
+maro hije zig malpi.
 
 ### 59
 
@@ -1730,18 +1730,18 @@ maro gije riz lauqi.
 > 是謂深根固蒂，
 > 長生久視之道。
 
-ruli xeza gije yozi xuma, riz med ciqa sem tavo frame sauli.
-jat frame sauli,
-kugi kima dep yola.
-kugi dep yola wemp xuzi faiqka,
-xene wemp xuzi faiqka, riz med ciqa riz moxo,
-xene riz med ciqa riz moxo, riz med xeza nomi hint neqa,
-xene riz med xeza nomi hint neqa,
-zetx havi landa.
-havi nezga zife landa,
-zetx loq lasti.
-kugi kima hif goCa gije yaz stema,
-taqa zife loq Corni gije loq visi.
+ruli weja hije refti xuma, zig med ciqa sem tavo frame foivi.
+raz frame foivi,
+kugi kima faC zauva.
+kugi faC zauva caun xuzi kwuba,
+pixe caun xuzi kwuba, zig med ciqa zig nuzo,
+pixe zig med ciqa zig nuzo, zig med weja nomi hint neqa,
+pixe zig med weja nomi hint neqa,
+miz havi landa.
+havi mama vife landa,
+miz loq lasti.
+kugi kima geg xuca hije gob stema,
+taqa vife loq Corni hije loq visi.
 
 ### 60
 
@@ -1755,15 +1755,15 @@ taqa zife loq Corni gije loq visi.
 > 夫兩不相傷，
 > 故德交歸焉。
 
-ruli big landa semo frame Cudi smol fixa.
-komi jike miza wime taqa,
-hint maisa riz jaqo.
-riz hint maisa riz jaqo,
-hint jaqa riz Cuki xeza.
-riz hint jaqa riz Cuki xeza,
-lud xeza peq riz Cuki xeza.
-con noca riz Cuki temkora,
-dape faiqka riti gije saCi jike hina.
+ruli big landa semo frame noni smol moga.
+komi fibe leza wime taqa,
+hint Coixa zig jaqo.
+zig hint Coixa zig jaqo,
+hint jaqa zig jufi weja.
+zig hint jaqa zig jufi weja,
+yot weja sej zig jufi weja.
+con noca zig jufi zegzkora,
+debe kwuba yiji hije caqi fibe hina.
 
 ### 61
 
@@ -1783,21 +1783,21 @@ dape faiqka riti gije saCi jike hina.
 > 夫兩者各得其所欲，
 > 故大者宜為下。
 
-big landa nif strima.
-Cup plesa zife miza,
-fema zife miza.
-fema Cik moxi mofa wime rixa,
-hodi rixa nifa.
-dape xene big landa nifo jike smol landa,
+big landa xes strima.
+lon plesa vife leza,
+fema vife leza.
+fema Cik nuzi mofa wime dexa,
+hodi dexa xesa.
+debe pixe big landa xeso fibe smol landa,
 vogi smol landa.
-xene smol landa nifo jike big landa,
+pixe smol landa xeso fibe big landa,
 vogi big landa.
-dape ceqa nifo jike vogi,
-ceqa nifo gije vogi.
-big landa jat bipi hazi gije fidi xeza,
-smol landa jat bipi nebi gije yozi xeza,
-con noca tema gemi hint bipi ciqa,
-dape biga xud nifo.
+debe giza xeso fibe vogi,
+giza xeso hije vogi.
+big landa raz Caki poxi hije galki weja,
+smol landa raz Caki nebi hije refti weja,
+con noca zega gemi hint Caki ciqa,
+debe biga xud xeso.
 
 ### 62
 
@@ -1816,20 +1816,20 @@ dape biga xud nifo.
 > 有罪以免邪？
 > 故為天下貴。
 
-taqa hif plesa zife con ciqa,
-hauqa zife tav xeza,
-riz tav xeza hoqi ciqa.
-wug ceva zetx kuzi,
-jar yeqa zetx lizi jike xeza.
-xeza riz tavo, gije wec kaza jike drapi hina!
-dape buxi xum kika,
-Cidi dem lora,
-xeq xene havi xluza gije boq yoCa pize kega,
-weg mor tavo frame kizgi gije gevi kim taqa.
-men xeza sut xidi kim taqa frame wec kaza?
-doz riz teCi siki gije gemi,
-havi doba gije sujo?
-dape hina hiC xido pize miza.
+taqa geg plesa vife con ciqa,
+razga vife tav weja,
+zig tav weja pugi ciqa.
+xof yeba miz yeCi,
+jar Ciga miz zadi fibe weja.
+weja zig tavo, hije wec kaza fibe drapi hina!
+debe sefti xum kika,
+wemi dem feda,
+gib pixe havi jaca hije boq Caupa yibe kega,
+zar mor tavo frame maiji hije gevi kim taqa.
+cez weja sut jabi kim taqa frame wec kaza?
+hon zig mazi siki hije gemi,
+havi nuqa hije xibo?
+debe hina hix jabo yibe leza.
 
 ### 63
 
@@ -1849,21 +1849,21 @@ dape hina hiC xido pize miza.
 > 是以聖人猶難之。
 > 故終無難。
 
-mexi rizmexa,
-goqi rizgoqa,
-testi riztesta.
-biga smolo gije veta jeco,
-zoki heta wime faiqka.
-blani harda pize hint fiba,
-mexi biga pize hint smola.
-hard goqa pize miza can rezi frame fiba,
-big goqa pize miza can rezi frame smola,
-dape lud xeza jike neqa riz bigi,
-dape zetx pizgi hint biga.
-lait xoqa can jec trasto,
-vet fiba can vet hardo,
-dape lud xeza rix hardi hina.
-dape jike neqa riz havi harda.
+foti zigfota,
+goqi zigoqa,
+testi zigtesta.
+biga smolo hije gina kijo,
+rugi heta wime kwuba.
+blani harda yibe hint fiba,
+foti biga yibe hint smola.
+hard goqa yibe leza bib rezi frame fiba,
+big goqa yibe leza bib rezi frame smola,
+debe yot weja fibe neqa zig bigi,
+debe miz paumi hint biga.
+Cov fuga bib kij trasto,
+gin fiba bib gin hardo,
+debe yot weja dex hardi hina.
+debe fibe neqa zig havi harda.
 
 ### 64
 
@@ -1891,27 +1891,27 @@ dape jike neqa riz havi harda.
 > 而不敢為。
 
 hint reqa fib hodo,
-hint riz hep wexa fib blano,
-hint taca fib jalo,
-hint smola fib yeqko.
-mexi hina pize riz hep kesa,
-ruli hina pize riz hep mesa.
-sudwid toka viCi frame mej rinda.
-zez flor gendja rezi frame xuzi xoza.
-mont twiq woka sami frame yisa zife zova.
-mexi xeza jali hina,
-hodi xeza lomi hina.
-lud xeza riz mexi, dape riz yiqki.
-riz hodi, dape riz lomi.
-saja sixi goqa, Cik pize nen pizgi gije yiqki hina.
-sem kari pize neqa frame sama,
-xene kimo, riz havi yiqk goqa.
-dape lud xeza bipi riz bipa,
-riz xidi hard gemi ciqa.
-zati riz zata,
-gok saCi jike con xeza pasi plesa.
-jike raCi sefCasa zife con ciqa,
-gije riz daCi mexi.
+hint zig peC nafa fib blano,
+hint brata fib bejo,
+hint smola fib wompo.
+foti hina yibe zig peC kesa,
+ruli hina yibe zig peC mesa.
+dobwid toka peqi frame han xaiza.
+zez flor kwoxa rezi frame xuzi dosa.
+mont bat woka sami frame geba vife moqa.
+foti weja beji hina,
+hodi weja lomi hina.
+yot weja zig foti, debe zig gaizi.
+zig hodi, debe zig lomi.
+laza neji goqa, Cik yibe nen paumi hije gaizi hina.
+sem kari yibe neqa frame sama,
+pixe kimo, zig havi gaiz goqa.
+debe yot weja Caki zig Caka,
+zig jabi hard gemi ciqa.
+higi zig higa,
+gok caqi fibe con weja pasi plesa.
+fibe koji sefdaga vife con ciqa,
+hije zig godji foti.
 
 ### 65
 
@@ -1928,18 +1928,18 @@ gije riz daCi mexi.
 > 玄德深矣，遠矣，
 > 與物反矣，乃至于大順。
 
-men tav mexi taqa xeza,
-riz yuzi hina jike mari saja,
-tis yuzi hina jike fuli saja.
-saja hardo jike ruli,
-frame Ceft matx senda.
-ruli landa wime senda, cifa zife landa.
-riz ruli landa wime senda, wuja zife landa.
-nomi kim noca, peq mada.
-zetx nomi mada,
-kugi kima ram faiqka.
-ram faiqka hifo bajo, fado bajo,
-gok tuni wime ciqa bajo, gije dape doCi big fola.
+cez tav foti taqa weja,
+zig yuzi hina fibe mari laza,
+tis yuzi hina fibe fuli laza.
+laza hardo fibe ruli,
+frame Ceft matx rauna.
+ruli landa wime rauna, kefa vife landa.
+zig ruli landa wime rauna, wuja vife landa.
+nomi kim noca, sej mada.
+miz nomi mada,
+kugi kima ram kwuba.
+ram kwuba gego dizo, fado dizo,
+gok tuni wime ciqa dizo, hije debe nuxi big fola.
 
 ### 66
 
@@ -1960,22 +1960,22 @@ gok tuni wime ciqa bajo, gije dape doCi big fola.
 > 若肖，
 > 久矣其細也夫。
 
-kaza zife pikta gije xana zetx zikto zife yemp jauca,
-hina frame Ceft tav nifo jike hina,
-dape Cefa zetx zikto zife yemp jauca.
-dape xene lud xeza bipi pibo jike xeza,
-can nifi sefa jike hina wime ceva. xene bipi kego jike xeza,
-can gok kuCi sefa jike hina wime vasa.
-dape lud xeza baCi pize niqa gije xeza riz wempo,
-baCi pize kega gije xeza riz harmo,
-dape miza glad pexi hina
-gije riz cusi.
-frame Ceft riz nazi,
-dape riz med xeza pize miza zetx nazi wime hina.
-con miza teCi Cak taqa bigo, semo frame riz lika.
-jat frame bigo, dape semo frame riz lika.
-xene semo frame lika,
-hina smolo frame loq kala bajo.
+kaza vife vanta hije xana miz cigo vife yemp dauxa,
+hina frame Ceft tav xeso fibe hina,
+debe Cefa miz cigo vife yemp dauxa.
+debe pixe yot weja Caki weno fibe weja,
+bib xesi sefa fibe hina wime yeba. pixe Caki kego fibe weja,
+bib gok jiki sefa fibe hina wime vasa.
+debe yot weja saisi yibe cema hije weja zig cauno,
+saisi yibe kega hije weja zig harmo,
+debe leza bab pexi hina
+hije zig caimi.
+frame Ceft zig jovi,
+debe zig med weja yibe leza miz jovi wime hina.
+con leza mazi must taqa bigo, semo frame zig lika.
+raz frame bigo, debe semo frame zig lika.
+pixe semo frame lika,
+hina smolo frame loq kala dizo.
 
 ### 67
 
@@ -1994,20 +1994,20 @@ hina smolo frame loq kala bajo.
 > 以守則固，
 > 天將救之，以慈衛之。
 
-musa havi dem hauqa, hodi gije hauqi hina.
+musa havi dem razga, hodi hije razgi hina.
 kugi meda lava,
-kugi noca saula,
-kugi dema riz daCi kego zife miza.
-lavo, dape zetx beqko.
-saulo, dape zetx wido.
-riz daCi kego zife miza,
-dape zetx pizgi tul txifa.
-xom drapi lava gije beqko,
-drapi saula gije wido,
-drapi hint goka gije kego, baiCi bajo!
-lava, xene nazi wime hina, moxi.
-xene hoqi wime hina, yazo.
-xuma tis giqki hina, gardi hina wime lava.
+kugi noca foiva,
+kugi dema zig godji kego vife leza.
+lavo, debe miz gaumo.
+foivo, debe miz wido.
+zig godji kego vife leza,
+debe miz paumi tul txifa.
+xom drapi lava hije gaumo,
+drapi foiva hije wido,
+drapi hint goka hije kego, hiCi dizo!
+lava, pixe jovi wime hina, nuzi.
+pixe pugi wime hina, gobo.
+xuma tis raizi hina, gardi hina wime lava.
 
 ### 68
 
@@ -2019,13 +2019,13 @@ xuma tis giqki hina, gardi hina wime lava.
 > 是謂用人之力，
 > 是謂配天古之極。
 
-tav slubo xeza riz sazbo,
-tav nazi xeza riz bafo,
-tav moxi cedja xeza riz nazi,
-tav yuzi xeza xeza nifo jike hina.
-kugi kima faiqka zife riz nazi,
-kugi kima fosa zife yuzi xeza,
-kugi kima masi xuma gije hiCa zife mena.
+tav laiso weja zig colko,
+tav jovi weja zig bafo,
+tav nuzi tauta weja zig jovi,
+tav yuzi weja weja xeso fibe hina.
+kugi kima kwuba vife zig jovi,
+kugi kima fosa vife yuzi weja,
+kugi kima masi xuma hije hixa vife ceza.
 
 ### 69
 
@@ -2041,17 +2041,17 @@ kugi kima masi xuma gije hiCa zife mena.
 > 故抗兵相加，
 > 哀者勝矣。
 
-yuzi jova havi ceva,
-musa riz daCi Cazgo gije gesto,
-riz daCi frez saCi med muta gije gok saCi med zova.
-kugi kima woki rizwoka,
-jaiki rizlsuda,
-poji rizcedja,
-hodi rizjova.
-riz med harma mor bigo frame laiti cedja,
-laiti cedja nen lomi Cak hauqa.
-dape xene keba Cupi temkora,
-sada moxi bajo.
+yuzi yefa havi yeba,
+musa zig godji magdo hije gesto,
+zig godji gruz caqi med muta hije gok caqi med moqa.
+kugi kima woki zigwoka,
+baubi zigdoba,
+zuci zigtauta,
+hodi ziglyefa.
+zig med harma mor bigo frame Covi tauta,
+Covi tauta nen lomi must razga.
+debe pixe kaisa loni zegzkora,
+fupa nuzi dizo.
 
 ### 70
 
@@ -2063,13 +2063,13 @@ sada moxi bajo.
 > 知我者希，則我者貴，
 > 是以聖人被褐懷玉。
 
-Cak ceva pem fib nomo, pem fib mexo.
-riz med xeza pize miza zetx nomi, riz med xeza zetx mexi.
-ceva havi goCa,
-goqa havi maima.
-jat frame riz nomi, dape riz nomi musa.
-nomi musa xeza jeco, sixi musa xeza xido,
-dape lud xeza suli raf kloca gije hodi xluza.
+must yeba cit fib nomo, cit fib foto.
+zig med weja yibe leza miz nomi, zig med weja miz foti.
+yeba havi xuca,
+goqa havi rauta.
+raz frame zig nomi, debe zig nomi musa.
+nomi musa weja kijo, neji musa weja jabo,
+debe yot weja bofi gauf kloca hije hodi jaca.
 
 ### 71
 
@@ -2081,13 +2081,13 @@ dape lud xeza suli raf kloca gije hodi xluza.
 > 以其病病，
 > 是以不病。
 
-nomi riznoma, pibo.
-riz nomi noma, bavo.
-jat frame bavi bava,
-dape riz bavo.
-lud xeza riz bavo,
-frame Ceft bavi bava,
-dape riz bavo.
+nomi zignoma, weno.
+zig nomi noma, pogo.
+raz frame pogi poga,
+debe zig pogo.
+yot weja zig pogo,
+frame Ceft pogi poga,
+debe zig pogo.
 
 ### 72
 
@@ -2100,14 +2100,14 @@ dape riz bavo.
 > 自愛，不自貴。
 > 故去彼取此。
 
-xene saja riz fiCi fosa,
-big fosa komi bajo. yus riz presi Ceft Corni plesa,
-yus riz kraxi Ceft Corni ciqa.
-jat frame riz kraxi,
-dape riz kraxo.
-dape lud xeza nomi sefa, riz wexi sefa.
-lavi sefa, riz xidi sefa.
-dape pekti Cata gije vogi kima.
+pixe laza zig fiCi fosa,
+big fosa komi dizo. faiq zig presi Ceft Corni plesa,
+faiq zig kraxi Ceft Corni ciqa.
+raz frame zig kraxi,
+debe zig kraxo.
+debe yot weja nomi sefa, zig nafi sefa.
+lavi sefa, zig jabi sefa.
+debe yaumi Cata hije vogi kima.
 
 ### 73
 
@@ -2125,19 +2125,19 @@ dape pekti Cata gije vogi kima.
 > 天綱恢恢，
 > 疏而不漏。
 
-xene beqko pize daCi, tamo.
-xene beqko pize riz daCi, Corno.
-kim noca, ceqa raCi gije ceqa harmi.
+pixe gaumo yibe godji, fofo.
+pixe gaumo yibe zig godji, Corno.
+kim noca, giza koji hije giza harmi.
 xuma heti ciqa,
-wecxeza nomi hint kaza?
-dape lud xeza rix hardi hina.
-taqa zife xuma,
-riz nazi gije tav moxi,
-riz teCi gije tav zoki,
-riz kugi gije sefa komi,
-kamo gije tav blani.
-xum buja wid wido,
-luso gije riz maizi.
+wecweja nomi hint kaza?
+debe yot weja dex hardi hina.
+taqa vife xuma,
+zig jovi hije tav nuzi,
+zig mazi hije tav rugi,
+zig kugi hije sefa komi,
+kamo hije tav blani.
+xum baiqa wid wido,
+luso hije zig yauCi.
 
 ### 74
 
@@ -2152,16 +2152,16 @@ luso gije riz maizi.
 > 夫代大匠斲者，
 > 希有不傷手矣。
 
-xene saja riz fiCi Cisa,
-pusi hina wime Cisa frame wec kaza!
-xene meki saja Cik fiCi Cisa,
-gije musa zetx hodi gije tami mexi cand ciqa xeza,
-wecxeza daCi?
-Cik kesi ruli tama xeza, gije hina tami.
-sedji ruli tama xeza gije tami,
-kugi kima sedji big rolva gije xefi.
-sedji big rolva gije xefi xeza,
-jeco riz Cuki handa bajo.
+pixe laza zig fiCi tuva,
+yoqi hina wime tuva frame wec kaza!
+pixe meki laza Cik fiCi tuva,
+hije musa miz hodi hije fofi foti goic ciqa weja,
+wecweja godji?
+Cik kesi ruli fofa weja, hije hina fofi.
+joiqi ruli fofa weja hije fofi,
+kugi kima joiqi big peka hije roxi.
+joiqi big peka hije roxi weja,
+kijo zig jufi kuxa dizo.
 
 ### 75
 
@@ -2177,17 +2177,17 @@ jeco riz Cuki handa bajo.
 > 夫惟無以生為者，
 > 是賢於貴生。
 
-saja wibo,
-frame Ceft raca keci matx zadja,
-dape wibo.
-saja hardo jike ruli,
-frame Ceft raca havi mexa,
-dape hardo jike ruli.
-saja laiti Cisa,
+laza wibo,
+frame Ceft raca foki matx voixa,
+debe wibo.
+laza hardo fibe ruli,
+frame Ceft raca havi fota,
+debe hardo fibe ruli.
+laza Covi tuva,
 frame Ceft cik siki vita,
-dape laiti Cisa.
-jat riz mexi jike vita xeza,
-kima mor tavo frame xidi vita.
+debe Covi tuva.
+raz zig foti fibe vita weja,
+kima mor tavo frame jabi vita.
 
 ### 76
 
@@ -2202,16 +2202,16 @@ kima mor tavo frame xidi vita.
 > 強大處下，
 > 柔弱處上。
 
-xeza pize vita safto gije bupo,
-pize Cisa hardo gije stroqo.
-con ciqa gije grasa gije toka pize vita safto gije taco,
-pize Cisa paiso gije yaigdo.
-dape hardo gije stroqo ciqa foqa zife Cisa,
-safto gije bupo ciqa foqa zife vita.
-dape xene keba stroqo, riz moxi.
-xene toka stroqo, xefo.
-stroqa gije biga baCi pize yisa,
-safta gije bupa baCi pize niqa.
+weja yibe vita safto hije hoCo,
+yibe tuva hardo hije stroqo.
+con ciqa hije grasa hije toka yibe vita safto hije brato,
+yibe tuva haujo hije gampo.
+debe hardo hije stroqo ciqa roba vife tuva,
+safto hije hoCo ciqa roba vife vita.
+debe pixe kaisa stroqo, zig nuzi.
+pixe toka stroqo, roxo.
+stroqa hije biga saisi yibe geba,
+safta hije hoCa saisi yibe cema.
 
 ### 77
 
@@ -2231,21 +2231,21 @@ safta gije bupa baCi pize niqa.
 > 功成而不處，
 > 其不欲見賢耶。
 
-taqa zife xuma,
-doz hina semo frame daxi yofa!
-piba, presi hina dota.
-nifa, lifti hina.
+taqa vife xuma,
+hon hina semo frame roCi zaika!
+wena, presi hina dota.
+xesa, lifti hina.
 havi mora ciqa, lomi hina.
-riz fiza ciqa, lizi jike hina.
-taqa zife xuma,
-lomi mora gije lizi jike riz fiza.
-taqa zife xeza riz semo,
-lomi riz fiza jike yozi mora.
-wecxeza zetx havi mora jike yozi miza?
-jat havi taqa xeza.
-dape lud xeza mexi gije riz lini,
-goqa bajo gije riz baCi pize hina,
-doz hina riz bipi wexi geja.
+zig deza ciqa, zadi fibe hina.
+taqa vife xuma,
+lomi mora hije zadi fibe zig deza.
+taqa vife weja zig semo,
+lomi zig deza fibe refti mora.
+wecweja miz havi mora fibe refti leza?
+raz havi taqa weja.
+debe yot weja foti hije zig lini,
+goqa dizo hije zig saisi yibe hina,
+hon hina zig Caki nafi ziba.
 
 ### 78
 
@@ -2262,18 +2262,18 @@ doz hina riz bipi wexi geja.
 > 受國之不祥，是謂天下王。
 > 正言若反。
 
-safta gije bupa pize miza
-riz med ciqa moro frame wota,
-gije riz med ciqa zetx moxi hina pize jufi harda gije stroqa,
-riz havi ciqa jike sedji hina.
-bupa moxi stroqa,
-safta moxi harda,
-riz med xeza pize miza riz nomi,
-riz med xeza zetx mexi.
-dape lud xeza teCi,
-vogi juba zife landa, kugi kima maima zife landa.
-vogi vat saina zife landa, kugi kima zikta zife miza.
-pob ceva semo frame xuva.
+safta hije hoCa yibe leza
+zig med ciqa moro frame wota,
+hije zig med ciqa miz nuzi hina yibe rusi harda hije stroqa,
+zig havi ciqa fibe joiqi hina.
+hoCa nuzi stroqa,
+safta nuzi harda,
+zig med weja yibe leza zig nomi,
+zig med weja miz foti.
+debe yot weja mazi,
+vogi xara vife landa, kugi kima rauta vife landa.
+vogi vat saina vife landa, kugi kima ciga vife leza.
+yiq yeba semo frame xuva.
 
 ### 79
 
@@ -2287,15 +2287,15 @@ pob ceva semo frame xuva.
 > 天道無親，
 > 常與善人。
 
-xene jifki big heta,
-can kesi mor heta,
-doz zetx tavo?
-dape lud xeza hodi bep cena zife paja,
-gije riz presi xeza.
-havi faiqka xeza ruli paja,
-riz havi faiqka xeza ruli zadja.
-taqa zife xuma riz havi losa,
-Cik wime tav xeza.
+pixe paiCi big heta,
+bib kesi mor heta,
+hon miz tavo?
+debe yot weja hodi bep cena vife kufa,
+hije zig presi weja.
+havi kwuba weja ruli kufa,
+zig havi kwuba weja ruli voixa.
+taqa vife xuma zig havi losa,
+Cik wime tav weja.
 
 ### 80
 
@@ -2315,21 +2315,21 @@ Cik wime tav xeza.
 > 雞犬之聲相聞，
 > 民至老死不相往來。
 
-smol landa gije jec saja,
-meki havi tula zife vop yemp xeza gije riz yuzi,
-meki saja wempi Cisa gije riz fad muvi.
-xeq xene havi fofa gije mula,
-riz havi zuci hina plesa.
-xeq xene havi saba gije jova,
-riz havi wexi hina plesa.
-meki saja gok wuzi ropa gije yuzi hina.
-pugi Ceft fuda,
-wugi Ceft kloca,
+smol landa hije kij laza,
+meki havi tula vife vop yemp weja hije zig yuzi,
+meki laza cauni tuva hije zig fad muvi.
+gib pixe havi moja hije maima,
+zig havi dozi hina plesa.
+gib pixe havi saba hije yefa,
+zig havi nafi hina plesa.
+meki laza gok doji ropa hije yuzi hina.
+yaCi Ceft fuda,
+xofi Ceft kloca,
 reqi Ceft homa,
-gladi Ceft yugda.
-nen landa visi temkora,
-suma zife casa gije doga boji temkora,
-saja doCi mena gije Cisa gije riz yizbi temkora.
+babi Ceft groga.
+nen landa visi zegzkora,
+fona vife gula hije doga mugi zegzkora,
+laza nuxi ceza hije tuva hije zig kauqi zegzkora.
 
 ### 81
 
@@ -2347,16 +2347,16 @@ saja doCi mena gije Cisa gije riz yizbi temkora.
 > 聖人之道，
 > 為而不爭。
 
-toc ceva riz wugo,
-wug ceva riz toco.
-tav xeza riz yuni,
-yuni xeza riz tavo.
-nomi xeza riz wido,
-wid xeza riz nomi.
-lud xeza riz xuzi.
-baj mexi jike xeza, gije sefa mor havi.
-baj gevi jike xeza, gije sefa mor matxo.
-taqa zife xuma,
-raCi gije riz harmi.
-taqa zife lud xeza,
-mexi gije riz nazi.
+toc yeba zig xofo,
+xof yeba zig toco.
+tav weja zig taigi,
+taigi weja zig tavo.
+nomi weja zig wido,
+wid weja zig nomi.
+yot weja zig xuzi.
+diz foti fibe weja, hije sefa mor havi.
+diz gevi fibe weja, hije sefa mor matxo.
+taqa vife xuma,
+koji hije zig harmi.
+taqa vife yot weja,
+foti hije zig jovi.

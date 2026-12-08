@@ -82,7 +82,7 @@ const ENDINGS = new Set(['i', 'a', 'o', 'e'])
  * `form.csv` under its own name and needs no alias.
  */
 const ALIAS: Record<string, string> = {
-  ongoing: 'doing',
+  I: 'i',
 }
 
 const lines = (file: string) =>
@@ -131,10 +131,11 @@ const source = new Map<string, string>()
 const used = new Set<string>()
 
 const learn = (concept: string, got: string, from: string) => {
+  const key = concept.toLowerCase()
   used.add(got)
-  if (!form.has(concept)) {
-    form.set(concept, got)
-    source.set(concept, from)
+  if (!form.has(key)) {
+    form.set(key, got)
+    source.set(key, from)
   }
 }
 
@@ -200,7 +201,10 @@ for (const line of text.split('\n')) {
   }
 }
 
-const lookup = (root: string) => form.get(ALIAS[root] ?? root)
+const lookup = (root: string) => {
+  const key = (ALIAS[root] ?? root).toLowerCase()
+  return form.get(key)
+}
 
 const assigned: Array<[string, string, number]> = []
 const missing = [...uses]
