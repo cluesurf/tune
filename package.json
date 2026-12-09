@@ -162,7 +162,14 @@
     "v24:draft": "tsx case/v24/code/draft.ts",
     "v24:dirty": "tsx case/v24/code/dirty.ts",
     "v24:field-mineral": "tsx case/v24/code/field-mineral.ts",
-    "v24:book": "tsx case/v24/code/book.ts"
+    "v24:book": "tsx case/v24/code/book.ts",
+    "v24:naming:gold": "tsx case/v24/code/naming/gold.ts",
+    "v24:naming:profile": "tsx case/v24/code/naming/profile.ts",
+    "v24:naming:candidates": "tsx case/v24/code/naming/candidates.ts",
+    "v24:naming:score": "tsx case/v24/code/naming/score.ts",
+    "v24:naming:assign": "tsx case/v24/code/naming/assign.ts",
+    "v24:naming:review": "tsx case/v24/code/naming/review.ts",
+    "v24:naming:test": "tsx case/v24/code/naming/test.ts"
   },
   "devDependencies": {
     "compromise": "^14.15.0",
