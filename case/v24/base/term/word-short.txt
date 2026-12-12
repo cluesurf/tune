@@ -463,7 +463,6 @@ else                      pinned                      pinned at three sounds    
 explore                   pinned                      pinned at three sounds        verb            1     0
 minimum                   pinned                      pinned at three sounds        adjective       1     0
 north                     pinned                      pinned at three sounds        adjective       1     0
-obstacle                  pinned                      pinned at three sounds        noun            1     0
 parallel                  pinned                      pinned at three sounds        verb            1     0
 permanent                 pinned                      pinned at three sounds        adjective       1     0
 reflect                   pinned                      pinned at three sounds        verb            1     0
@@ -686,3 +685,16 @@ can                       grammar   concept.grammar   code.concept              
 he                        grammar   concept.grammar   code.concept                  pronoun         0    40
 may                       grammar   concept.grammar   code.concept                  modal           1    40
 she                       grammar   concept.grammar   code.concept                  pronoun         0    40
+half                      code      concept.quantity  code.concept                  noun           15    40
+kin                       code      concept.group     code.concept                  noun           10    40
+shoot_fire                code      concept.act       code.concept                  verb           10    40
+minute_time               code      concept.time      code.concept                  noun           10    40
+plane_aircraft            code      concept.artifact  code.concept                  noun           10    40
+board_plank               code      concept.artifact  code.concept                  noun           10    40
+story_floor               code      concept.artifact  code.concept                  noun           10    40
+cell_biology              code      concept.body      code.concept                  noun           10    40
+current_flow              code      concept.phenomenon code.concept                 noun           10    40
+hide_skin                 code      concept.substance code.concept                  noun           10    40
+beam_light                code      concept.phenomenon code.concept                 noun           10    40
+key_music                 code      concept.communication code.concept              noun           10    40
+staff_workers             code      concept.group     code.concept                  noun           10    40

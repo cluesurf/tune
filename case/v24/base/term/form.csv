@@ -1,5 +1,5 @@
 concept,form,sounds,why,uses,head
-person,xeC,3,by load,377,358
+person,koC,3,by load,377,358
 part,par,3,pinned,286,255
 thing,ciq,3,pinned,237,237
 state,sat,3,pinned,212,206
@@ -18,14 +18,14 @@ work,goq,3,pinned,145,109
 back,gok,3,pinned,151,104
 shape,gim,3,holds a short form,122,103
 study,hig,3,holds a short form,101,95
-piece,yeb,3,by load,98,92
+piece,maq,3,by load,98,92
 write,run,3,pinned,114,91
 change,kan,3,pinned,152,86
 line,lan,3,pinned,104,86
 talk,tak,3,pinned,142,86
-word,zok,3,by load,110,86
+word,naz,3,by load,110,86
 measure,jid,3,holds a short form,95,84
-together,Cok,3,by load,128,82
+together,pav,3,by load,128,82
 away,miq,3,holds a short form,119,80
 down,dot,3,pinned,120,80
 type,tap,3,pinned,85,80
@@ -36,52 +36,52 @@ space,pes,3,pinned,87,73
 cover,nim,3,holds a short form,95,70
 hold,hod,3,pinned,151,70
 in,nut,3,pinned,141,70
-light,bex,3,by load,199,68
+light,rox,3,by load,199,68
 amount,nat,3,pinned,70,67
 look,luk,3,pinned,94,67
 path,pac,3,pinned,75,67
-kind,cej,3,by load,94,66
-view,dac,3,by load,78,65
+kind,soz,3,by load,94,66
+view,tam,3,by load,78,65
 food,fud,3,echoes the english,97,64
 quality,pim,3,holds a short form,63,63
-item,fot,3,by load,65,62
+item,wej,3,by load,65,62
 idea,vik,3,holds a short form,63,56
 power,poq,3,pinned,67,53
 flow,fol,3,pinned,65,51
-box,jot,3,by load,58,49
-do,han,3,by load,66,49
+box,zoc,3,by load,58,49
+do,xad,3,by load,66,49
 life,vit,3,pinned,104,49
 body,vas,3,pinned,109,48
 side,xim,3,holds a short form,79,48
 use,yuz,3,pinned,68,48
 again,yim,3,holds a short form,258,47
 event,ven,3,pinned,52,47
-lay,koC,3,by load,61,47
-help,maq,3,by load,79,46
-picture,naz,3,by load,58,46
+lay,Cov,3,by load,61,47
+help,bej,3,by load,79,46
+picture,fok,3,by load,58,46
 style,zib,3,holds a short form,49,45
 force,fos,3,pinned,81,43
 lead,lad,3,pinned,56,43
-room,pav,3,by load,46,43
+room,gaz,3,by load,46,43
 science,ved,3,pinned,43,43
 water,wot,3,pinned,122,43
 order,dor,3,pinned,52,42
-show,rox,3,by load,92,42
-cut,soz,3,by load,101,41
-skill,tam,3,by load,60,41
+show,jok,3,by load,92,42
+cut,kus,3,by load,101,41
+skill,las,3,by load,60,41
 a,hic,3,holds a short form,4,40
-ability,lij,3,holds a short form,0,40
+ability,kiC,3,holds a short form,0,40
 able,vev,3,holds a short form,42,40
 action,kiq,3,pinned,0,40
 action_particular,siq,3,pinned,0,40
-action_particular_stuff,nif,3,holds a short form,0,40
-action_stuff,piC,3,holds a short form,0,40
-affinity,sex,3,holds a short form,0,40
+action_particular_stuff,lij,3,holds a short form,0,40
+action_stuff,nif,3,holds a short form,0,40
+affinity,piC,3,holds a short form,0,40
 agent,gaq,3,pinned,18,40
 all,con,3,pinned,18,40
-already,tix,3,holds a short form,0,40
+already,sex,3,holds a short form,0,40
 also,sej,3,pinned,0,40
-although,vac,3,holds a short form,0,40
+although,tix,3,holds a short form,0,40
 always,sij,3,holds a short form,7,40
 and,hij,3,pinned,3,40
 any,nec,3,pinned,5,40
@@ -93,14 +93,14 @@ aversion,vav,3,holds a short form,1,40
 aware,ran,3,pinned,7,40
 balance,ban,3,pinned,7,40
 ban,yis,3,holds a short form,1,40
-bearing,xem,3,holds a short form,0,40
+bearing,vac,3,holds a short form,0,40
 beat,bit,3,pinned,16,40
-because,yiz,3,holds a short form,0,40
+because,xem,3,holds a short form,0,40
 become,ciz,3,holds a short form,5,40
 belief,fic,3,pinned,0,40
 blame,diC,3,holds a short form,14,40
 both,jeb,3,holds a short form,4,40
-but,zet,3,holds a short form,0,40
+but,zet,3,pinned,0,40
 by,kif,3,pinned,18,40
 can,miz,3,pinned,16,40
 cause,kaz,3,pinned,50,40
@@ -116,13 +116,13 @@ debt,det,3,echoes the english,2,40
 degree,biz,3,holds a short form,1,40
 disease,gig,3,holds a short form,23,40
 doing,reC,3,pinned,0,40
-domain,Ced,3,holds a short form,0,40
-draft,bif,3,holds a short form,0,40
+domain,yiz,3,holds a short form,0,40
+draft,zev,3,holds a short form,0,40
 duty,wiz,3,holds a short form,6,40
 each,zeg,3,pinned,1,40
 edge,daj,3,pinned,35,40
 eight,sog,3,pinned,5,40
-either,cix,3,holds a short form,0,40
+either,Ced,3,holds a short form,0,40
 eleven,fef,3,pinned,0,40
 else,lis,3,pinned,1,40
 essence,cif,3,holds a short form,1,40
@@ -133,15 +133,15 @@ experience,zus,3,pinned,3,40
 fake,piz,3,holds a short form,21,40
 feature,kuq,3,pinned,6,40
 feature_particular,suq,3,pinned,0,40
-feature_particular_stuff,dez,3,holds a short form,0,40
-feature_stuff,fej,3,holds a short form,0,40
-featuring,gic,3,holds a short form,0,40
+feature_particular_stuff,bif,3,holds a short form,0,40
+feature_stuff,cix,3,holds a short form,0,40
+featuring,dez,3,holds a short form,0,40
 fee,deq,3,holds a short form,5,40
 female,fem,3,pinned,36,40
 few,niz,3,holds a short form,3,40
 fifteen,lep,3,pinned,0,40
 fill,fim,3,pinned,31,40
-finish,heg,3,holds a short form,0,40
+finish,fej,3,holds a short form,0,40
 five,ten,3,pinned,14,40
 flaw,kij,3,holds a short form,4,40
 for,xib,3,holds a short form,41,40
@@ -155,9 +155,9 @@ game,jif,3,holds a short form,22,40
 give,gev,3,pinned,145,40
 goal,gol,3,pinned,12,40
 habit,sic,3,holds a short form,2,40
-he,jev,3,holds a short form,0,40
+he,geg,3,holds a short form,0,40
 heart,mig,3,holds a short form,49,40
-holder,keq,3,holds a short form,0,40
+holder,heg,3,holds a short form,0,40
 home,hom,3,pinned,39,40
 how,fex,3,holds a short form,1,40
 i,mus,3,pinned,1,40
@@ -173,13 +173,13 @@ less,les,3,pinned,24,40
 like,lik,3,pinned,51,40
 link,liq,3,pinned,32,40
 male,mof,3,pinned,18,40
-manner,liC,3,holds a short form,0,40
-manner_particular,men,3,holds a short form,0,40
-manner_particular_stuff,nix,3,holds a short form,0,40
-manner_stuff,pem,3,holds a short form,0,40
+manner,jev,3,holds a short form,0,40
+manner_particular,keq,3,holds a short form,0,40
+manner_particular_stuff,liC,3,holds a short form,0,40
+manner_stuff,men,3,holds a short form,0,40
 many,gin,3,pinned,80,40
 material,kiz,3,holds a short form,22,40
-may,gij,3,holds a short form,1,40
+may,gij,3,pinned,1,40
 meat,biq,3,holds a short form,27,40
 method,gis,3,holds a short form,13,40
 mind,man,3,pinned,46,40
@@ -197,8 +197,8 @@ none,nan,3,echoes the english,0,40
 not,zig,3,pinned,1077,40
 object,kaq,3,pinned,52,40
 object_particular,saq,3,pinned,0,40
-object_particular_stuff,ras,3,holds a short form,0,40
-object_stuff,seC,3,holds a short form,0,40
+object_particular_stuff,nix,3,holds a short form,0,40
+object_stuff,pem,3,holds a short form,0,40
 of,vif,3,pinned,45,40
 office,vag,3,holds a short form,7,40
 often,ziC,3,holds a short form,6,40
@@ -206,10 +206,10 @@ one,med,3,pinned,84,40
 ongoing,dij,3,pinned,10,40
 only,raz,3,pinned,0,40
 or,den,3,pinned,1,40
-oriented,tij,3,holds a short form,0,40
+oriented,ras,3,holds a short form,0,40
 other,kor,3,pinned,12,40
 own,riz,3,holds a short form,21,40
-partly,vov,3,holds a short form,0,40
+partly,seC,3,holds a short form,0,40
 past,sut,3,pinned,14,40
 pause,pif,3,holds a short form,10,40
 period,Cis,3,holds a short form,15,40
@@ -218,31 +218,31 @@ practice,fep,3,holds a short form,14,40
 process,por,3,pinned,33,40
 product,lix,3,holds a short form,4,40
 progress,giv,3,holds a short form,5,40
-prone,wij,3,holds a short form,0,40
+prone,tij,3,holds a short form,0,40
 put,giq,3,holds a short form,58,40
 rate,rat,3,pinned,6,40
-recipient,xen,3,holds a short form,0,40
+recipient,vov,3,holds a short form,0,40
 record,mip,3,holds a short form,22,40
 repeat,rep,3,pinned,34,40
-resembling,yif,3,holds a short form,0,40
-resistant,zev,3,holds a short form,0,40
+resembling,wij,3,holds a short form,0,40
+resistant,xen,3,holds a short form,0,40
 result,seq,3,pinned,18,40
 rich,kix,3,holds a short form,12,40
 right,tid,3,holds a short form,44,40
 risk,rim,3,pinned,13,40
-rite,hen,3,holds a short form,1,40
+rite,gic,3,holds a short form,1,40
 route,rix,3,holds a short form,9,40
 same,sem,3,pinned,65,40
 sample,Civ,3,holds a short form,6,40
 seek,sik,3,pinned,11,40
 self,sef,3,pinned,47,40
 seven,heq,3,pinned,26,40
-several,Cep,3,holds a short form,0,40
-shaped,bix,3,holds a short form,0,40
+several,yif,3,holds a short form,0,40
+shaped,zec,3,holds a short form,0,40
 share,hid,3,holds a short form,56,40
-she,cij,3,holds a short form,0,40
+she,Cep,3,holds a short form,0,40
 should,xud,3,pinned,10,40
-since,dex,3,holds a short form,0,40
+since,bix,3,holds a short form,0,40
 six,kon,3,pinned,11,40
 skin,Cid,3,holds a short form,72,40
 so,deb,3,pinned,0,40
@@ -262,22 +262,22 @@ than,Can,3,echoes the english,10,40
 that,Cat,3,pinned,3,40
 the,dan,3,pinned,4,40
 then,Cen,3,echoes the english,0,40
-therefore,feC,3,holds a short form,0,40
+therefore,cij,3,holds a short form,0,40
 they,Cef,3,pinned,0,40
 thirteen,ceg,3,pinned,0,40
 this,kim,3,pinned,2,40
 three,dem,3,pinned,66,40
 to,fib,3,pinned,85,40
-token,jet,3,holds a short form,1,40
+token,hen,3,holds a short form,1,40
 tone,kup,3,pinned,15,40
 too,pib,3,pinned,23,40
-trace,kiC,3,holds a short form,1,40
+trace,jet,3,holds a short form,1,40
 twelve,xos,3,pinned,2,40
 two,noc,3,pinned,61,40
-undo,geg,3,holds a short form,0,40
+undo,dex,3,holds a short form,0,40
 unit,feq,3,holds a short form,25,40
-unless,heb,3,holds a short form,0,40
-until,jec,3,holds a short form,0,40
+unless,feC,3,holds a short form,0,40
+until,geb,3,holds a short form,0,40
 very,cit,3,pinned,21,40
 vibe,vab,3,pinned,1,40
 waste,vec,3,holds a short form,21,40
@@ -285,8 +285,8 @@ we,wol,3,pinned,0,40
 weave,wiv,3,echoes the english,7,40
 what,wec,3,pinned,1,40
 when,win,3,pinned,0,40
-where,keb,3,holds a short form,0,40
-whether,lem,3,holds a short form,0,40
+where,heb,3,holds a short form,0,40
+whether,jec,3,holds a short form,0,40
 who,liz,3,holds a short form,12,40
 whole,hol,3,pinned,20,40
 why,won,3,pinned,1,40
@@ -294,576 +294,563 @@ will,wul,3,pinned,7,40
 with,wim,3,pinned,37,40
 without,kid,3,holds a short form,50,40
 worth,zif,3,holds a short form,18,40
-worthy,meq,3,holds a short form,0,40
+worthy,keb,3,holds a short form,0,40
 would,wud,3,pinned,10,40
 yet,yet,3,echoes the english,1,40
 you,yar,3,pinned,1,40
 young,zit,3,holds a short form,36,40
 zero,yom,3,pinned,0,40
 love,lav,3,pinned,54,39
-clear,nij,3,holds a short form,87,38
-man,wej,3,by load,48,37
+clear,lem,3,holds a short form,87,38
+man,maz,3,by load,48,37
 off,von,3,pinned,53,36
 open,pon,3,pinned,72,36
-animal,xad,3,by load,63,35
-build,Cov,3,by load,52,35
-stick,zov,3,by load,54,35
-around,tiC,3,holds a short form,46,34
-break,bej,3,by load,79,34
+animal,naf,3,by load,63,35
+build,roj,3,by load,52,35
+stick,pax,3,by load,54,35
+around,meq,3,holds a short form,46,34
+break,sof,3,by load,79,34
 care,kar,3,pinned,53,34
-eat,fok,3,by load,46,34
-apart,voc,3,holds a short form,37,33
+eat,tad,3,by load,46,34
+apart,nij,3,holds a short form,37,33
 end,neq,3,pinned,66,33
 contain,ton,3,pinned,34,32
 number,num,3,pinned,58,32
 right_side,pob,3,pinned,44,32
 size,sip,3,pinned,40,32
-control,xeq,3,holds a short form,46,31
-hair,jok,3,by load,45,31
+control,voc,3,holds a short form,46,31
+hair,wom,3,by load,45,31
 know,nom,3,pinned,39,31
-set,wic,3,holds a short form,75,31
-be,yix,3,holds a short form,45,30
-case,las,3,by load,32,30
-condition,Cek,3,holds a short form,32,30
-fight,kus,3,by load,46,30
-mean,zec,3,holds a short form,44,30
+set,tiC,3,holds a short form,75,31
+be,wic,3,holds a short form,45,30
+case,zug,3,by load,32,30
+condition,yix,3,holds a short form,32,30
+fight,yes,3,by load,46,30
+mean,xeq,3,holds a short form,44,30
 good,tav,3,pinned,70,29
-level,cem,3,holds a short form,35,29
-people,maz,3,by load,44,29
-top,bij,3,holds a short form,51,29
+level,Cek,3,holds a short form,35,29
+people,Col,3,by load,44,29
+top,zad,3,holds a short form,51,29
 close,los,3,pinned,52,28
-say,naf,3,by load,47,28
+say,beC,3,by load,47,28
 spirit,jaq,3,pinned,40,28
-substance,pax,3,by load,29,28
+substance,caq,3,by load,29,28
 surface,suk,3,pinned,32,28
 device,mak,3,pinned,28,27
-fit,sof,3,by load,37,27
+fit,fof,3,by load,37,27
 pain,muz,3,pinned,39,27
-support,roj,3,by load,61,27
-air,tad,3,by load,86,26
-expert,yes,3,by load,26,26
-fire,wom,3,by load,60,26
+support,dom,3,by load,61,27
+air,gaf,3,by load,86,26
+expert,jov,3,by load,26,26
+fire,had,3,by load,60,26
 see,vis,3,pinned,43,26
-count,faf,3,holds a short form,43,25
+count,cem,3,holds a short form,43,25
 hit,hiq,3,pinned,59,25
-hole,zoc,3,by load,28,25
-over,dec,3,holds a short form,47,25
+hole,kuz,3,by load,28,25
+over,bij,3,holds a short form,47,25
 safe,saf,3,pinned,39,25
 base,bes,3,echoes the english,27,24
 book,buk,3,echoes the english,45,24
 child,kik,3,pinned,37,24
-meal,Col,3,by load,35,24
+meal,laz,3,by load,35,24
 on,nev,3,pinned,50,24
 step,tep,3,pinned,41,24
 stop,sop,3,pinned,83,24
-value,geb,3,holds a short form,37,24
+value,dec,3,holds a short form,37,24
 vehicle,yan,3,pinned,28,24
 voice,voz,3,pinned,35,24
-angle,caq,3,by load,30,23
-message,beC,3,by load,38,23
-go,dom,3,by load,57,22
-kill,fof,3,by load,31,22
-reason,hes,3,holds a short form,25,22
-bag,kuz,3,by load,24,21
-creature,laz,3,by load,21,21
+angle,nax,3,by load,30,23
+message,mav,3,by load,38,23
+go,paj,3,by load,57,22
+kill,roC,3,by load,31,22
+reason,faf,3,holds a short form,25,22
+bag,xaz,3,by load,24,21
+creature,yef,3,by load,21,21
 face,fes,3,pinned,35,21
-guide,jov,3,by load,30,21
-joy,had,3,by load,31,21
-money,gaz,3,by load,49,21
+guide,woq,3,by load,30,21
+joy,tas,3,by load,31,21
+money,soj,3,by load,49,21
 turn,tun,3,pinned,60,21
-bone,paj,3,by load,26,20
+bone,cag,3,by load,26,20
 cell,kox,3,pinned,31,20
-draw,mav,3,by load,38,20
-figure,roC,3,by load,24,20
+draw,zud,3,by load,38,20
+figure,fox,3,by load,24,20
 note,nos,3,pinned,25,20
 walk,wok,3,pinned,36,20
-weapon,soj,3,by load,24,20
-woman,nax,3,by load,35,20
+weapon,gaC,3,by load,24,20
+woman,Cud,3,by load,35,20
 bad,vat,3,pinned,172,19
-doctor,xaz,3,by load,21,19
-head,tas,3,by load,42,19
-paper,woq,3,by load,26,19
+doctor,kuf,3,by load,21,19
+head,has,3,by load,42,19
+paper,joc,3,by load,26,19
 sense,zox,3,pinned,25,19
-through,jag,3,holds a short form,23,19
-agree,gaf,3,by load,22,18
+through,hes,3,holds a short form,23,19
+agree,taz,3,by load,22,18
 create,bam,3,pinned,41,18
-metal,fox,3,by load,32,18
+metal,soC,3,by load,32,18
 mix,mim,3,pinned,77,18
 position,pot,3,pinned,21,18
-remove,yef,3,by load,172,18
+remove,maj,3,by load,172,18
 seed,sid,3,pinned,34,18
-shine,Cud,3,by load,37,18
-tight,cag,3,by load,33,18
-travel,zug,3,by load,38,18
-bird,kuf,3,by load,33,17
+shine,pog,3,by load,37,18
+tight,ruq,3,by load,33,18
+travel,naj,3,by load,38,18
+bird,yex,3,by load,33,17
 day,yam,3,pinned,29,17
-fact,pog,3,by load,19,17
-happy,has,3,by load,36,17
-heat,joc,3,by load,35,17
-leg,maj,3,by load,23,17
-load,naj,3,by load,20,17
+fact,bap,3,by load,19,17
+happy,wos,3,by load,36,17
+heat,xaf,3,by load,35,17
+leg,zup,3,by load,23,17
+load,Cup,3,by load,20,17
 machine,jip,3,pinned,26,17
-matter,soC,3,by load,18,17
+matter,doq,3,by load,18,17
 real,ral,3,pinned,23,17
-structure,kez,3,holds a short form,18,17
-task,ruq,3,by load,19,17
+structure,jag,3,holds a short form,18,17
+task,cab,3,by load,19,17
 wrong,raq,3,pinned,128,17
 ball,bal,3,pinned,16,16
-charge,zud,3,by load,19,16
-faith,wos,3,by load,25,16
+charge,kux,3,by load,19,16
+faith,haz,3,by load,25,16
 fear,fiC,3,pinned,31,16
 gain,gam,3,pinned,23,16
-happen,yex,3,by load,21,16
+happen,jol,3,by load,21,16
 mood,mud,3,echoes the english,20,16
-new,mep,3,holds a short form,120,16
-shake,taz,3,by load,34,16
+new,kez,3,holds a short form,120,16
+shake,foj,3,by load,34,16
 sheet,xit,3,echoes the english,18,16
-trait,nez,3,holds a short form,16,16
-age,peq,3,holds a short form,17,15
-bed,Cup,3,by load,36,15
-bug,foj,3,by load,20,15
+trait,mep,3,holds a short form,16,16
+age,nez,3,holds a short form,17,15
+bed,laj,3,by load,36,15
+bug,rug,3,by load,20,15
 code,kod,3,pinned,19,15
-deal,gaC,3,by load,18,15
-flower,bap,3,by load,31,15
-focus,raj,3,holds a short form,16,15
+deal,sum,3,by load,18,15
+flower,mom,3,by load,31,15
+focus,peq,3,holds a short form,16,15
 gas,gas,3,echoes the english,22,15
-insect,cab,3,by load,25,15
+insect,naC,3,by load,25,15
 limit,lim,3,pinned,20,15
 long,loq,3,echoes the english,67,15
-member,sab,3,holds a short form,15,15
-supply,doq,3,by load,21,15
+member,raj,3,holds a short form,15,15
+supply,pof,3,by load,21,15
 test,tes,3,pinned,26,15
 tube,tub,3,echoes the english,28,15
-answer,mom,3,by load,17,14
-attack,kux,3,by load,21,14
+answer,zuv,3,by load,17,14
+attack,xaC,3,by load,21,14
 breath,ruc,3,pinned,29,14
 call,kug,3,pinned,27,14
-class,laj,3,by load,18,14
-health,jol,3,by load,22,14
-high,tem,3,holds a short form,73,14
-join,vor,3,holds a short form,70,14
+class,yej,3,by load,18,14
+health,woz,3,by load,22,14
+high,sab,3,holds a short form,73,14
+join,tem,3,holds a short form,70,14
 match,mas,3,pinned,19,14
 pass,pas,3,echoes the english,24,14
 rock,rak,3,pinned,25,14
 run,rin,3,pinned,22,14
-tell,haz,3,by load,27,14
-bear,woz,3,by load,19,13
-birth,wem,3,holds a short form,21,13
-board,foC,3,by load,13,13
-carry,naC,3,by load,30,13
-copy,rug,3,by load,28,13
-craft,hax,3,by load,13,13
-design,yej,3,by load,16,13
-dirt,sum,3,by load,21,13
+tell,tax,3,by load,27,14
+bear,kuj,3,by load,19,13
+birth,vor,3,holds a short form,21,13
+board,wox,3,by load,13,13
+carry,Cuk,3,by load,30,13
+copy,foC,3,by load,28,13
+craft,xar,3,by load,13,13
+design,moq,3,by load,16,13
+dirt,hax,3,by load,21,13
 dish,dix,3,echoes the english,14,13
 effect,zak,3,pinned,13,13
-fold,tax,3,by load,21,13
-handle,zup,3,by load,15,13
+fold,jub,3,by load,21,13
+handle,nal,3,by load,15,13
 inside,tuq,3,pinned,54,13
-pot,Cuk,3,by load,14,13
-road,rod,3,echoes the english,27,13
-treat,cas,3,by load,14,13
-watch,pof,3,by load,29,13
-worry,xac,3,by load,19,13
-car,nal,3,by load,26,12
-coat,zuv,3,by load,14,12
-cook,lac,3,by load,29,12
+pot,pox,3,by load,14,13
+road,gom,3,by load,27,13
+treat,taj,3,by load,14,13
+watch,cas,3,by load,29,13
+worry,lac,3,by load,19,13
+car,caz,3,by load,26,12
+coat,kuC,3,by load,14,12
+cook,Cuf,3,by load,29,12
 death,tuv,3,pinned,27,12
 dog,dog,3,echoes the english,19,12
-example,yij,3,holds a short form,15,12
+example,xeg,3,holds a short form,15,12
 feel,fiq,3,pinned,35,12
 field,cuv,3,pinned,14,12
-foot,kuj,3,by load,30,12
-hand,jub,3,by load,45,12
+foot,zuc,3,by load,30,12
+hand,yeC,3,by load,45,12
 individual,baq,3,pinned,12,12
-interest,Cuf,3,by load,14,12
+interest,mog,3,by load,14,12
 leaf,lif,3,pinned,20,12
-learn,pox,3,by load,24,12
-moment,zad,3,holds a short form,12,12
-pay,taj,3,by load,24,12
+learn,dob,3,by load,24,12
+moment,yij,3,holds a short form,12,12
+pay,fum,3,by load,24,12
 read,rid,3,pinned,19,12
-sell,wox,3,by load,19,12
-shell,yeC,3,by load,15,12
-sick,moq,3,by load,28,12
+sell,gon,3,by load,19,12
+shell,jut,3,by load,15,12
+sick,bav,3,by load,28,12
 store,tor,3,pinned,26,12
-sugar,bav,3,by load,14,12
-want,xeg,3,holds a short form,19,12
-well,xar,3,by load,19,12
-arrange,jut,3,by load,19,11
-bind,poj,3,by load,15,11
+sugar,non,3,by load,14,12
+want,wem,3,holds a short form,19,12
+well,haj,3,by load,19,12
+arrange,xon,3,by load,19,11
+bind,fun,3,by load,15,11
 bright,mar,3,pinned,28,11
-crowd,non,3,by load,16,11
-desire,tac,3,by load,14,11
+crowd,dos,3,by load,16,11
+desire,juk,3,by load,14,11
 drug,som,3,pinned,16,11
-effort,xon,3,by load,12,11
+effort,nop,3,by load,12,11
 energy,xiq,3,pinned,16,11
-enough,biC,3,holds a short form,15,11
-fat,dob,3,by load,26,11
-fish,haj,3,by load,21,11
-fluid,woj,3,by load,14,11
-frame,zuc,3,by load,11,11
-honor,mog,3,by load,18,11
+enough,zap,3,holds a short form,15,11
+fat,rup,3,by load,26,11
+fish,woj,3,by load,21,11
+fluid,lon,3,by load,14,11
+frame,rus,3,by load,11,11
+honor,caf,3,by load,18,11
 hope,hop,3,pinned,14,11
-meet,gom,3,by load,22,11
-muscle,fum,3,by load,26,11
-notice,ceq,3,holds a short form,15,11
-organ,yag,3,by load,12,11
-partner,rup,3,by load,15,11
-poison,kuC,3,by load,19,11
-secret,caz,3,by load,35,11
+meet,tac,3,by load,22,11
+muscle,sub,3,by load,26,11
+notice,biC,3,holds a short form,15,11
+organ,poC,3,by load,12,11
+partner,gob,3,by load,15,11
+poison,yag,3,by load,19,11
+secret,poj,3,by load,35,11
 send,sed,3,pinned,34,11
-trouble,sub,3,by load,15,11
+trouble,hac,3,by load,15,11
 true,toc,3,pinned,20,11
 understand,das,3,pinned,17,11
 wave,wev,3,pinned,25,11
-allow,jab,3,holds a short form,21,10
-ask,poC,3,by load,21,10
+allow,fax,3,holds a short form,21,10
+ask,fug,3,by load,21,10
 center,vaq,3,pinned,21,10
-circle,fun,3,by load,28,10
-crime,gob,3,by load,11,10
-deep,fax,3,holds a short form,57,10
+circle,woc,3,by load,28,10
+crime,dof,3,by load,11,10
+deep,ceq,3,holds a short form,57,10
 direct,dim,3,pinned,13,10
-drive,gon,3,by load,25,10
+drive,xoq,3,by load,25,10
 fall,zor,3,pinned,26,10
 find,fan,3,pinned,25,10
-fix,caf,3,by load,35,10
-fly,lon,3,by load,22,10
-fun,rus,3,by load,20,10
-gather,hac,3,by load,25,10
-heal,sux,3,by load,19,10
-hurt,dos,3,by load,33,10
-judge,leq,3,holds a short form,19,10
-letter,tom,3,by load,19,10
-mass,baj,3,by load,16,10
+fix,sux,3,by load,35,10
+fly,cax,3,by load,22,10
+fun,juf,3,by load,20,10
+gather,yab,3,by load,25,10
+heal,moz,3,by load,19,10
+hurt,tom,3,by load,33,10
+judge,gez,3,holds a short form,19,10
+letter,noj,3,by load,19,10
+mass,toq,3,by load,16,10
 mouth,muc,3,pinned,18,10
 now,xom,3,pinned,14,10
-oil,woc,3,by load,18,10
-opinion,moz,3,by load,10,10
-pad,noj,3,by load,10,10
-promise,xoq,3,by load,17,10
+oil,pum,3,by load,18,10
+opinion,hoq,3,by load,10,10
+pad,juC,3,by load,10,10
+promise,ruz,3,by load,17,10
 pull,xop,3,pinned,42,10
 ring,riq,3,echoes the english,19,10
-ship,cax,3,by load,15,10
-smell,doz,3,by load,15,10
-strike,juk,3,by load,23,10
-swell,fug,3,by load,15,10
-teach,nop,3,by load,22,10
-text,juf,3,by load,11,10
-wall,yab,3,by load,17,10
-world,nex,3,holds a short form,14,10
-against,pum,3,by load,53,9
-anger,nuq,3,by load,11,9
-arm,yat,3,by load,19,9
+ship,xog,3,by load,15,10
+smell,yat,3,by load,15,10
+strike,baj,3,by load,23,10
+swell,caj,3,by load,15,10
+teach,doz,3,by load,22,10
+text,gos,3,by load,11,10
+wall,suj,3,by load,17,10
+world,jab,3,holds a short form,14,10
+against,lob,3,by load,53,9
+anger,goz,3,by load,11,9
+arm,wun,3,by load,19,9
 big,big,3,echoes the english,121,9
 bit,vij,3,pinned,9,9
-burn,suj,3,by load,32,9
-carbon,pun,3,by load,11,9
-cry,ruv,3,by load,11,9
-damage,caj,3,by load,15,9
-detail,dof,3,by load,15,9
-emotion,wun,3,by load,11,9
-glow,hoq,3,by load,15,9
-manage,juC,3,by load,14,9
-praise,lob,3,by load,14,9
+burn,nuq,3,by load,32,9
+carbon,loz,3,by load,11,9
+cry,moj,3,by load,11,9
+damage,xod,3,by load,15,9
+detail,yaz,3,by load,15,9
+emotion,nug,3,by load,11,9
+glow,bom,3,by load,15,9
+manage,cal,3,by load,14,9
+praise,dox,3,by load,14,9
 push,pex,3,pinned,33,9
 rise,rez,3,pinned,27,9
-round,ruz,3,by load,35,9
-search,xog,3,by load,22,9
-term,xod,3,by load,10,9
-throw,toq,3,by load,27,9
+round,mox,3,by load,35,9
+search,ruv,3,by load,22,9
+term,puq,3,by load,10,9
+throw,pun,3,by load,27,9
 tree,tok,3,pinned,24,9
-wing,mox,3,by load,13,9
+wing,fup,3,by load,13,9
 wish,wix,3,echoes the english,10,9
 year,yez,3,pinned,13,9
-appear,goz,3,by load,9,8
-band,moj,3,by load,13,8
-beauty,rux,3,by load,11,8
-boat,dox,3,by load,16,8
-bubble,fup,3,by load,15,8
-character,teq,3,holds a short form,9,8
-corner,com,3,by load,10,8
+appear,bop,3,by load,9,8
+band,fus,3,by load,13,8
+beauty,moC,3,by load,11,8
+boat,xoz,3,by load,16,8
+bubble,yaf,3,by load,15,8
+character,rac,3,holds a short form,9,8
+corner,wug,3,by load,10,8
 distance,sin,3,pinned,9,8
-earth,yaz,3,by load,40,8
-firm,cal,3,by load,22,8
-follow,rac,3,holds a short form,30,8
+earth,rux,3,by load,40,8
+firm,wuq,3,by load,22,8
+follow,leq,3,holds a short form,30,8
 function,fuq,3,pinned,10,8
 god,gad,3,pinned,21,8
-grow,saz,3,holds a short form,28,8
+grow,nex,3,holds a short form,28,8
 guess,ges,3,echoes the english,19,8
-issue,moC,3,by load,8,8
+issue,doC,3,by load,8,8
 key,cux,3,pinned,16,8
-label,nug,3,by load,12,8
-listen,sul,3,by load,11,8
+label,gof,3,by load,12,8
+listen,nub,3,by load,11,8
 pack,pak,3,echoes the english,8,8
 particle,rav,3,pinned,10,8
 pleasure,zim,3,pinned,11,8
-polite,wuq,3,by load,11,8
-price,doj,3,by load,10,8
+polite,pug,3,by load,11,8
+price,xof,3,by load,10,8
 question,hon,3,pinned,18,8
-race,hos,3,by load,9,8
+race,coq,3,by load,9,8
 red,red,3,pinned,28,8
 release,rem,3,pinned,18,8
-respect,fus,3,by load,10,8
-ride,xoz,3,by load,11,8
-sad,bom,3,by load,33,8
-scale,vub,3,holds a short form,8,8
-sex,yaf,3,by load,11,8
-shade,puq,3,by load,12,8
-shield,nub,3,by load,8,8
-slide,gos,3,by load,15,8
+respect,yax,3,by load,10,8
+ride,ruj,3,by load,11,8
+sad,sul,3,by load,33,8
+scale,saz,3,holds a short form,8,8
+sex,toz,3,by load,11,8
+shade,hos,3,by load,12,8
+shield,fuz,3,by load,8,8
+slide,com,3,by load,15,8
 sure,ket,3,pinned,14,8
-title,pug,3,by load,8,8
-wheel,loz,3,by load,15,8
-acid,tov,3,by load,8,7
+title,gox,3,by load,8,8
+wheel,doj,3,by load,15,8
+acid,muq,3,by load,8,7
 after,fap,3,pinned,34,7
 baby,pup,3,pinned,16,7
 beam,bim,3,echoes the english,8,7
-bite,gof,3,by load,11,7
-burst,toz,3,by load,17,7
-buy,coq,3,by load,12,7
-cake,wup,3,by load,8,7
-compound,cog,3,by load,7,7
+bite,fuf,3,by load,11,7
+burst,mum,3,by load,17,7
+buy,yaj,3,by load,12,7
+cake,nuz,3,by load,8,7
+compound,yaC,3,by load,7,7
 connect,kog,3,pinned,12,7
 destroy,xiv,3,pinned,13,7
-display,doC,3,by load,12,7
+display,bos,3,by load,12,7
 enter,neb,3,pinned,14,7
-fair,yax,3,by load,15,7
-flat,ruj,3,by load,36,7
+fair,wup,3,by load,15,7
+flat,lox,3,by load,36,7
 gap,gap,3,echoes the english,8,7
-grip,fuf,3,by load,7,7
-gun,wug,3,by load,16,7
+grip,boz,3,by load,7,7
+gun,pud,3,by load,16,7
 hate,het,3,pinned,11,7
-hue,gox,3,by load,7,7
-laugh,pud,3,by load,9,7
-murder,hof,3,by load,7,7
+hue,cob,3,by load,7,7
+laugh,loj,3,by load,9,7
+murder,duq,3,by load,7,7
 peace,him,3,pinned,15,7
-peak,xoC,3,by load,8,7
+peak,pus,3,by load,8,7
 quiet,xus,3,pinned,18,7
 rain,rex,3,pinned,12,7
 rest,req,3,pinned,15,7
-scent,mum,3,by load,10,7
+scent,hof,3,by load,10,7
 sea,xan,3,pinned,41,7
-season,yaj,3,by load,8,7
-shame,lox,3,by load,11,7
-soak,bop,3,by load,14,7
+season,toj,3,by load,8,7
+shame,goj,3,by load,11,7
+soak,xoC,3,by load,14,7
 soil,ris,3,pinned,9,7
-steady,xof,3,by load,16,7
+steady,tov,3,by load,16,7
 team,tim,3,echoes the english,11,7
-trip,boz,3,by load,8,7
+trip,wus,3,by load,8,7
 tune,kip,3,pinned,8,7
 wide,wid,3,pinned,29,7
-win,fuz,3,by load,12,7
+win,cog,3,by load,12,7
 wood,wod,3,pinned,34,7
-about,yiC,3,holds a short form,8,6
-aim,guq,3,by load,7,6
-alcohol,xup,3,by load,6,6
-approve,yog,3,by load,6,6
-arrive,Cak,3,holds a short form,6,6
-bar,xuq,3,by load,11,6
-bold,loC,3,by load,13,6
-bread,goj,3,by load,14,6
+about,vub,3,holds a short form,8,6
+aim,coz,3,by load,7,6
+alcohol,tus,3,by load,6,6
+approve,wuj,3,by load,6,6
+arrive,yiC,3,holds a short form,6,6
+bar,xug,3,by load,11,6
+bold,guq,3,by load,13,6
+bread,dug,3,by load,14,6
 calm,kam,3,pinned,33,6
-camera,xug,3,by load,8,6
-cap,hoC,3,by load,7,6
-capture,yoq,3,by load,8,6
-chamber,boj,3,by load,8,6
-city,nuf,3,by load,12,6
+camera,pux,3,by load,8,6
+cap,dut,3,by load,7,6
+capture,tut,3,by load,8,6
+chamber,wux,3,by load,8,6
+city,nux,3,by load,12,6
 confuse,kof,3,pinned,18,6
-course,zap,3,holds a short form,8,6
-document,cos,3,by load,8,6
-doubt,wen,3,holds a short form,10,6
-ear,nuz,3,by load,21,6
-element,boC,3,by load,6,6
-favor,nux,3,by load,9,6
-flavor,lum,3,by load,7,6
-fuel,coz,3,by load,6,6
-germ,bof,3,by load,17,6
-guilt,dub,3,by load,8,6
+course,wen,3,holds a short form,8,6
+document,xup,3,by load,8,6
+doubt,teq,3,holds a short form,10,6
+ear,hox,3,by load,21,6
+element,xuz,3,by load,6,6
+favor,hoC,3,by load,9,6
+flavor,gub,3,by load,7,6
+fuel,yob,3,by load,6,6
+germ,wuz,3,by load,17,6
+guilt,yog,3,by load,8,6
 have,hav,3,pinned,11,6
-hear,duq,3,by load,15,6
-instrument,dut,3,by load,6,6
-journey,dug,3,by load,10,6
-keep,loj,3,by load,27,6
-limb,gug,3,by load,6,6
-luck,mup,3,by load,7,6
-mad,mug,3,by load,13,6
+hear,bof,3,by load,15,6
+instrument,boC,3,by load,6,6
+journey,cos,3,by load,10,6
+keep,fux,3,by load,27,6
+limb,cof,3,by load,6,6
+luck,hun,3,by load,7,6
+mad,hoj,3,by load,13,6
 map,map,3,pinned,13,6
-meter,hun,3,by load,6,6
-night,wus,3,by load,19,6
+meter,dus,3,by load,6,6
+night,nuf,3,by load,19,6
 pattern,tan,3,pinned,8,6
-pile,nuj,3,by load,7,6
+pile,luq,3,by load,7,6
 pole,poz,3,pinned,7,6
-program,luq,3,by load,6,6
-purpose,bem,3,holds a short form,6,6
-reach,fux,3,by load,15,6
-role,mux,3,by load,6,6
-root,nuC,3,by load,6,6
-satisfy,box,3,by load,11,6
-scare,puf,3,by load,9,6
-shelter,fuj,3,by load,10,6
-shop,wuf,3,by load,9,6
+program,huq,3,by load,6,6
+purpose,zav,3,holds a short form,6,6
+reach,cot,3,by load,15,6
+role,lub,3,by load,6,6
+root,mul,3,by load,6,6
+satisfy,yoq,3,by load,11,6
+scare,mup,3,by load,9,6
+shelter,dub,3,by load,10,6
+shop,nuj,3,by load,9,6
 sing,git,3,pinned,9,6
-solid,hox,3,by load,14,6
-sorrow,cot,3,by load,11,6
-spell,fuC,3,by load,8,6
-spouse,pux,3,by load,7,6
-spray,tut,3,by load,7,6
-stable,wux,3,by load,7,6
-straight,cob,3,by load,17,6
-suit,goC,3,by load,10,6
-surgery,puj,3,by load,6,6
-sweet,pus,3,by load,21,6
-tie,yaC,3,by load,18,6
-tissue,puz,3,by load,12,6
-urge,wuz,3,by load,12,6
-vessel,hoj,3,by load,10,6
-wear,toj,3,by load,20,6
-wrap,muq,3,by load,22,6
-acknowledge,nul,3,by load,10,5
-across,gez,3,holds a short form,15,5
-add,ceb,3,holds a short form,27,5
-adorn,puC,3,by load,10,5
-algae,tuz,3,by load,10,5
-alkali,wuC,3,by load,10,5
-almond,xuc,3,by load,10,5
-along,jat,3,holds a short form,5,5
-amber,yot,3,by load,10,5
-amino,buq,3,by load,10,5
-antler,cox,3,by load,10,5
-anvil,duz,3,by load,10,5
-apex,tux,3,by load,10,5
-appease,yos,3,by load,10,5
-archipelago,bup,3,by load,10,5
-arid,coj,3,by load,10,5
-arrest,duf,3,by load,10,5
-aspen,guz,3,by load,10,5
-assess,hup,3,by load,10,5
-aurora,luz,3,by load,10,5
-avenue,tuj,3,by load,10,5
-bamboo,yoz,3,by load,10,5
-bank_river,cum,3,by load,10,5
-bark_dog,dux,3,by load,10,5
-barrel,guf,3,by load,10,5
-basalt,luf,3,by load,10,5
-basil,yof,3,by load,10,5
-bat_club,bus,3,by load,10,5
+solid,fuj,3,by load,14,6
+sorrow,box,3,by load,11,6
+spell,boj,3,by load,8,6
+spouse,mux,3,by load,7,6
+spray,nuC,3,by load,7,6
+stable,puj,3,by load,7,6
+straight,xuq,3,by load,17,6
+suit,fuC,3,by load,10,6
+surgery,nul,3,by load,6,6
+sweet,loC,3,by load,21,6
+tie,puz,3,by load,18,6
+tissue,puf,3,by load,12,6
+urge,wuf,3,by load,12,6
+vessel,gug,3,by load,10,6
+wear,mug,3,by load,20,6
+wrap,goC,3,by load,22,6
+across,dap,3,holds a short form,15,5
+add,Cak,3,holds a short form,27,5
+adorn,buq,3,by load,10,5
+algae,coj,3,by load,10,5
+alkali,duf,3,by load,10,5
+almond,guf,3,by load,10,5
+along,gex,3,holds a short form,5,5
+amber,hup,3,by load,10,5
+amino,luz,3,by load,10,5
+antler,tuj,3,by load,10,5
+anvil,yoz,3,by load,10,5
+apex,bup,3,by load,10,5
+archipelago,cum,3,by load,10,5
+arid,dux,3,by load,10,5
+arrest,gux,3,by load,10,5
+aspen,luf,3,by load,10,5
+aurora,yof,3,by load,10,5
+avenue,cun,3,by load,10,5
+bamboo,duj,3,by load,10,5
+bank_river,guC,3,by load,10,5
+bark_dog,hus,3,by load,10,5
+barrel,lux,3,by load,10,5
+basalt,yox,3,by load,10,5
+basil,bus,3,by load,10,5
+bat_club,cuq,3,by load,10,5
 bath,bac,3,echoes the english,10,5
-battle,cun,3,by load,10,5
-bear_carry,duj,3,by load,10,5
-beaver,gux,3,by load,10,5
-beet,hus,3,by load,10,5
-beetle,lux,3,by load,10,5
+battle,duC,3,by load,10,5
+bear_carry,gul,3,by load,10,5
+beaver,huz,3,by load,10,5
+beet,luj,3,by load,10,5
+beetle,yoj,3,by load,10,5
 before,bef,3,pinned,74,5
-blossom,yox,3,by load,10,5
-bother,buz,3,by load,10,5
-bow_bend,cuq,3,by load,10,5
-bow_knot,duC,3,by load,10,5
-brew,guC,3,by load,10,5
-broadcast,huz,3,by load,10,5
-bronze,luj,3,by load,10,5
-butterfly,yoj,3,by load,10,5
-can_container,buf,3,by load,10,5
-canal,cug,3,by load,10,5
-captive,dul,3,by load,10,5
-caress,gul,3,by load,10,5
-carpet,luC,3,by load,10,5
-cash,yoC,3,by load,10,5
-charcoal,bux,3,by load,10,5
-cherish,cut,3,by load,10,5
-chest_box,hux,3,by load,10,5
-chicken,yor,3,by load,10,5
-chromosome,buj,3,by load,10,5
-cipher,cus,3,by load,10,5
-cite,huj,3,by load,10,5
-classify,yum,3,by load,10,5
-club_group,buC,3,by load,10,5
+blossom,buz,3,by load,10,5
+bother,cug,3,by load,10,5
+bow_bend,dul,3,by load,10,5
+bow_knot,luC,3,by load,10,5
+brew,yoC,3,by load,10,5
+broadcast,buf,3,by load,10,5
+bronze,cut,3,by load,10,5
+butterfly,hux,3,by load,10,5
+can_container,yor,3,by load,10,5
+canal,bux,3,by load,10,5
+captive,cus,3,by load,10,5
+caress,huj,3,by load,10,5
+carpet,yum,3,by load,10,5
+cash,buj,3,by load,10,5
+charcoal,cuz,3,by load,10,5
+cherish,huC,3,by load,10,5
+chest_box,yun,3,by load,10,5
+chicken,buC,3,by load,10,5
+chromosome,cuj,3,by load,10,5
+cipher,hul,3,by load,10,5
+classify,yuq,3,by load,10,5
+club_group,cul,3,by load,10,5
 come,kom,3,pinned,27,5
-compile,cuz,3,by load,10,5
-console,huC,3,by load,10,5
-consolidate,yun,3,by load,10,5
-cornea,cuj,3,by load,10,5
-counsel,hul,3,by load,10,5
-covert,yuq,3,by load,10,5
-covet,cul,3,by load,10,5
-crane_machine,yug,3,by load,10,5
-cricket,yub,3,by load,10,5
-crisis,yut,3,by load,10,5
-curve,xuz,3,by load,22,5
+compile,yug,3,by load,10,5
+console,yub,3,by load,10,5
+consolidate,yut,3,by load,10,5
+cornea,yus,3,by load,10,5
+counsel,yuf,3,by load,10,5
+covert,yux,3,by load,10,5
+covet,yuj,3,by load,10,5
+crane_machine,yuC,3,by load,10,5
+curve,wuC,3,by load,22,5
 data,daq,3,pinned,12,5
-date_fruit,yus,3,by load,10,5
-decade,yuf,3,by load,10,5
-deduct,yux,3,by load,10,5
-delta,yuj,3,by load,10,5
-deposit,yuC,3,by load,10,5
 dune,dun,3,echoes the english,10,5
 eye,haq,3,pinned,53,5
 far,fad,3,pinned,40,5
 fig,fig,3,echoes the english,10,5
 hawk,hok,3,echoes the english,10,5
-holy,dap,3,holds a short form,26,5
+holy,bem,3,holds a short form,26,5
 hose,hoz,3,echoes the english,10,5
 lid,lid,3,echoes the english,10,5
 lose,lom,3,pinned,18,5
-loud,tus,3,by load,49,5
+loud,puC,3,by load,49,5
 magic,muj,3,pinned,12,5
-medicine,cof,3,by load,17,5
+medicine,bun,3,by load,17,5
 mess,mes,3,echoes the english,22,5
-music,wuj,3,by load,25,5
+music,tuz,3,by load,25,5
 nook,nak,3,echoes the english,10,5
 noose,nus,3,echoes the english,10,5
 parent,sas,3,pinned,6,5
-pick,lub,3,by load,11,5
-pure,faj,3,holds a short form,17,5
+pick,tux,3,by load,11,5
+pure,ceb,3,holds a short form,17,5
 receive,rek,3,pinned,8,5
-reduce,yob,3,by load,22,5
+reduce,xuc,3,by load,22,5
 shock,xak,3,echoes the english,16,5
-shove,xav,3,echoes the english,10,5
 sieve,siv,3,echoes the english,10,5
-still,hef,3,holds a short form,11,5
+still,faj,3,holds a short form,11,5
 thin,cin,3,echoes the english,49,5
 toad,tod,3,echoes the english,10,5
-try,dus,3,by load,13,5
-vote,mul,3,by load,11,5
-war,gub,3,by load,13,5
-weak,bun,3,by load,18,5
-wise,huq,3,by load,13,5
+try,cox,3,by load,13,5
+vote,yos,3,by load,11,5
+war,duz,3,by load,13,5
+weak,yot,3,by load,18,5
+wise,guz,3,by load,13,5
 above,suz,3,pinned,19,4
 absorb,bas,3,pinned,4,4
 accept,kak,3,pinned,10,4
 align,lag,3,pinned,4,4
-attention,tez,3,holds a short form,4,4
+attention,roq,3,holds a short form,4,4
 begin,kex,3,pinned,19,4
-bottom,mez,3,holds a short form,12,4
+bottom,kej,3,holds a short form,12,4
 choose,tox,3,pinned,13,4
-depend,pez,3,holds a short form,6,4
+depend,mez,3,holds a short form,6,4
 family,fam,3,pinned,16,4
 fool,ful,3,echoes the english,6,4
 front,keg,3,pinned,18,4
 gut,gut,3,pinned,8,4
 here,hem,3,pinned,5,4
-include,roq,3,holds a short form,6,4
-increase,lez,3,holds a short form,22,4
+include,nej,3,holds a short form,6,4
+increase,jat,3,holds a short form,22,4
 knead,nid,3,echoes the english,4,4
 lane,len,3,echoes the english,4,4
 near,nen,3,pinned,23,4
-pair,nej,3,holds a short form,11,4
+pair,lez,3,holds a short form,11,4
 possible,sos,3,pinned,9,4
-property,sax,3,holds a short form,5,4
+property,pez,3,holds a short form,5,4
 region,rej,3,pinned,8,4
 rhythm,rij,3,pinned,6,4
-rope,rop,3,echoes the english,8,4
 snake,his,3,pinned,5,4
 sun,san,3,pinned,59,4
-under,kej,3,holds a short form,58,4
+under,hef,3,holds a short form,58,4
 union,nun,3,pinned,4,4
 wait,wet,3,pinned,10,4
-behind,xep,3,holds a short form,6,3
+behind,vut,3,holds a short form,6,3
 between,ben,3,pinned,37,3
 chip,xap,3,pinned,4,3
 false,cet,3,pinned,46,3
 gold,gum,3,pinned,9,3
-large,vut,3,holds a short form,78,3
-low,weq,3,holds a short form,54,3
+large,sax,3,holds a short form,78,3
+low,tez,3,holds a short form,54,3
 middle,mod,3,pinned,29,3
 origin,ron,3,pinned,4,3
 presence,peb,3,pinned,3,3
@@ -875,19 +862,19 @@ rush,rax,3,echoes the english,4,3
 shed,xed,3,echoes the english,6,3
 solution,lot,3,pinned,4,3
 son,sod,3,pinned,6,3
-trigger,yem,3,holds a short form,3,3
+trigger,weq,3,holds a short form,3,3
 wake,bud,3,pinned,3,3
 west,web,3,pinned,4,3
 zone,zon,3,pinned,3,3
-affect,beq,3,holds a short form,3,2
+affect,zac,3,holds a short form,3,2
 black,bul,3,pinned,6,2
 bush,bax,3,echoes the english,4,2
 clue,kul,3,pinned,2,2
-combine,zav,3,holds a short form,17,2
+combine,xep,3,holds a short form,17,2
 complex,mop,3,pinned,4,2
 cross,kas,3,pinned,20,2
 dam,dam,3,echoes the english,2,2
-divide,Cav,3,holds a short form,8,2
+divide,yem,3,holds a short form,8,2
 dock,dak,3,echoes the english,5,2
 garden,gan,3,pinned,4,2
 gate,get,3,pinned,3,2
@@ -912,25 +899,25 @@ tooth,tuc,3,echoes the english,7,2
 volume,vom,3,pinned,2,2
 white,wiq,3,pinned,8,2
 yes,yas,3,pinned,4,2
-approach,kec,3,holds a short form,3,1
+approach,hex,3,holds a short form,3,1
 attract,top,3,pinned,7,1
 axis,kaC,3,pinned,1,1
 beg,beg,3,echoes the english,2,1
 blue,bag,3,pinned,1,1
-category,tef,3,holds a short form,1,1
+category,pej,3,holds a short form,1,1
 cave,kev,3,echoes the english,5,1
 compare,kop,3,pinned,2,1
-concept,vuk,3,holds a short form,1,1
+concept,saj,3,holds a short form,1,1
 continue,koz,3,pinned,6,1
 dark,ram,3,pinned,16,1
 dawn,don,3,echoes the english,3,1
 dig,dig,3,echoes the english,11,1
-early,faC,3,holds a short form,18,1
+early,beq,3,holds a short form,18,1
 east,rog,3,pinned,1,1
 empty,xun,3,pinned,19,1
 exist,kes,3,pinned,1,1
 exit,bon,3,pinned,2,1
-fate,pej,3,holds a short form,2,1
+fate,lef,3,holds a short form,2,1
 father,dad,3,pinned,4,1
 frequency,fek,3,pinned,1,1
 general,geq,3,pinned,3,1
@@ -939,13 +926,12 @@ green,gun,3,pinned,3,1
 gull,gal,3,echoes the english,1,1
 haze,hez,3,echoes the english,1,1
 hop,hap,3,pinned,1,1
-hour,weg,3,holds a short form,1,1
+hour,tef,3,holds a short form,1,1
 hug,hag,3,echoes the english,2,1
 hull,hal,3,echoes the english,1,1
 hum,ham,3,echoes the english,1,1
 identity,din,3,pinned,1,1
 inhale,sep,3,pinned,2,1
-keen,kin,3,echoes the english,3,1
 lash,lax,3,echoes the english,1,1
 loose,lus,3,echoes the english,11,1
 lung,laq,3,echoes the english,4,1
@@ -958,41 +944,43 @@ next,gen,3,pinned,22,1
 oppose,pom,3,pinned,8,1
 pig,pig,3,echoes the english,6,1
 pool,pul,3,pinned,1,1
-prevent,hex,3,holds a short form,10,1
-principle,xes,3,holds a short form,1,1
-produce,lef,3,holds a short form,3,1
-rotate,jaf,3,holds a short form,4,1
-sacred,gex,3,holds a short form,14,1
+prevent,faC,3,holds a short form,10,1
+principle,vuk,3,holds a short form,1,1
+produce,jav,3,holds a short form,3,1
+rotate,gej,3,holds a short form,4,1
+sacred,ces,3,holds a short form,14,1
 seize,siz,3,echoes the english,4,1
 select,lek,3,pinned,2,1
 sheath,xic,3,echoes the english,1,1
 shore,xor,3,echoes the english,2,1
-shrink,saj,3,holds a short form,2,1
+shrink,mef,3,holds a short form,2,1
 silver,var,3,pinned,1,1
-similar,mef,3,holds a short form,3,1
+similar,kec,3,holds a short form,3,1
 sky,xum,3,pinned,22,1
 soul,sol,3,pinned,4,1
 span,pan,3,pinned,1,1
 specific,pef,3,pinned,2,1
 thick,cik,3,echoes the english,14,1
-till,yen,3,holds a short form,1,1
-tiny,ces,3,holds a short form,76,1
+till,weg,3,holds a short form,1,1
+tiny,Cav,3,holds a short form,76,1
 toss,tos,3,echoes the english,3,1
 universe,jul,3,pinned,3,1
-valid,zac,3,holds a short form,1,1
+valid,xes,3,holds a short form,1,1
 womb,wum,3,echoes the english,2,1
 yellow,yul,3,pinned,8,1
 active,tip,3,pinned,0,0
-actual,Cod,3,holds a short form,0,0
-ago,cev,3,holds a short form,0,0
+actual,sal,3,holds a short form,0,0
+ago,tej,3,holds a short form,0,0
 algorithm,rig,3,pinned,0,0
-almost,jaC,3,holds a short form,2,0
+almost,gec,3,holds a short form,2,0
 among,mag,3,pinned,3,0
-assume,hej,3,holds a short form,3,0
-attribute,foq,3,holds a short form,0,0
+assume,daz,3,holds a short form,3,0
+attribute,vuc,3,holds a short form,0,0
+beam_light,mex,3,holds a short form,1,0
 bean,bin,3,echoes the english,2,0
-belong,lex,3,holds a short form,2,0
+belong,hej,3,holds a short form,2,0
 below,zis,3,pinned,37,0
+board_plank,paq,3,holds a short form,1,0
 bog,bog,3,echoes the english,0,0
 boom,bum,3,pinned,0,0
 border,bor,3,pinned,0,0
@@ -1002,19 +990,21 @@ buzz,baz,3,echoes the english,3,0
 byte,veb,3,pinned,0,0
 capability,pab,3,pinned,0,0
 capacity,kaj,3,pinned,0,0
+cell_biology,rot,3,holds a short form,1,0
 cod,kad,3,echoes the english,0,0
 conscious,hum,3,pinned,2,0
 constraint,nor,3,pinned,0,0
 contact,koq,3,pinned,1,0
-contradict,gec,3,holds a short form,0,0
+contradict,wez,3,holds a short form,0,0
 convert,nov,3,pinned,1,0
 copper,kis,3,pinned,1,0
-correspond,heC,3,holds a short form,0,0
+correspond,xef,3,holds a short form,0,0
 cosine,pit,3,pinned,0,0
+current_flow,saC,3,holds a short form,1,0
 dash,dax,3,echoes the english,2,0
 daughter,des,3,pinned,0,0
-decrease,mex,3,holds a short form,2,0
-depart,jal,3,holds a short form,0,0
+decrease,jac,3,holds a short form,2,0
+depart,yeg,3,holds a short form,0,0
 detect,dek,3,pinned,1,0
 differ,dif,3,pinned,0,0
 digit,jis,3,pinned,1,0
@@ -1023,14 +1013,14 @@ discrete,dej,3,pinned,0,0
 divine,dev,3,pinned,6,0
 dove,dav,3,echoes the english,0,0
 dull,dal,3,echoes the english,9,0
-during,kaf,3,holds a short form,0,0
-entity,lej,3,holds a short form,0,0
-era,saC,3,holds a short form,1,0
+during,zok,3,holds a short form,0,0
+entity,Cop,3,holds a short form,0,0
+era,tex,3,holds a short form,1,0
 eternal,xas,3,pinned,0,0
 ever,peC,3,pinned,0,0
-evidence,mej,3,holds a short form,0,0
-except,ros,3,holds a short form,0,0
-exclude,sal,3,holds a short form,0,0
+evidence,bez,3,holds a short form,0,0
+except,cex,3,holds a short form,0,0
+exclude,fob,3,holds a short form,0,0
 exhale,pos,3,pinned,0,0
 explore,rom,3,pinned,1,0
 finite,fin,3,pinned,0,0
@@ -1039,71 +1029,77 @@ gag,gag,3,echoes the english,0,0
 goat,got,3,echoes the english,0,0
 goose,gus,3,echoes the english,0,0
 gray,gaj,3,pinned,1,0
+half,vuv,3,holds a short form,1,0
 heave,hiv,3,echoes the english,0,0
 heaven,xam,3,pinned,7,0
 hell,gax,3,pinned,0,0
+hide_skin,wes,3,holds a short form,1,0
 hood,hud,3,echoes the english,3,0
 hoof,huf,3,echoes the english,1,0
 ignorant,dib,3,pinned,0,0
-illusion,tej,3,holds a short form,0,0
+illusion,job,3,holds a short form,0,0
 imagine,xig,3,pinned,2,0
-imply,vuc,3,holds a short form,0,0
-infer,wez,3,holds a short form,0,0
+imply,koj,3,holds a short form,0,0
+infer,meC,3,holds a short form,0,0
 infinite,gix,3,pinned,0,0
-influence,tex,3,holds a short form,1,0
-intend,vuv,3,holds a short form,1,0
+influence,xez,3,holds a short form,1,0
+intend,yeq,3,holds a short form,1,0
 intersection,nin,3,pinned,0,0
-interval,xef,3,holds a short form,0,0
+interval,nas,3,holds a short form,0,0
 intuition,mun,3,pinned,0,0
 inverse,zar,3,pinned,0,0
+key_music,zot,3,holds a short form,1,0
+kin,kin,3,echoes the english,1,0
 lap,lap,3,echoes the english,0,0
-late,daz,3,holds a short form,7,0
+late,Car,3,holds a short form,7,0
 leap,lip,3,echoes the english,1,0
 left,bep,3,pinned,0,0
-let,gej,3,holds a short form,6,0
+let,cez,3,holds a short form,6,0
 loaf,lof,3,echoes the english,0,0
+loom,lum,3,echoes the english,1,0
 lore,lor,3,echoes the english,0,0
 math,mac,3,pinned,0,0
 maximum,mon,3,pinned,0,0
-maybe,yeg,3,holds a short form,0,0
+maybe,rof,3,holds a short form,0,0
 merge,mem,3,pinned,0,0
 minimum,nem,3,pinned,1,0
-minute,zot,3,holds a short form,0,0
-mirror,wes,3,holds a short form,1,0
+minute,soq,3,holds a short form,0,0
+minute_time,Cod,3,holds a short form,1,0
+mirror,cev,3,holds a short form,1,0
 moss,mos,3,echoes the english,0,0
-multiply,Cop,3,holds a short form,0,0
+multiply,teC,3,holds a short form,0,0
 myth,mic,3,echoes the english,0,0
-necessary,bez,3,holds a short form,0,0
+necessary,wex,3,holds a short form,0,0
 negative,dum,3,pinned,0,0
 network,net,3,pinned,0,0
 neutral,naq,3,pinned,3,0
 node,nod,3,pinned,0,0
 north,yin,3,pinned,1,0
-obstacle,bos,3,pinned,1,0
-old,Car,3,holds a short form,39,0
-opposite,cez,3,holds a short form,12,0
+old,yen,3,holds a short form,39,0
+opposite,zob,3,holds a short form,12,0
 orange,jan,3,pinned,1,0
 paradise,jin,3,pinned,0,0
 parallel,pam,3,pinned,1,0
 passive,pat,3,pinned,0,0
 peg,peg,3,echoes the english,0,0
-per,cex,3,holds a short form,0,0
-perceive,fob,3,holds a short form,0,0
+per,xeC,3,holds a short form,0,0
+perceive,yeb,3,holds a short form,0,0
 perfect,kax,3,pinned,8,0
-perhaps,job,3,holds a short form,0,0
+perhaps,zov,3,holds a short form,0,0
 permanent,yaq,3,pinned,1,0
 perpendicular,dit,3,pinned,0,0
 persist,res,3,pinned,0,0
+plane_aircraft,foq,3,holds a short form,1,0
 plural,mis,3,pinned,0,0
 positive,mid,3,pinned,7,0
 previous,nog,3,pinned,0,0
-proportion,xez,3,holds a short form,1,0
+proportion,heC,3,holds a short form,1,0
 purple,pin,3,pinned,1,0
-quantity,koj,3,holds a short form,0,0
-quite,meC,3,holds a short form,0,0
-rare,yeq,3,holds a short form,1,0
-rather,nas,3,holds a short form,0,0
-ratio,rof,3,holds a short form,0,0
+quantity,Cok,3,holds a short form,0,0
+quite,bex,3,holds a short form,0,0
+rare,jal,3,holds a short form,1,0
+rather,cej,3,holds a short form,0,0
+ratio,dac,3,holds a short form,0,0
 realm,rum,3,pinned,0,0
 recursion,ken,3,pinned,0,0
 reference,rif,3,pinned,0,0
@@ -1111,30 +1107,34 @@ reflect,ref,3,pinned,1,0
 reject,jek,3,pinned,3,0
 repel,pet,3,pinned,0,0
 rip,rip,3,echoes the english,0,0
+robe,rob,3,echoes the english,1,0
 sag,sag,3,echoes the english,0,0
 separate,bed,3,pinned,14,0
+shoot_fire,kaf,3,holds a short form,1,0
 sine,tuk,3,pinned,0,0
 sink,sek,3,pinned,3,0
 sixteen,wov,3,pinned,0,0
 soothe,suC,3,echoes the english,5,0
 spec,ses,3,pinned,0,0
-subtract,soq,3,holds a short form,0,0
+staff_workers,lej,3,holds a short form,1,0
+story_floor,mej,3,holds a short form,1,0
+subtract,fot,3,holds a short form,0,0
 surf,suf,3,pinned,0,0
-symmetry,teC,3,holds a short form,0,0
+symmetry,han,3,holds a short form,0,0
 tangent,kap,3,pinned,0,0
 tech,tek,3,pinned,0,0
 threshold,led,3,pinned,1,0
 thumb,cam,3,echoes the english,0,0
 tick,tik,3,echoes the english,0,0
 torture,cub,3,pinned,0,0
-transform,paq,3,holds a short form,2,0
+transform,lex,3,holds a short form,2,0
 uncertain,kun,3,pinned,0,0
 vague,veg,3,pinned,1,0
 vary,vaz,3,pinned,15,0
-via,wex,3,holds a short form,0,0
+via,jot,3,holds a short form,0,0
 void,vod,3,pinned,1,0
 weep,wip,3,echoes the english,0,0
-while,zob,3,holds a short form,1,0
+while,ros,3,holds a short form,1,0
 wig,wig,3,echoes the english,1,0
 yawn,yon,3,echoes the english,0,0
 place,ples,4,pinned,289,257
@@ -1220,66 +1220,66 @@ last,last,4,echoes the english,19,6
 please,bliz,4,pinned,8,6
 star,star,4,echoes the english,22,6
 throat,crot,4,echoes the english,15,6
-atom,sezb,4,by load,7,5
+atom,Caiv,4,by load,7,5
 beech,bitx,4,echoes the english,10,5
-benefit,daim,4,by load,5,5
+benefit,maim,4,by load,5,5
 billion,dolc,4,pinned,10,5
 bleak,blik,4,echoes the english,10,5
 blood,bloC,4,pinned,44,5
 blush,blax,4,echoes the english,10,5
-bow,zaik,4,by load,6,5
+bow,haim,4,by load,6,5
 brief,brif,4,pinned,9,5
-cart,maim,4,by load,8,5
-cast,tain,4,by load,7,5
+cart,vaid,4,by load,8,5
+cast,baim,4,by load,7,5
 chess,txes,4,echoes the english,10,5
 cleave,kliv,4,echoes the english,10,5
-conduct,feft,4,by load,5,5
-culture,vaip,4,by load,7,5
-cushion,geft,4,by load,5,5
-deed,hain,4,by load,5,5
-discriminate,Cint,4,by load,10,5
-disgust,bimp,4,by load,10,5
-dissect,cimp,4,by load,10,5
-distribute,dimp,4,by load,10,5
-dolphin,fimp,4,by load,10,5
-dominate,gimp,4,by load,10,5
-duck_crouch,hiqk,4,by load,10,5
-eclipse,jint,4,by load,10,5
-electron,kint,4,by load,10,5
-emit,nimp,4,by load,10,5
-enclosure,pint,4,by load,10,5
-engrave,rimp,4,by load,10,5
-enhance,simp,4,by load,10,5
-equip,tint,4,by load,10,5
-estuary,vint,4,by load,10,5
-even_flat,wimp,4,by load,10,5
-execute,ximp,4,by load,10,5
-exert,yimp,4,by load,10,5
-expedition,zint,4,by load,10,5
-explain,haim,4,by load,9,5
-factory,Citx,4,by load,10,5
-fair_market,bind,4,by load,10,5
-falcon,cind,4,by load,10,5
-fan_admirer,dind,4,by load,10,5
-fang,find,4,by load,10,5
-ferment,gind,4,by load,10,5
-file_rasp,higd,4,by load,10,5
-finance,jikt,4,by load,10,5
-fine_fee,kitx,4,by load,10,5
-flea,lind,4,by load,10,5
-fly_insect,miqk,4,by load,10,5
-formulate,nind,4,by load,10,5
+conduct,naig,4,by load,5,5
+cricket,Cint,4,by load,10,5
+crisis,bimp,4,by load,10,5
+culture,cezb,4,by load,7,5
+cushion,paiq,4,by load,5,5
+date_fruit,cimp,4,by load,10,5
+deed,reft,4,by load,5,5
+delta,dimp,4,by load,10,5
+deposit,fimp,4,by load,10,5
+discriminate,gimp,4,by load,10,5
+disgust,hiqk,4,by load,10,5
+dissect,jint,4,by load,10,5
+distribute,kint,4,by load,10,5
+dolphin,nimp,4,by load,10,5
+duck_crouch,pint,4,by load,10,5
+eclipse,rimp,4,by load,10,5
+electron,simp,4,by load,10,5
+emit,tint,4,by load,10,5
+engrave,vint,4,by load,10,5
+equip,wimp,4,by load,10,5
+estuary,ximp,4,by load,10,5
+even_flat,yimp,4,by load,10,5
+execute,zint,4,by load,10,5
+exert,Citx,4,by load,10,5
+expedition,bind,4,by load,10,5
+explain,naiq,4,by load,9,5
+factory,cind,4,by load,10,5
+fair_market,dind,4,by load,10,5
+falcon,find,4,by load,10,5
+fan_admirer,gind,4,by load,10,5
+fang,higd,4,by load,10,5
+ferment,jikt,4,by load,10,5
+file_rasp,kitx,4,by load,10,5
+fine_fee,lind,4,by load,10,5
+flea,miqk,4,by load,10,5
+fly_insect,nind,4,by load,10,5
 frugal,rind,4,by load,10,5
 fund,fand,4,echoes the english,5,5
 furrow,sind,4,by load,10,5
 galaxy,tidj,4,by load,10,5
 gasp,gasp,4,echoes the english,10,5
-gear,wezg,4,by load,7,5
+gear,deft,4,by load,7,5
 genus,vitx,4,by load,10,5
 geyser,xind,4,by load,10,5
-girl,naig,4,by load,8,5
+girl,xeft,4,by load,8,5
 glacier,yind,4,by load,10,5
-glance,jaup,4,by load,5,5
+glance,sezb,4,by load,5,5
 gnaw,zitx,4,by load,10,5
 grass,gras,4,echoes the english,14,5
 grave_serious,Cikt,4,by load,10,5
@@ -1291,2310 +1291,2349 @@ hub,jisk,4,by load,10,5
 hurl,kikt,4,by load,10,5
 husk,hask,4,echoes the english,10,5
 illuminate,liqk,4,by load,10,5
-implant,migd,4,by load,10,5
-important,nitx,4,by load,10,5
-incite,pidj,4,by load,10,5
-infect,Caud,4,by load,6,5
-infiltrate,riqk,4,by load,10,5
-infuse,tikt,4,by load,10,5
-inner,vikt,4,by load,10,5
-innovate,xiqk,4,by load,10,5
-intermediate,yiqk,4,by load,10,5
-ionize,zikt,4,by load,10,5
-irritate,Cisp,4,by load,10,5
-jam_fruit,cigd,4,by load,10,5
-jellyfish,digd,4,by load,10,5
-jury,figd,4,by load,10,5
-kelp,gigd,4,by load,10,5
-kernel,hisk,4,by load,10,5
-kitchen,jifk,4,by load,10,5
-kite,kisp,4,by load,10,5
-kite_bird,ligd,4,by load,10,5
-knot,xaim,4,by load,7,5
-lagoon,midj,4,by load,10,5
-lament,nisk,4,by load,10,5
-lead_metal,pikt,4,by load,10,5
-letter_mail,rigd,4,by load,10,5
-lichen,sigd,4,by load,10,5
-lie_recline,tisp,4,by load,10,5
+important,migd,4,by load,10,5
+incite,nitx,4,by load,10,5
+infect,jaud,4,by load,6,5
+infiltrate,pidj,4,by load,10,5
+infuse,riqk,4,by load,10,5
+inner,tikt,4,by load,10,5
+intermediate,vikt,4,by load,10,5
+ionize,xiqk,4,by load,10,5
+irritate,yiqk,4,by load,10,5
+jam_fruit,zikt,4,by load,10,5
+jellyfish,Cisp,4,by load,10,5
+kelp,cigd,4,by load,10,5
+kernel,digd,4,by load,10,5
+kitchen,figd,4,by load,10,5
+kite,gigd,4,by load,10,5
+kite_bird,hisk,4,by load,10,5
+knot,fezb,4,by load,7,5
+lagoon,jifk,4,by load,10,5
+lead_metal,kisp,4,by load,10,5
+letter_mail,ligd,4,by load,10,5
+lichen,midj,4,by load,10,5
+lie_recline,nisk,4,by load,10,5
 light_weight,lait,4,pinned,10,5
-like_enjoy,visk,4,by load,10,5
-literal,wigd,4,by load,10,5
-lock_hair,xigd,4,by load,10,5
-locust,yigd,4,by load,10,5
-log_record,zisp,4,by load,10,5
-lotus,Cizg,4,by load,10,5
-lower,cidj,4,by load,10,5
-lumber,fidj,4,by load,10,5
-lymph,gidj,4,by load,10,5
-match_flame,hizb,4,by load,10,5
-match_game,jent,4,by load,10,5
-mean_cruel,kizg,4,by load,10,5
-mellow,nizb,4,by load,10,5
-mercury,pizg,4,by load,10,5
+like_enjoy,pikt,4,by load,10,5
+literal,rigd,4,by load,10,5
+lock_hair,sigd,4,by load,10,5
+locust,tisp,4,by load,10,5
+log_record,visk,4,by load,10,5
+lotus,wigd,4,by load,10,5
+lower,xigd,4,by load,10,5
+lymph,yigd,4,by load,10,5
+match_flame,zisp,4,by load,10,5
+match_game,Cizg,4,by load,10,5
+mean_cruel,cidj,4,by load,10,5
+mellow,fidj,4,by load,10,5
+mercury,gidj,4,by load,10,5
 million,neqk,4,pinned,10,5
-mine_bomb,tizg,4,by load,10,5
-mint_coin,vizb,4,by load,10,5
-miserable,xisp,4,by load,10,5
-miss_long,yidj,4,by load,10,5
+mine_bomb,hizb,4,by load,10,5
+mint_coin,jent,4,by load,10,5
+miserable,kizg,4,by load,10,5
+miss_long,nizb,4,by load,10,5
 mist,mist,4,echoes the english,10,5
-mistake,zizg,4,by load,10,5
-mitochondrion,Cifk,4,by load,10,5
-moan,bizb,4,by load,10,5
-modify,cisk,4,by load,10,5
-mold_cast,gisk,4,by load,10,5
-mole,hift,4,by load,10,5
-mole_skin,jekt,4,by load,10,5
-mushroom,kifk,4,by load,10,5
-nail_pin,mizg,4,by load,10,5
-neutron,nifk,4,by load,10,5
-nimble,pifk,4,by load,10,5
-note_music,risk,4,by load,10,5
-nourish,sisk,4,by load,10,5
-oasis,tifk,4,by load,10,5
-olive,vifk,4,by load,10,5
-omit,wisk,4,by load,10,5
-organ_music,xizg,4,by load,10,5
-organize,zifk,4,by load,10,5
-ostrich,Cent,4,by load,10,5
-otter,bift,4,by load,10,5
-outer,cizb,4,by load,10,5
-ox,dizb,4,by load,10,5
-oxide,fizg,4,by load,10,5
-oxygen,gizb,4,by load,10,5
-palm_tree,hemp,4,by load,10,5
-panel,kaig,4,by load,5,5
-pants,jesp,4,by load,10,5
-park_stop,kent,4,by load,10,5
-parrot,lizg,4,by load,10,5
-patent,mift,4,by load,10,5
-peacock,nent,4,by load,10,5
-pear,rizb,4,by load,10,5
-pen_enclosure,sizb,4,by load,10,5
-penguin,temp,4,by load,10,5
-perish,wizb,4,by load,10,5
-photon,yizg,4,by load,10,5
-pigeon,zent,4,by load,10,5
-pitch_tar,Cetx,4,by load,10,5
-pitch_throw,bemp,4,by load,10,5
-platform,bain,4,by load,6,5
-pleasant,cift,4,by load,10,5
-pluck,dift,4,by load,10,5
-point_aim,fift,4,by load,10,5
-pollen,gift,4,by load,10,5
-ponder,hend,4,by load,10,5
-pool_share,jezg,4,by load,10,5
-pore,ketx,4,by load,10,5
-post,jaud,4,by load,9,5
-post_mail,memp,4,by load,10,5
-pounce,netx,4,by load,10,5
-present_show,petx,4,by load,10,5
+mistake,pizg,4,by load,10,5
+mitochondrion,tizg,4,by load,10,5
+moan,vizb,4,by load,10,5
+modify,xisp,4,by load,10,5
+mold_cast,yidj,4,by load,10,5
+mole,zizg,4,by load,10,5
+mole_skin,Cifk,4,by load,10,5
+mushroom,bizb,4,by load,10,5
+nail_pin,cisk,4,by load,10,5
+neutron,gisk,4,by load,10,5
+nimble,hift,4,by load,10,5
+note_music,jekt,4,by load,10,5
+nourish,kifk,4,by load,10,5
+oasis,mizg,4,by load,10,5
+olive,nifk,4,by load,10,5
+omit,pifk,4,by load,10,5
+organ_music,risk,4,by load,10,5
+organize,sisk,4,by load,10,5
+ostrich,tifk,4,by load,10,5
+otter,vifk,4,by load,10,5
+outer,wisk,4,by load,10,5
+ox,xizg,4,by load,10,5
+oxide,zifk,4,by load,10,5
+oxygen,Cent,4,by load,10,5
+palm_tree,bift,4,by load,10,5
+panel,tain,4,by load,5,5
+pants,cizb,4,by load,10,5
+park_stop,dizb,4,by load,10,5
+parrot,fizg,4,by load,10,5
+peacock,gizb,4,by load,10,5
+pear,hemp,4,by load,10,5
+pen_enclosure,jesp,4,by load,10,5
+penguin,kent,4,by load,10,5
+perish,lizg,4,by load,10,5
+photon,mift,4,by load,10,5
+pigeon,nent,4,by load,10,5
+pitch_tar,rizb,4,by load,10,5
+pitch_throw,sizb,4,by load,10,5
+platform,kaiq,4,by load,6,5
+pleasant,temp,4,by load,10,5
+pluck,wizb,4,by load,10,5
+point_aim,yizg,4,by load,10,5
+pollen,zent,4,by load,10,5
+ponder,Cetx,4,by load,10,5
+pool_share,bemp,4,by load,10,5
+pore,cift,4,by load,10,5
+post,rezg,4,by load,9,5
+post_mail,dift,4,by load,10,5
+pounce,fift,4,by load,10,5
+present_show,gift,4,by load,10,5
 press,pres,4,echoes the english,15,5
-press_news,sift,4,by load,10,5
-proceed,vedj,4,by load,10,5
-propel,wift,4,by load,10,5
-proton,xemp,4,by load,10,5
-pupa,yift,4,by load,10,5
-quarrel,zegd,4,by load,10,5
-quilt,Cekt,4,by load,10,5
-race_lineage,cemp,4,by load,10,5
-radiate,femp,4,by load,10,5
-rage,left,4,by load,5,5
-raven,gemp,4,by load,10,5
-realize,heqk,4,by load,10,5
-recent,jefk,4,by load,10,5
-recite,kekt,4,by load,10,5
-recur,lemp,4,by load,10,5
-reef,nest,4,by load,10,5
-regress,pekt,4,by load,10,5
-regret,paiq,4,by load,8,5
-religion,semp,4,by load,10,5
-resin,tetx,4,by load,10,5
-rest_remain,vekt,4,by load,10,5
-restrain,wemp,4,by load,10,5
-retina,xend,4,by load,10,5
-reverse,yend,4,by load,10,5
-ring_sound,zetx,4,by load,10,5
-rock_sway,Cesp,4,by load,10,5
-rod,main,4,by load,5,5
-row_oar,beqk,4,by load,10,5
-rubber,cend,4,by load,10,5
-salmon,deqk,4,by load,10,5
-salute,fend,4,by load,10,5
-satellite,gend,4,by load,10,5
-savage,hegd,4,by load,10,5
-savanna,jaid,4,by load,10,5
-scale_measure,kesk,4,by load,10,5
-scene,kaiq,4,by load,9,5
-seal_animal,megd,4,by load,10,5
-second,nezg,4,by load,10,5
-sentence,reqk,4,by load,10,5
-serve,reft,4,by load,8,5
-shed_drop,send,4,by load,10,5
-shirt,naib,4,by load,5,5
-shoot,tekt,4,by load,10,5
-sigh,vesp,4,by load,10,5
-sink_basin,wend,4,by load,10,5
-soar,xeqk,4,by load,10,5
-sole_only,yeqk,4,by load,10,5
-solitary,zesp,4,by load,10,5
-sparse,Cezg,4,by load,10,5
-spell_magic,begd,4,by load,10,5
-spore,ceqk,4,by load,10,5
-spring_coil,degd,4,by load,10,5
-spring_water,feqk,4,by load,10,5
-square_plaza,geqk,4,by load,10,5
-squid,hedj,4,by load,10,5
-squirrel,jaip,4,by load,10,5
-stage_theater,kezb,4,by load,10,5
-stammer,leqk,4,by load,10,5
-stamp_foot,medj,4,by load,10,5
-standard,yeft,4,by load,7,5
-state_polity,nefk,4,by load,10,5
-station,pezg,4,by load,10,5
-stern,regd,4,by load,10,5
-stick_adhere,seqk,4,by load,10,5
-still_yet,vezg,4,by load,10,5
-stimulate,weqk,4,by load,10,5
-stingy,xegd,4,by load,10,5
-stock_share,yegd,4,by load,10,5
-store_shop,zezg,4,by load,10,5
-strain_filter,Caid,4,by load,10,5
-strike_labor,besk,4,by load,10,5
-subdue,cegd,4,by load,10,5
-suit_fit,dedj,4,by load,10,5
-suit_law,fegd,4,by load,10,5
-sullen,gegd,4,by load,10,5
-superficial,hesk,4,by load,10,5
+press_news,hend,4,by load,10,5
+proceed,jezg,4,by load,10,5
+propel,ketx,4,by load,10,5
+proton,memp,4,by load,10,5
+pupa,netx,4,by load,10,5
+quarrel,petx,4,by load,10,5
+quilt,sift,4,by load,10,5
+race_lineage,vedj,4,by load,10,5
+radiate,wift,4,by load,10,5
+rage,vaip,4,by load,5,5
+raven,xemp,4,by load,10,5
+realize,yift,4,by load,10,5
+recent,zegd,4,by load,10,5
+recite,Cekt,4,by load,10,5
+recur,cemp,4,by load,10,5
+reef,femp,4,by load,10,5
+regret,yezb,4,by load,8,5
+religion,gemp,4,by load,10,5
+resin,heqk,4,by load,10,5
+rest_remain,jefk,4,by load,10,5
+restrain,kekt,4,by load,10,5
+retina,lemp,4,by load,10,5
+reverse,nest,4,by load,10,5
+ring_sound,pekt,4,by load,10,5
+rock_sway,semp,4,by load,10,5
+rod,wezg,4,by load,5,5
+row_oar,tetx,4,by load,10,5
+rubber,vekt,4,by load,10,5
+salmon,wemp,4,by load,10,5
+salute,xend,4,by load,10,5
+satellite,yend,4,by load,10,5
+savanna,zetx,4,by load,10,5
+scale_measure,Cesp,4,by load,10,5
+scene,sesk,4,by load,9,5
+seal_animal,beqk,4,by load,10,5
+second,cend,4,by load,10,5
+sentence,deqk,4,by load,10,5
+serve,zaip,4,by load,8,5
+shed_drop,fend,4,by load,10,5
+shirt,xaim,4,by load,5,5
+shoot,gend,4,by load,10,5
+sigh,hegd,4,by load,10,5
+sink_basin,jaid,4,by load,10,5
+soar,kesk,4,by load,10,5
+sole_only,megd,4,by load,10,5
+solitary,nezg,4,by load,10,5
+sparse,reqk,4,by load,10,5
+spell_magic,send,4,by load,10,5
+spore,tekt,4,by load,10,5
+spring_coil,vesp,4,by load,10,5
+spring_water,wend,4,by load,10,5
+square_plaza,xeqk,4,by load,10,5
+squid,yeqk,4,by load,10,5
+squirrel,zesp,4,by load,10,5
+stage_theater,Cezg,4,by load,10,5
+stamp_foot,begd,4,by load,10,5
+standard,gezg,4,by load,7,5
+state_polity,ceqk,4,by load,10,5
+station,degd,4,by load,10,5
+stern,feqk,4,by load,10,5
+stick_adhere,geqk,4,by load,10,5
+still_yet,hedj,4,by load,10,5
+stingy,jaip,4,by load,10,5
+stock_share,kezb,4,by load,10,5
+store_shop,leqk,4,by load,10,5
+strain_filter,medj,4,by load,10,5
+strike_labor,nefk,4,by load,10,5
+subdue,pezg,4,by load,10,5
+suit_fit,regd,4,by load,10,5
+suit_law,seqk,4,by load,10,5
+superficial,vezg,4,by load,10,5
 swan,swan,4,echoes the english,10,5
-synthetic,jaik,4,by load,10,5
-table_grid,kefk,4,by load,10,5
-talent,paig,4,by load,5,5
-tap_valve,legd,4,by load,10,5
-tear_eye,mesk,4,by load,10,5
-temple_head,naim,4,by load,10,5
-tensor,pefk,4,by load,10,5
-termite,redj,4,by load,10,5
-territory,sedj,4,by load,10,5
-testimony,tezg,4,by load,10,5
+synthetic,weqk,4,by load,10,5
+table_grid,xegd,4,by load,10,5
+talent,yeft,4,by load,5,5
+tap_valve,yegd,4,by load,10,5
+tear_eye,zezg,4,by load,10,5
+temple_head,Caid,4,by load,10,5
+tensor,besk,4,by load,10,5
+termite,cegd,4,by load,10,5
+territory,dedj,4,by load,10,5
 thorax,crak,4,pinned,10,5
 throne,cron,4,pinned,10,5
-tie_draw,vefk,4,by load,10,5
-tiger,wegd,4,by load,10,5
-tip_tilt,xesk,4,by load,10,5
-tire_weary,yedj,4,by load,10,5
-toast_drink,zefk,4,by load,10,5
-toward,Caip,4,by load,10,5
+tie_draw,fegd,4,by load,10,5
+tiger,gegd,4,by load,10,5
+tip_tilt,hesk,4,by load,10,5
+tire_weary,jaik,4,by load,10,5
+toast_drink,kefk,4,by load,10,5
+toward,legd,4,by load,10,5
 track,drak,4,pinned,9,5
-track_follow,bezb,4,by load,10,5
-train_teach,cedj,4,by load,10,5
-transcribe,hezb,4,by load,10,5
-transport,jaiv,4,by load,10,5
-treaty,kaim,4,by load,10,5
-trickle,mezb,4,by load,10,5
+track_follow,mesk,4,by load,10,5
+train_teach,naim,4,by load,10,5
+transcribe,pefk,4,by load,10,5
+transport,redj,4,by load,10,5
+treaty,sedj,4,by load,10,5
+trickle,tezg,4,by load,10,5
 trillion,bedj,4,pinned,10,5
-trunk_nose,nain,4,by load,10,5
-tundra,paim,4,by load,10,5
-underlie,rest,4,by load,10,5
-upper,tefk,4,by load,10,5
-uranium,xezb,4,by load,10,5
-vaccine,yesk,4,by load,10,5
-vanish,zaid,4,by load,10,5
-vault_leap,Caik,4,by load,10,5
-velvet,beft,4,by load,10,5
-venom,cesk,4,by load,10,5
-ventilate,dezb,4,by load,10,5
-verdict,fesk,4,by load,10,5
-version,cefk,4,by load,6,5
-violent,heft,4,by load,10,5
-violin,jaic,4,by load,10,5
-vision,lezb,4,by load,9,5
-vowel,kain,4,by load,10,5
-vulture,lesk,4,by load,10,5
-wake_trail,meft,4,by load,10,5
-wane,naiq,4,by load,10,5
+trunk_nose,vefk,4,by load,10,5
+tundra,wegd,4,by load,10,5
+underlie,xesk,4,by load,10,5
+upper,yedj,4,by load,10,5
+uranium,zefk,4,by load,10,5
+vaccine,Caip,4,by load,10,5
+vanish,bezb,4,by load,10,5
+vault_leap,cedj,4,by load,10,5
+velvet,hezb,4,by load,10,5
+venom,jaiv,4,by load,10,5
+ventilate,kaim,4,by load,10,5
+verdict,mezb,4,by load,10,5
+version,lezb,4,by load,6,5
+violent,nain,4,by load,10,5
+violin,paim,4,by load,10,5
+vision,taim,4,by load,9,5
+vowel,rest,4,by load,10,5
+vulture,tefk,4,by load,10,5
+wake_trail,xezb,4,by load,10,5
+wane,yesk,4,by load,10,5
 warm,worm,4,echoes the english,26,5
-warrant,rezg,4,by load,10,5
-watch_clock,sesk,4,by load,10,5
-wave_hand,taim,4,by load,10,5
-weary,vaid,4,by load,10,5
-weight,xeft,4,by load,10,5
-well_good,yezb,4,by load,10,5
-wetland,zaip,4,by load,10,5
-whet,Caiv,4,by load,10,5
-whimper,baim,4,by load,10,5
-whisker,cezb,4,by load,10,5
-willow,deft,4,by load,10,5
-wind_coil,fezb,4,by load,10,5
-winnow,gezg,4,by load,10,5
-agile,faib,4,by load,4,4
-alloy,gaiq,4,by load,4,4
-alone,dain,4,by load,10,4
-argue,taig,4,by load,7,4
-army,jauc,4,by load,4,4
-attain,kais,4,by load,4,4
-attitude,laiq,4,by load,4,4
-axe,maib,4,by load,4,4
-bald,pais,4,by load,4,4
-bark,raig,4,by load,4,4
+warrant,zaid,4,by load,10,5
+watch_clock,Caik,4,by load,10,5
+wave_hand,beft,4,by load,10,5
+weary,cesk,4,by load,10,5
+weight,dezb,4,by load,10,5
+well_good,fesk,4,by load,10,5
+wetland,heft,4,by load,10,5
+whisker,jaic,4,by load,10,5
+willow,kain,4,by load,10,5
+wind_coil,lesk,4,by load,10,5
+winnow,meft,4,by load,10,5
+agile,maig,4,by load,4,4
+alloy,nais,4,by load,4,4
+alone,main,4,by load,10,4
+argue,baiq,4,by load,7,4
+army,raiq,4,by load,4,4
+attain,saiq,4,by load,4,4
+attitude,vaic,4,by load,4,4
+axe,woin,4,by load,4,4
+bald,xaig,4,by load,4,4
+bark,yaiq,4,by load,4,4
 barn,barn,4,echoes the english,4,4
-barrier,saig,4,by load,4,4
-basket,taip,4,by load,4,4
-belly,vaud,4,by load,4,4
-beyond,vaik,4,by load,26,4
-blanket,woiq,4,by load,4,4
-bottle,xaib,4,by load,4,4
-bowl,baig,4,by load,6,4
-boy,vaic,4,by load,5,4
+barrier,zaud,4,by load,4,4
+basket,Cauv,4,by load,4,4
+belly,baib,4,by load,4,4
+beyond,cefk,4,by load,26,4
+blanket,caiq,4,by load,4,4
+bottle,daig,4,by load,4,4
+bowl,kaib,4,by load,6,4
+boy,baig,4,by load,5,4
 brain,bren,4,echoes the english,17,4
 broom,brum,4,echoes the english,4,4
-bucket,yaig,4,by load,4,4
-busy,zaup,4,by load,4,4
-cat,cain,4,by load,6,4
-challenge,daiq,4,by load,6,4
-chat,Cant,4,by load,4,4
-chatter,bait,4,by load,4,4
+bucket,faib,4,by load,4,4
+busy,gaiq,4,by load,4,4
+cat,maiq,4,by load,6,4
+challenge,nait,4,by load,6,4
+chat,jauc,4,by load,4,4
+chatter,kais,4,by load,4,4
 clash,klax,4,echoes the english,6,4
 cloak,klok,4,echoes the english,4,4
 clock,klak,4,echoes the english,4,4
-coal,caig,4,by load,4,4
-cold,weft,4,by load,22,4
+coal,laiq,4,by load,4,4
+cold,daim,4,by load,22,4
 command,faiq,4,pinned,6,4
-cough,daib,4,by load,4,4
-country,vaiv,4,by load,7,4
+cough,maib,4,by load,4,4
+country,caim,4,by load,7,4
 crack,krak,4,echoes the english,4,4
 crop,krap,4,echoes the english,4,4
-cup,maiq,4,by load,8,4
-despise,fait,4,by load,4,4
+cup,vaik,4,by load,8,4
+despise,pais,4,by load,4,4
 dream,drim,4,pinned,9,4
-earn,gaig,4,by load,4,4
-equal,haip,4,by load,4,4
-error,jant,4,by load,4,4
-evaporate,kaiz,4,by load,4,4
-exchange,woim,4,by load,7,4
-expensive,laig,4,by load,4,4
-fashion,xaiq,4,by load,7,4
-fine,xain,4,by load,20,4
+earn,raig,4,by load,4,4
+equal,saig,4,by load,4,4
+error,taip,4,by load,4,4
+evaporate,vaud,4,by load,4,4
+exchange,dain,4,by load,7,4
+expensive,woiq,4,by load,4,4
+fashion,faim,4,by load,7,4
+fine,feft,4,by load,20,4
 flame,flem,4,echoes the english,7,4
-foam,faig,4,by load,6,4
-fog,nait,4,by load,8,4
+foam,paid,4,by load,6,4
+fog,weft,4,by load,8,4
 gauge,gedj,4,echoes the english,5,4
-gentle,yaim,4,by load,17,4
-groan,mait,4,by load,4,4
-hero,naix,4,by load,4,4
-hill,paid,4,by load,8,4
-hinder,paiz,4,by load,4,4
-horse,Caup,4,by load,15,4
+gentle,geft,4,by load,17,4
+groan,xaib,4,by load,4,4
+hero,yaig,4,by load,4,4
+hill,xain,4,by load,8,4
+hinder,zaup,4,by load,4,4
+horse,jaup,4,by load,15,4
 hundred,yemp,4,pinned,4,4
-husband,raib,4,by load,4,4
-incense,saib,4,by load,4,4
-intact,tais,4,by load,4,4
-intelligence,vaup,4,by load,4,4
-invite,woig,4,by load,4,4
+husband,Cant,4,by load,4,4
+incense,bait,4,by load,4,4
+intact,caig,4,by load,4,4
+intelligence,daib,4,by load,4,4
+invite,fait,4,by load,4,4
 jar,djar,4,echoes the english,4,4
 joke,djok,4,pinned,9,4
-lick,xait,4,by load,4,4
-liver,yaib,4,by load,4,4
-log,zauk,4,by load,4,4
-logic,Catx,4,by load,4,4
-louse,bais,4,by load,4,4
-loyal,woin,4,by load,5,4
-mate,xaig,4,by load,5,4
-motivation,caib,4,by load,4,4
-mute,dait,4,by load,4,4
-neat,fais,4,by load,4,4
-neighbor,gaib,4,by load,4,4
-net,baiq,4,by load,11,4
-nice,zaiv,4,by load,16,4
-oppress,hais,4,by load,4,4
-option,gain,4,by load,6,4
-organism,jakt,4,by load,4,4
+lick,gaig,4,by load,4,4
+liver,haip,4,by load,4,4
+log,jant,4,by load,4,4
+logic,kaiz,4,by load,4,4
+louse,laig,4,by load,4,4
+loyal,cain,4,by load,5,4
+mate,daiq,4,by load,5,4
+motivation,mait,4,by load,4,4
+mute,naix,4,by load,4,4
+neat,paiz,4,by load,4,4
+neighbor,raib,4,by load,4,4
+net,kaig,4,by load,11,4
+nice,hain,4,by load,16,4
+oppress,saib,4,by load,4,4
+option,rain,4,by load,6,4
+organism,tais,4,by load,4,4
 paint,pent,4,echoes the english,6,4
-palace,kaif,4,by load,4,4
-party,haig,4,by load,6,4
-patient,yaiq,4,by load,5,4
-pearl,laib,4,by load,4,4
-peel,mais,4,by load,4,4
-perform,jauv,4,by load,6,4
-perfume,naij,4,by load,4,4
-play,paif,4,by load,4,4
-plot,zaud,4,by load,5,4
+palace,vaup,4,by load,4,4
+party,saim,4,by load,6,4
+patient,faig,4,by load,5,4
+pearl,woig,4,by load,4,4
+peel,xait,4,by load,4,4
+perform,taig,4,by load,6,4
+play,yaib,4,by load,4,4
+plot,gain,4,by load,5,4
 plug,plag,4,echoes the english,5,4
-plunder,rait,4,by load,4,4
-poem,sait,4,by load,4,4
-pretty,taiz,4,by load,4,4
-prize,Cauv,4,by load,5,4
-publish,vauk,4,by load,4,4
-pursue,woib,4,by load,4,4
-quiver,xais,4,by load,4,4
-raise,seft,4,by load,27,4
-ready,yait,4,by load,4,4
-rejoice,zauv,4,by load,4,4
-reptile,kait,4,by load,6,4
-retreat,Cakt,4,by load,4,4
-roll,gaim,4,by load,9,4
-roof,baiz,4,by load,4,4
-sac,cait,4,by load,4,4
-screen,lain,4,by load,6,4
-seal,yain,4,by load,7,4
-section,dais,4,by load,4,4
-shiver,faiz,4,by load,4,4
-shovel,gait,4,by load,4,4
-site,maig,4,by load,6,4
-situation,nais,4,by load,6,4
-slap,haiz,4,by load,4,4
-slice,zaic,4,by load,7,4
-slow,raim,4,by load,28,4
-smile,jasp,4,by load,4,4
+plunder,zauk,4,by load,4,4
+poem,Catx,4,by load,4,4
+pretty,bais,4,by load,4,4
+prize,haig,4,by load,5,4
+publish,caib,4,by load,4,4
+pursue,dait,4,by load,4,4
+quiver,fais,4,by load,4,4
+raise,Caud,4,by load,27,4
+ready,gaib,4,by load,4,4
+rejoice,hais,4,by load,4,4
+reptile,vaiv,4,by load,6,4
+retreat,jakt,4,by load,4,4
+roll,paig,4,by load,9,4
+roof,kaif,4,by load,4,4
+rope,yaim,4,by load,8,4
+sac,laib,4,by load,4,4
+screen,woim,4,by load,6,4
+seal,gaim,4,by load,7,4
+section,mais,4,by load,4,4
+shiver,naij,4,by load,4,4
+shovel,paif,4,by load,4,4
+site,xaiq,4,by load,6,4
+situation,yain,4,by load,6,4
+slap,rait,4,by load,4,4
+slice,haiq,4,by load,7,4
+slow,zaik,4,by load,28,4
+smile,sait,4,by load,4,4
 smooth,smuC,4,echoes the english,25,4
 snack,snak,4,echoes the english,6,4
 snore,snor,4,echoes the english,4,4
-snow,haiq,4,by load,9,4
-soldier,kaix,4,by load,4,4
-sow,lais,4,by load,4,4
-sprinkle,maiz,4,by load,4,4
-status,naiC,4,by load,4,4
-stay,paix,4,by load,4,4
+snow,raim,4,by load,9,4
+soldier,taiz,4,by load,4,4
+sow,vauk,4,by load,4,4
+sprinkle,woib,4,by load,4,4
+status,xais,4,by load,4,4
+stay,yait,4,by load,4,4
 stem,stem,4,echoes the english,4,4
-struggle,rain,4,by load,8,4
-suffer,saim,4,by load,8,4
-sword,jauk,4,by load,9,4
-table,Cauk,4,by load,7,4
-tame,sais,4,by load,4,4
-tap,raiq,4,by load,6,4
-temperature,baib,4,by load,5,4
-temple,taif,4,by load,4,4
+struggle,zaiv,4,by load,8,4
+suffer,Caup,4,by load,8,4
+sword,seft,4,by load,9,4
+table,jauk,4,by load,7,4
+tame,zauv,4,by load,4,4
+tap,zaic,4,by load,6,4
+temperature,jauv,4,by load,5,4
+temple,Cakt,4,by load,4,4
 thousand,mont,4,pinned,4,4
-timid,vauv,4,by load,4,4
-tip,woit,4,by load,4,4
-tire,caim,4,by load,11,4
-tongue,caiq,4,by load,5,4
+timid,baiz,4,by load,4,4
+tip,cait,4,by load,4,4
+tire,left,4,by load,11,4
+tongue,kait,4,by load,5,4
 town,taun,4,echoes the english,7,4
 train,tren,4,echoes the english,8,4
-transgress,xaiz,4,by load,4,4
 twig,twig,4,echoes the english,4,4
-twinkle,yais,4,by load,4,4
-usual,kaib,4,by load,9,4
-volcano,zauc,4,by load,4,4
-wander,saiq,4,by load,6,4
-wealth,Casp,4,by load,4,4
-web,faim,4,by load,10,4
-wet,taiq,4,by load,27,4
-wife,baif,4,by load,4,4
-wire,daig,4,by load,5,4
-wither,cais,4,by load,4,4
+usual,taiq,4,by load,9,4
+volcano,dais,4,by load,4,4
+wander,Cauk,4,by load,6,4
+wealth,faiz,4,by load,4,4
+web,naib,4,by load,10,4
+wet,bain,4,by load,27,4
+wife,gait,4,by load,4,4
+wire,lain,4,by load,5,4
+wither,haiz,4,by load,4,4
 yarn,yarn,4,echoes the english,4,4
-ache,laiC,4,by load,3,3
-achieve,nauq,4,by load,5,3
-adjust,gaix,4,by load,4,3
-allergy,maum,4,by load,3,3
-arc,naub,4,by load,3,3
-author,haiC,4,by load,4,3
+ache,saij,4,by load,3,3
+achieve,vant,4,by load,5,3
+adjust,maij,4,by load,4,3
+allergy,taum,4,by load,3,3
+arc,vatx,4,by load,3,3
+author,nauq,4,by load,4,3
 beast,bist,4,echoes the english,3,3
-bell,caiz,4,by load,9,3
-bias,jarb,4,by load,4,3
-blow,raiz,4,by load,12,3
-boil,paiC,4,by load,7,3
-bomb,paum,4,by load,5,3
-bundle,pauq,4,by load,3,3
+bell,jazg,4,by load,9,3
+bias,paum,4,by load,4,3
+blow,xaiz,4,by load,12,3
+boil,wois,4,by load,7,3
+bomb,woiz,4,by load,5,3
+bundle,woix,4,by load,3,3
 camp,kamp,4,echoes the english,4,3
-ceremony,raix,4,by load,5,3
-channel,raiC,4,by load,3,3
+ceremony,xaiC,4,by load,5,3
+channel,xaun,4,by load,3,3
 chief,txif,4,echoes the english,10,3
-climb,vauc,4,by load,11,3
-comfort,daif,4,by load,9,3
-computer,kaun,4,by load,4,3
-conflict,maix,4,by load,8,3
-continent,saiC,4,by load,3,3
-cord,laij,4,by load,4,3
-crazy,jazg,4,by load,17,3
-crystal,vask,4,by load,3,3
-cure,xaiC,4,by load,6,3
-dance,wois,4,by load,11,3
-danger,yaif,4,by load,6,3
-decide,zadj,4,by load,6,3
-demand,maiC,4,by load,4,3
-dip,naug,4,by load,4,3
-drip,Cafk,4,by load,6,3
-dust,saix,4,by load,5,3
-egg,daiz,4,by load,26,3
-employ,woij,4,by load,3,3
-engine,taiC,4,by load,5,3
-examine,xauq,4,by load,3,3
-excite,raif,4,by load,7,3
-factor,yaiC,4,by load,3,3
-fail,faix,4,by load,9,3
-fan,baij,4,by load,6,3
+climb,Casp,4,by load,11,3
+comfort,kaij,4,by load,9,3
+computer,raix,4,by load,4,3
+conflict,taix,4,by load,8,3
+continent,yaij,4,by load,3,3
+cord,saix,4,by load,4,3
+crazy,naiC,4,by load,17,3
+crystal,zasp,4,by load,3,3
+cure,caiz,4,by load,6,3
+dance,baif,4,by load,11,3
+danger,daif,4,by load,6,3
+decide,faix,4,by load,6,3
+demand,taiC,4,by load,4,3
+dip,vagd,4,by load,4,3
+drip,gaiz,4,by load,6,3
+dust,yaif,4,by load,5,3
+egg,jasp,4,by load,26,3
+employ,Carg,4,by load,3,3
+engine,zadj,4,by load,5,3
+examine,baum,4,by load,3,3
+excite,xaif,4,by load,7,3
+factor,caij,4,by load,3,3
+fail,laiz,4,by load,9,3
+fan,haix,4,by load,6,3
 fault,folt,4,echoes the english,3,3
 feast,fist,4,echoes the english,3,3
-fence,caif,4,by load,6,3
+fence,jafk,4,by load,6,3
 flash,flax,4,echoes the english,6,3
-fortune,paun,4,by load,4,3
-fossil,zazg,4,by load,3,3
+fortune,woif,4,by load,4,3
+fossil,daiC,4,by load,3,3
 freeze,friz,4,echoes the english,13,3
-gender,Carf,4,by load,3,3
-glue,raij,4,by load,4,3
-grace,baun,4,by load,3,3
-grave,xaif,4,by load,11,3
+gender,faum,4,by load,3,3
+glue,xaum,4,by load,4,3
+grace,gaij,4,by load,3,3
+grave,cais,4,by load,11,3
 guest,gest,4,echoes the english,4,3
-hall,caum,4,by load,3,3
+hall,haum,4,by load,3,3
 hide,haid,4,echoes the english,37,3
-history,saij,4,by load,4,3
-ice,maif,4,by load,16,3
-impact,taum,4,by load,4,3
-information,daix,4,by load,6,3
-injure,vatx,4,by load,4,3
-iron,vagd,4,by load,5,3
-island,woix,4,by load,4,3
-jacket,daum,4,by load,3,3
+history,yaix,4,by load,4,3
+ice,taif,4,by load,16,3
+impact,zakt,4,by load,4,3
+information,kaiC,4,by load,6,3
+injure,Carn,4,by load,4,3
+iron,Cafk,4,by load,5,3
+island,baiC,4,by load,4,3
+jacket,jalk,4,by load,3,3
 jet,djet,4,echoes the english,5,3
-lesson,faun,4,by load,3,3
-lie,yaiz,4,by load,11,3
-lock,saiz,4,by load,12,3
+lesson,kauq,4,by load,3,3
+lie,daiz,4,by load,11,3
+lock,yais,4,by load,12,3
 lump,lamp,4,echoes the english,4,3
-magnet,xaun,4,by load,4,3
-march,gaiC,4,by load,3,3
-mat,haun,4,by load,3,3
-mercy,jalf,4,by load,3,3
-milk,saif,4,by load,7,3
-mineral,kaug,4,by load,3,3
-month,gaiz,4,by load,9,3
+magnet,caix,4,by load,4,3
+march,laiC,4,by load,3,3
+mat,maum,4,by load,3,3
+mercy,naub,4,by load,3,3
+milk,yaiz,4,by load,7,3
+mineral,pauq,4,by load,3,3
+month,maif,4,by load,9,3
 mountain,mant,4,pinned,6,3
-nation,yaij,4,by load,4,3
-nerve,faif,4,by load,24,3
-nut,woif,4,by load,5,3
-obey,zasp,4,by load,4,3
-offer,naum,4,by load,16,3
-page,faij,4,by load,6,3
-passion,laum,4,by load,3,3
-pin,haix,4,by load,9,3
-pit,Carg,4,by load,4,3
-powder,maun,4,by load,3,3
-profit,baum,4,by load,4,3
-proper,xaum,4,by load,5,3
+nation,daij,4,by load,4,3
+nerve,kaix,4,by load,24,3
+nut,baij,4,by load,5,3
+obey,faiC,4,by load,4,3
+offer,vauv,4,by load,16,3
+page,laif,4,by load,6,3
+passion,raiC,4,by load,3,3
+pin,naum,4,by load,9,3
+pit,gaix,4,by load,4,3
+powder,saiC,4,by load,3,3
+profit,haiC,4,by load,4,3
+proper,caif,4,by load,5,3
 prove,bruv,4,pinned,9,3
-puzzle,jafk,4,by load,9,3
-rail,gaif,4,by load,6,3
-ray,kaiC,4,by load,9,3
-remain,haij,4,by load,6,3
+puzzle,paij,4,by load,9,3
+rail,maix,4,by load,6,3
+ray,raiz,4,by load,9,3
+remain,naun,4,by load,6,3
 rent,rent,4,echoes the english,4,3
-river,taij,4,by load,7,3
-row,jarn,4,by load,6,3
-sauce,caij,4,by load,4,3
-save,paij,4,by load,14,3
-saw,kaum,4,by load,6,3
-series,naut,4,by load,3,3
-settle,naun,4,by load,8,3
-signal,zant,4,by load,11,3
-sit,laix,4,by load,6,3
+river,zant,4,by load,7,3
+row,paiC,4,by load,6,3
+sauce,jarb,4,by load,4,3
+save,woit,4,by load,14,3
+saw,raif,4,by load,6,3
+series,vask,4,by load,3,3
+settle,vauc,4,by load,8,3
+signal,faif,4,by load,11,3
+sit,saif,4,by load,6,3
 solve,salk,4,pinned,4,3
-sore,yaix,4,by load,5,3
-sphere,paug,4,by load,3,3
-spoil,Cazg,4,by load,11,3
-spoke,zakt,4,by load,5,3
+sore,daix,4,by load,5,3
+sphere,woij,4,by load,3,3
+spoil,gais,4,by load,11,3
+spoke,faij,4,by load,5,3
 stab,stab,4,echoes the english,5,3
-steal,kaij,4,by load,17,3
-stomach,taix,4,by load,12,3
-student,Carn,4,by load,5,3
-sum,daiC,4,by load,4,3
-surprise,laif,4,by load,9,3
-symbol,baix,4,by load,10,3
-tag,baiC,4,by load,5,3
-tape,raum,4,by load,3,3
-tear,haif,4,by load,19,3
-tension,faum,4,by load,4,3
-tent,maij,4,by load,6,3
-toe,gaij,4,by load,4,3
-toilet,haum,4,by load,4,3
+steal,paix,4,by load,17,3
+stomach,zauc,4,by load,12,3
+student,gaif,4,by load,5,3
+sum,kaun,4,by load,4,3
+surprise,saiz,4,by load,9,3
+symbol,haif,4,by load,10,3
+tag,haij,4,by load,5,3
+tape,xauq,4,by load,3,3
+tear,maiz,4,by load,19,3
+tension,laij,4,by load,4,3
+tent,taij,4,by load,6,3
+toe,maiC,4,by load,4,3
+toilet,naug,4,by load,4,3
 trap,dras,4,pinned,11,3
-tub,saum,4,by load,3,3
-urine,vant,4,by load,7,3
-vegetable,tauq,4,by load,3,3
-virus,caix,4,by load,5,3
-visit,jalk,4,by load,4,3
-vow,vazb,4,by load,3,3
-wash,laiz,4,by load,17,3
-week,daij,4,by load,5,3
-welcome,woiz,4,by load,7,3
-wild,gais,4,by load,20,3
-winter,faiC,4,by load,5,3
-worship,kauq,4,by load,4,3
-access,pauz,4,by load,3,2
-accident,raub,4,by load,3,2
-account,mauz,4,by load,2,2
-accuse,zarg,4,by load,5,2
-annoy,haug,4,by load,6,2
-ash,saub,4,by load,3,2
-assign,kaus,4,by load,4,2
-authority,nauC,4,by load,2,2
-award,laug,4,by load,4,2
-balm,paux,4,by load,2,2
+tub,yaiC,4,by load,3,3
+urine,Cazg,4,by load,7,3
+vegetable,zazg,4,by load,3,3
+virus,jarn,4,by load,5,3
+visit,paun,4,by load,4,3
+vow,Carf,4,by load,3,3
+wash,sais,4,by load,17,3
+week,kaum,4,by load,5,3
+welcome,baix,4,by load,7,3
+wild,lais,4,by load,20,3
+winter,laix,4,by load,5,3
+worship,raij,4,by load,4,3
+access,wogd,4,by load,3,2
+accident,xaus,4,by load,3,2
+account,saut,4,by load,2,2
+accuse,dauq,4,by load,5,2
+annoy,naus,4,by load,6,2
+ash,yaug,4,by load,3,2
+assign,paut,4,by load,4,2
+authority,tauz,4,by load,2,2
+award,rauq,4,by load,4,2
+balm,wosk,4,by load,2,2
 bank,baqk,4,echoes the english,4,2
-bare,Coin,4,by load,5,2
-bay,raus,4,by load,2,2
-berry,saus,4,by load,2,2
-blaze,tauf,4,by load,2,2
-bloom,taus,4,by load,3,2
-boss,voim,4,by load,2,2
-bounce,join,4,by load,6,2
-brace,wozb,4,by load,2,2
-brave,fauq,4,by load,12,2
+bare,faug,4,by load,5,2
+bay,xauf,4,by load,2,2
+berry,yaut,4,by load,2,2
+blaze,zoim,4,by load,2,2
+bloom,zalp,4,by load,3,2
+boss,Coib,4,by load,2,2
+bounce,paub,4,by load,6,2
+brace,bauz,4,by load,2,2
+brave,laum,4,by load,12,2
 breed,brid,4,echoes the english,3,2
 brush,brax,4,echoes the english,3,2
-bulge,maub,4,by load,4,2
-burden,valp,4,by load,3,2
-button,baub,4,by load,5,2
-chew,nauf,4,by load,4,2
+bulge,sauq,4,by load,4,2
+burden,Coiq,4,by load,3,2
+button,gaun,4,by load,5,2
+chew,taub,4,by load,4,2
 chop,txap,4,echoes the english,3,2
-clever,paub,4,by load,8,2
-commotion,xauC,4,by load,2,2
-company,wodj,4,by load,3,2
-concern,yaus,4,by load,2,2
-contest,xauz,4,by load,3,2
-contract,zoin,4,by load,2,2
-convince,yaub,4,by load,3,2
-cool,laun,4,by load,9,2
+clever,woiC,4,by load,8,2
+commotion,caus,4,by load,2,2
+company,baut,4,by load,3,2
+concern,daus,4,by load,2,2
+contest,caub,4,by load,3,2
+contract,fauz,4,by load,2,2
+convince,daub,4,by load,3,2
+cool,saum,4,by load,9,2
 cork,kork,4,echoes the english,2,2
-correct,raun,4,by load,8,2
-couple,Coit,4,by load,2,2
+correct,xaug,4,by load,8,2
+couple,gaut,4,by load,2,2
 cream,krim,4,echoes the english,5,2
-cruel,saun,4,by load,8,2
+cruel,yaum,4,by load,8,2
 crush,krax,4,echoes the english,5,2
-current,joim,4,by load,10,2
-date,paus,4,by load,4,2
-dear,bauf,4,by load,2,2
-debate,cauz,4,by load,2,2
-decay,xaub,4,by load,7,2
-develop,raug,4,by load,4,2
-diet,dauz,4,by load,2,2
-disaster,fauf,4,by load,2,2
+current,paug,4,by load,10,2
+date,varn,4,by load,4,2
+dear,hauz,4,by load,2,2
+debate,joit,4,by load,2,2
+decay,caun,4,by load,7,2
+develop,woqk,4,by load,4,2
+diet,kaux,4,by load,2,2
+disaster,laus,4,by load,2,2
 disk,disk,4,echoes the english,2,2
 ditch,ditx,4,echoes the english,2,2
-dive,zalf,4,by load,3,2
-dot,kaut,4,by load,6,2
-dwell,Coig,4,by load,3,2
-eager,baus,4,by load,3,2
-earnest,gaus,4,by load,2,2
-educate,caut,4,by load,3,2
-enemy,saug,4,by load,4,2
-enlist,daut,4,by load,3,2
-evil,gaum,4,by load,11,2
-excuse,hauf,4,by load,2,2
-expect,mauq,4,by load,9,2
-extreme,yaun,4,by load,7,2
-familiar,jois,4,by load,2,2
-fiber,caug,4,by load,5,2
+dive,faut,4,by load,3,2
+dot,raun,4,by load,6,2
+dwell,gaug,4,by load,3,2
+eager,haut,4,by load,3,2
+earnest,mauz,4,by load,2,2
+educate,joig,4,by load,3,2
+enemy,yauq,4,by load,4,2
+enlist,kauz,4,by load,3,2
+evil,maun,4,by load,11,2
+excuse,nauC,4,by load,2,2
+expect,tauq,4,by load,9,2
+extreme,daun,4,by load,7,2
+familiar,paux,4,by load,2,2
+fiber,haug,4,by load,5,2
 flesh,flex,4,echoes the english,9,2
 flood,flad,4,echoes the english,3,2
-forest,faus,4,by load,3,2
-forgive,gaub,4,by load,3,2
+forest,laub,4,by load,3,2
+forgive,maut,4,by load,3,2
 fresh,frex,4,echoes the english,11,2
-fungus,joib,4,by load,3,2
-garment,kauj,4,by load,2,2
-gaze,lauz,4,by load,2,2
-glide,taut,4,by load,4,2
+fungus,naux,4,by load,3,2
+garment,raus,4,by load,2,2
+gaze,saus,4,by load,2,2
+glide,zarg,4,by load,4,2
 grab,grab,4,echoes the english,9,2
-grade,mauv,4,by load,2,2
+grade,tauf,4,by load,2,2
 grief,grif,4,echoes the english,3,2
-hammer,naul,4,by load,2,2
-hat,varg,4,by load,4,2
-heap,kauf,4,by load,3,2
-heavy,bauq,4,by load,24,2
-hint,daug,4,by load,5,2
-hollow,wogd,4,by load,4,2
-hurry,zarn,4,by load,7,2
-improve,Coim,4,by load,7,2
-inherit,baug,4,by load,7,2
-inspire,pauj,4,by load,2,2
-intent,rauz,4,by load,2,2
-involve,faub,4,by load,5,2
-jaw,xaus,4,by load,4,2
-knock,yaug,4,by load,4,2
-labor,laut,4,by load,3,2
-leave,xaug,4,by load,33,2
+hammer,voim,4,by load,2,2
+hat,Coin,4,by load,4,2
+heap,pauz,4,by load,3,2
+heavy,haun,4,by load,24,2
+hint,join,4,by load,5,2
+hollow,baub,4,by load,4,2
+hurry,fauq,4,by load,7,2
+improve,gaum,4,by load,7,2
+inherit,hauq,4,by load,7,2
+inspire,wozb,4,by load,2,2
+intent,xauC,4,by load,2,2
+involve,kaut,4,by load,5,2
+jaw,caug,4,by load,4,2
+knock,daug,4,by load,4,2
+labor,raub,4,by load,3,2
+leave,caum,4,by load,33,2
 ledge,ledj,4,echoes the english,2,2
 lip,glip,4,pinned,8,2
-lizard,nauj,4,by load,3,2
-loop,lauq,4,by load,6,2
-main,yaum,4,by load,32,2
-marry,zalp,4,by load,4,2
+lizard,saub,4,by load,3,2
+loop,saun,4,by load,6,2
+main,daum,4,by load,32,2
+marry,faub,4,by load,4,2
 mask,mask,4,echoes the english,5,2
-master,pauf,4,by load,3,2
-medium,raut,4,by load,3,2
-melt,taug,4,by load,8,2
-mention,saut,4,by load,3,2
-mold,tauz,4,by load,3,2
-monster,sauz,4,by load,2,2
-moral,maug,4,by load,6,2
-nail,Coiq,4,by load,4,2
-noble,kaub,4,by load,10,2
-numb,taux,4,by load,2,2
-occupy,voiq,4,by load,2,2
-occur,wosk,4,by load,3,2
-ocean,Calp,4,by load,28,2
-official,nauz,4,by load,6,2
-onion,woft,4,by load,2,2
-ornament,baut,4,by load,4,2
-pace,xauf,4,by load,3,2
-pan,gauq,4,by load,5,2
-pardon,xaul,4,by load,2,2
-persuade,yauz,4,by load,2,2
-phase,zoiq,4,by load,2,2
+master,taus,4,by load,3,2
+medium,valp,4,by load,3,2
+melt,zafk,4,by load,8,2
+mention,wodj,4,by load,3,2
+mold,xauz,4,by load,3,2
+monster,yaus,4,by load,2,2
+moral,taug,4,by load,6,2
+nail,gauq,4,by load,4,2
+noble,raum,4,by load,10,2
+numb,zoin,4,by load,2,2
+occupy,Coit,4,by load,2,2
+occur,yaub,4,by load,3,2
+ocean,gaiC,4,by load,28,2
+official,vafk,4,by load,6,2
+onion,bauf,4,by load,2,2
+ornament,haub,4,by load,4,2
+pace,zalf,4,by load,3,2
+pan,lauq,4,by load,5,2
+pardon,cauz,4,by load,2,2
+persuade,dauz,4,by load,2,2
+phase,fauf,4,by load,2,2
 plane,blun,4,pinned,5,2
-plastic,caub,4,by load,4,2
-poke,yaut,4,by load,3,2
+plastic,joiq,4,by load,4,2
+poke,Coig,4,by load,3,2
 port,port,4,echoes the english,2,2
-pour,paut,4,by load,6,2
-pride,Cois,4,by load,2,2
-prison,daub,4,by load,4,2
-provide,naus,4,by load,9,2
-public,caun,4,by load,18,2
-puppet,baux,4,by load,2,2
-qualify,cauf,4,by load,2,2
-refuse,cauq,4,by load,7,2
-regular,faut,4,by load,4,2
-relax,dauf,4,by load,2,2
-replace,haub,4,by load,5,2
-reply,zoim,4,by load,3,2
-report,gaug,4,by load,4,2
-represent,Coib,4,by load,3,2
-reward,rauq,4,by load,6,2
-rib,bauz,4,by load,3,2
-rid,caus,4,by load,3,2
-rifle,faux,4,by load,2,2
-rinse,gauz,4,by load,2,2
-robot,haux,4,by load,2,2
-romance,joiz,4,by load,2,2
-saddle,daus,4,by load,3,2
-sail,dauq,4,by load,7,2
+pour,womp,4,by load,6,2
+pride,gaus,4,by load,2,2
+prison,kaus,4,by load,4,2
+provide,vazb,4,by load,9,2
+public,jalf,4,by load,18,2
+puppet,hauf,4,by load,2,2
+qualify,jois,4,by load,2,2
+refuse,joim,4,by load,7,2
+regular,laug,4,by load,4,2
+relax,kauj,4,by load,2,2
+replace,maug,4,by load,5,2
+reply,baus,4,by load,3,2
+report,maub,4,by load,4,2
+represent,caut,4,by load,3,2
+reward,xaub,4,by load,6,2
+rib,daut,4,by load,3,2
+rid,faus,4,by load,3,2
+rifle,lauz,4,by load,2,2
+rinse,mauv,4,by load,2,2
+robot,naul,4,by load,2,2
+romance,pauj,4,by load,2,2
+saddle,gaub,4,by load,3,2
+sail,kaub,4,by load,7,2
 scan,skan,4,echoes the english,3,2
-scatter,vafk,4,by load,8,2
-scholar,kauC,4,by load,2,2
-scope,lauf,4,by load,2,2
-scrap,maux,4,by load,2,2
-screw,namp,4,by load,2,2
-script,pauC,4,by load,2,2
-session,rauf,4,by load,2,2
-sew,sauq,4,by load,6,2
-sharp,woiC,4,by load,59,2
+scatter,Calp,4,by load,8,2
+scholar,rauz,4,by load,2,2
+scope,sauz,4,by load,2,2
+scrap,taux,4,by load,2,2
+screw,voiq,4,by load,2,2
+script,woft,4,by load,2,2
+session,xaul,4,by load,2,2
+sew,yaun,4,by load,6,2
+sharp,baun,4,by load,59,2
 short,xort,4,echoes the english,45,2
-skirt,sauf,4,by load,2,2
-slight,taub,4,by load,6,2
+skirt,yauz,4,by load,2,2
+slight,zarn,4,by load,6,2
 slim,slim,4,echoes the english,4,2
-slip,joiq,4,by load,5,2
+slip,nauz,4,by load,5,2
 slope,slop,4,echoes the english,3,2
-sort,haut,4,by load,4,2
-spear,fauz,4,by load,3,2
-special,daun,4,by load,14,2
-spider,womp,4,by load,8,2
-spill,joig,4,by load,4,2
+sort,nauf,4,by load,4,2
+spear,joib,4,by load,3,2
+special,kaug,4,by load,14,2
+spider,bauq,4,by load,8,2
+spill,paus,4,by load,4,2
 spoon,spun,4,echoes the english,2,2
-spout,tauj,4,by load,2,2
-squeeze,faug,4,by load,7,2
+spout,zoiq,4,by load,2,2
+squeeze,laun,4,by load,7,2
 stack,stak,4,echoes the english,3,2
-stain,gaun,4,by load,7,2
-stake,voig,4,by load,2,2
+stain,mauq,4,by load,7,2
+stake,Cois,4,by load,2,2
 stalk,stok,4,echoes the english,2,2
-stance,xamp,4,by load,2,2
-street,gaut,4,by load,3,2
-stripe,kauz,4,by load,4,2
-suck,hauz,4,by load,3,2
-sudden,zafk,4,by load,30,2
-supervise,joit,4,by load,3,2
+stance,baux,4,by load,2,2
+street,kauf,4,by load,3,2
+stripe,raug,4,by load,4,2
+suck,laut,4,by load,3,2
+sudden,faun,4,by load,30,2
+supervise,nauj,4,by load,3,2
 swap,swap,4,echoes the english,4,2
-swear,kaux,4,by load,3,2
+swear,pauf,4,by load,3,2
 sweat,swet,4,echoes the english,5,2
 sweep,swip,4,echoes the english,3,2
-teen,laub,4,by load,4,2
-texture,yauf,4,by load,2,2
+teen,saug,4,by load,4,2
+texture,cauf,4,by load,2,2
 thank,caqk,4,echoes the english,4,2
-theory,maut,4,by load,4,2
-thorough,zoig,4,by load,2,2
-toy,Coiz,4,by load,2,2
-upset,varn,4,by load,6,2
-vacation,bauj,4,by load,2,2
-valley,caux,4,by load,2,2
-vein,woqk,4,by load,6,2
-verse,naux,4,by load,4,2
-warn,yauq,4,by load,6,2
-weather,hauq,4,by load,11,2
-wrinkle,laus,4,by load,3,2
-abandon,wuft,4,by load,1,1
-abstain,xalc,4,by load,1,1
-accelerate,yazb,4,by load,1,1
-accent,zokt,4,by load,1,1
-addict,Corg,4,by load,1,1
-adult,yand,4,by load,2,1
-advance,lauj,4,by load,6,1
-advantage,haqk,4,by load,3,1
-amaze,worg,4,by load,8,1
-announce,jokt,4,by load,3,1
-anxious,zoix,4,by load,2,1
-applause,carm,4,by load,1,1
-arch,Cokt,4,by load,2,1
-arrow,daft,4,by load,1,1
-artery,bagd,4,by load,2,1
-aspect,farb,4,by load,1,1
-assault,gaft,4,by load,1,1
-athlete,halk,4,by load,1,1
-average,lauC,4,by load,4,1
-avoid,mauc,4,by load,6,1
-awkward,kakt,4,by load,3,1
+theory,taut,4,by load,4,2
+thorough,dauf,4,by load,2,2
+toy,faux,4,by load,2,2
+upset,Coim,4,by load,6,2
+vacation,gauz,4,by load,2,2
+valley,haux,4,by load,2,2
+vein,baug,4,by load,6,2
+verse,varg,4,by load,4,2
+warn,cauq,4,by load,6,2
+weather,naut,4,by load,11,2
+wrinkle,raut,4,by load,3,2
+abandon,yask,4,by load,1,1
+abstain,zotx,4,by load,1,1
+accelerate,Corm,4,by load,1,1
+accent,baft,4,by load,1,1
+addict,caft,4,by load,1,1
+adult,xazb,4,by load,2,1
+advance,raux,4,by load,6,1
+advantage,lauC,4,by load,3,1
+amaze,bauj,4,by load,8,1
+announce,maul,4,by load,3,1
+anxious,yamp,4,by load,2,1
+applause,dazb,4,by load,1,1
+arch,zoif,4,by load,2,1
+arrow,gazg,4,by load,1,1
+artery,Cotx,4,by load,2,1
+aspect,jolf,4,by load,1,1
+assault,kalf,4,by load,1,1
+athlete,lazg,4,by load,1,1
+average,rauj,4,by load,4,1
+avoid,saux,4,by load,6,1
+awkward,nakt,4,by load,3,1
 badge,badj,4,echoes the english,1,1
-bake,laul,4,by load,3,1
-bat,maqk,4,by load,3,1
-bead,junt,4,by load,1,1
-bee,hauj,4,by load,15,1
-bet,nasp,4,by load,3,1
-bitter,taul,4,by load,5,1
-blemish,koid,4,by load,1,1
-bless,pakt,4,by load,3,1
-blind,laft,4,by load,1,1
-blunt,malp,4,by load,1,1
+bake,rauC,4,by load,3,1
+bat,sauC,4,by load,3,1
+bead,noid,4,by load,1,1
+bee,maux,4,by load,15,1
+bet,tant,4,by load,3,1
+bitter,xand,4,by load,5,1
+blemish,palf,4,by load,1,1
+bless,vois,4,by load,3,1
+blind,razg,4,by load,1,1
+blunt,sazb,4,by load,1,1
 bolt,bolt,4,echoes the english,2,1
 breeze,briz,4,echoes the english,2,1
-bribe,noip,4,by load,1,1
+bribe,talk,4,by load,1,1
 brick,brik,4,echoes the english,3,1
-brother,bauC,4,by load,7,1
-brown,cagd,4,by load,2,1
-bully,poib,4,by load,1,1
-bun,talf,4,by load,1,1
-calculate,daqk,4,by load,2,1
-cancel,voit,4,by load,5,1
-candle,fadj,4,by load,2,1
-captain,vosp,4,by load,1,1
-card,raul,4,by load,3,1
-carve,wolv,4,by load,5,1
-ceramic,xoid,4,by load,1,1
-cereal,gaqk,4,by load,2,1
-chair,yaft,4,by load,1,1
-champion,zosp,4,by load,1,1
-chaos,jofk,4,by load,2,1
-chase,saul,4,by load,3,1
-cheer,tagd,4,by load,3,1
+brother,hauj,4,by load,7,1
+brown,dand,4,by load,2,1
+bully,vokt,4,by load,1,1
+bun,wuft,4,by load,1,1
+calculate,faqk,4,by load,2,1
+cancel,yaux,4,by load,5,1
+candle,gand,4,by load,2,1
+captain,xalc,4,by load,1,1
+card,wolc,4,by load,3,1
+carve,zoib,4,by load,5,1
+ceramic,yazb,4,by load,1,1
+cereal,jozg,4,by load,2,1
+chair,zokt,4,by load,1,1
+champion,Corg,4,by load,1,1
+chaos,kazb,4,by load,2,1
+chase,xagd,4,by load,3,1
+cheer,yauC,4,by load,3,1
 clause,kloz,4,echoes the english,1,1
-clay,voiz,4,by load,3,1
+clay,zois,4,by load,3,1
 click,glik,4,pinned,1,1
-client,Corf,4,by load,1,1
-climate,carb,4,by load,1,1
-clip,darm,4,by load,1,1
+client,carm,4,by load,1,1
+climate,daft,4,by load,1,1
+clip,gaft,4,by load,1,1
 club,klab,4,echoes the english,3,1
 coast,kost,4,echoes the english,1,1
-coffee,falk,4,by load,1,1
-coil,kafk,4,by load,2,1
-coin,garm,4,by load,1,1
-collar,halv,4,by load,1,1
-comb,jukt,4,by load,1,1
-comedy,laqk,4,by load,2,1
-commit,koip,4,by load,1,1
-complain,narn,4,by load,2,1
-comply,larm,4,by load,1,1
-conquer,malv,4,by load,1,1
-consequence,noik,4,by load,1,1
-consider,maul,4,by load,4,1
-construct,poit,4,by load,1,1
-consume,ralk,4,by load,1,1
-core,cauj,4,by load,7,1
+coffee,halk,4,by load,1,1
+coil,nafk,4,by load,2,1
+coin,junt,4,by load,1,1
+collar,koid,4,by load,1,1
+comb,laft,4,by load,1,1
+comedy,pazb,4,by load,2,1
+commit,malp,4,by load,1,1
+complain,rand,4,by load,2,1
+comply,noip,4,by load,1,1
+conquer,poib,4,by load,1,1
+consequence,talf,4,by load,1,1
+consider,sauj,4,by load,4,1
+construct,vosp,4,by load,1,1
+consume,xoid,4,by load,1,1
+core,joif,4,by load,7,1
 corn,korn,4,echoes the english,2,1
-cot,sarm,4,by load,1,1
-court,nakt,4,by load,4,1
-crab,toib,4,by load,1,1
-crash,wump,4,by load,3,1
-crave,vozg,4,by load,1,1
-crew,xoip,4,by load,1,1
-critique,zozg,4,by load,1,1
-crocodile,Colp,4,by load,1,1
-cube,calk,4,by load,1,1
-cuddle,dark,4,by load,1,1
-cue,falc,4,by load,1,1
-curse,xask,4,by load,3,1
-dart,halc,4,by load,1,1
-debris,jusp,4,by load,1,1
-decent,koik,4,by load,1,1
-decorate,raux,4,by load,9,1
-deer,pafk,4,by load,2,1
-delay,saux,4,by load,9,1
-delicate,dauj,4,by load,7,1
+cot,yaft,4,by load,1,1
+court,taul,4,by load,4,1
+crab,zosp,4,by load,1,1
+crash,Coij,4,by load,3,1
+crave,Corf,4,by load,1,1
+crew,carb,4,by load,1,1
+critique,darm,4,by load,1,1
+crocodile,falk,4,by load,1,1
+cube,garm,4,by load,1,1
+cuddle,halv,4,by load,1,1
+cue,jukt,4,by load,1,1
+curse,camp,4,by load,3,1
+dart,koip,4,by load,1,1
+debris,larm,4,by load,1,1
+decent,malv,4,by load,1,1
+decorate,xamp,4,by load,9,1
+deer,tasp,4,by load,2,1
+delay,yauf,4,by load,9,1
+delicate,kaul,4,by load,7,1
 dent,dent,4,echoes the english,1,1
-deny,saqk,4,by load,2,1
-dessert,larg,4,by load,1,1
-dial,malc,4,by load,1,1
-digest,poik,4,by load,1,1
-dine,yaul,4,by load,3,1
-discover,ralv,4,by load,1,1
-dissolve,zoiz,4,by load,3,1
-dome,sarb,4,by load,1,1
-door,tauC,4,by load,9,1
-dough,toit,4,by load,1,1
-drain,Cont,4,by load,3,1
-drama,tazg,4,by load,2,1
+deny,voix,4,by load,2,1
+dessert,noik,4,by load,1,1
+dial,poit,4,by load,1,1
+digest,ralk,4,by load,1,1
+dine,daul,4,by load,3,1
+discover,sarm,4,by load,1,1
+dissolve,famp,4,by load,3,1
+dome,toib,4,by load,1,1
+door,zoig,4,by load,9,1
+dough,vozg,4,by load,1,1
+drain,gauC,4,by load,3,1
+drama,wuqk,4,by load,2,1
 dread,dred,4,echoes the english,1,1
 drum,drom,4,pinned,5,1
-dry,gauf,4,by load,16,1
-due,voij,4,by load,2,1
-dye,wugd,4,by load,2,1
-ease,fauC,4,by load,7,1
-echo,voib,4,by load,9,1
-ego,xarm,4,by load,2,1
-electric,daux,4,by load,25,1
-embarrass,yaqk,4,by load,2,1
-endure,rauC,4,by load,4,1
-enroll,vofk,4,by load,1,1
-entertain,cand,4,by load,3,1
-environment,xaqk,4,by load,5,1
-erase,xoik,4,by load,1,1
-escape,gaux,4,by load,7,1
-essay,yalk,4,by load,1,1
-establish,zofk,4,by load,1,1
-estimate,Cunt,4,by load,1,1
-evacuate,balv,4,by load,1,1
-evaluate,zoij,4,by load,2,1
-exact,xand,4,by load,8,1
-extract,Cosp,4,by load,2,1
-fade,gaul,4,by load,3,1
-fame,cadj,4,by load,2,1
-fantasy,calf,4,by load,1,1
-fare,dadj,4,by load,2,1
-fasten,sauC,4,by load,4,1
-feather,tant,4,by load,4,1
-fertile,dalp,4,by load,1,1
-festival,foin,4,by load,1,1
-fiction,hoib,4,by load,1,1
-fist,juzg,4,by load,1,1
+dry,lauf,4,by load,16,1
+due,yand,4,by load,2,1
+dye,zoix,4,by load,2,1
+ease,laux,4,by load,7,1
+echo,Coiz,4,by load,9,1
+ego,Cokt,4,by load,2,1
+electric,joiz,4,by load,25,1
+embarrass,bagd,4,by load,2,1
+endure,voit,4,by load,4,1
+enroll,xoip,4,by load,1,1
+entertain,haqk,4,by load,3,1
+environment,Coif,4,by load,5,1
+erase,zozg,4,by load,1,1
+escape,mauj,4,by load,7,1
+essay,Colp,4,by load,1,1
+establish,calk,4,by load,1,1
+estimate,dark,4,by load,1,1
+evacuate,falc,4,by load,1,1
+evaluate,cagd,4,by load,2,1
+exact,caux,4,by load,8,1
+extract,daqk,4,by load,2,1
+fade,jokt,4,by load,3,1
+fame,fadj,4,by load,2,1
+fantasy,halc,4,by load,1,1
+fare,gaqk,4,by load,2,1
+fasten,wolv,4,by load,4,1
+feather,xaqk,4,by load,4,1
+fertile,jusp,4,by load,1,1
+festival,koik,4,by load,1,1
+fiction,larg,4,by load,1,1
+fist,malc,4,by load,1,1
 flap,flap,4,echoes the english,1,1
-flare,koiv,4,by load,1,1
-flatter,gagd,4,by load,2,1
-flock,hazb,4,by load,2,1
-folk,jorn,4,by load,2,1
-forget,hagd,4,by load,3,1
-fowl,larf,4,by load,1,1
-fox,yauj,4,by load,5,1
-fraction,moid,4,by load,1,1
-fragment,karn,4,by load,2,1
-fry,lagd,4,by load,2,1
-fur,mazb,4,by load,2,1
-furnace,noiv,4,by load,1,1
-furniture,poiv,4,by load,1,1
-fuse,ralc,4,by load,1,1
-fuss,narb,4,by load,2,1
-fuzz,salv,4,by load,1,1
-gang,toik,4,by load,1,1
-gel,parm,4,by load,2,1
+flare,poik,4,by load,1,1
+flatter,jofk,4,by load,2,1
+flock,kafk,4,by load,2,1
+folk,laqk,4,by load,2,1
+forget,kakt,4,by load,3,1
+fowl,ralv,4,by load,1,1
+fox,bauC,4,by load,5,1
+fraction,sarb,4,by load,1,1
+fragment,narn,4,by load,2,1
+fry,pafk,4,by load,2,1
+fur,saqk,4,by load,2,1
+furnace,toit,4,by load,1,1
+furniture,vofk,4,by load,1,1
+fuse,xoik,4,by load,1,1
+fuss,tazg,4,by load,2,1
+fuzz,yalk,4,by load,1,1
+gang,zofk,4,by load,1,1
+gel,voij,4,by load,2,1
 gem,djem,4,echoes the english,1,1
-generous,josp,4,by load,3,1
-ghost,zoit,4,by load,5,1
-giant,ragd,4,by load,2,1
-giggle,vorn,4,by load,1,1
-glaze,xoiv,4,by load,1,1
-glory,sagd,4,by load,2,1
-govern,tafk,4,by load,2,1
-gradual,yalv,4,by load,1,1
-grape,voiC,4,by load,2,1
+generous,laul,4,by load,3,1
+ghost,cauj,4,by load,5,1
+giant,wugd,4,by load,2,1
+giggle,Cunt,4,by load,1,1
+glaze,balv,4,by load,1,1
+glory,xarm,4,by load,2,1
+govern,yaqk,4,by load,2,1
+gradual,calf,4,by load,1,1
+grape,zoij,4,by load,2,1
 graph,graf,4,echoes the english,2,1
-grate,zorn,4,by load,1,1
-greet,Cutx,4,by load,1,1
+grate,dalp,4,by load,1,1
+greet,foin,4,by load,1,1
 grin,grin,4,echoes the english,1,1
-harmony,balc,4,by load,1,1
-harp,coid,4,by load,1,1
-harsh,mauj,4,by load,12,1
+harmony,hoib,4,by load,1,1
+harp,juzg,4,by load,1,1
+harsh,sauf,4,by load,12,1
 hatch,hatx,4,echoes the english,2,1
-heel,dalv,4,by load,1,1
+heel,koiv,4,by load,1,1
 hello,grit,4,pinned,1,1
-herd,vois,4,by load,4,1
-hire,foid,4,by load,1,1
-honest,wudj,4,by load,2,1
-host,magd,4,by load,3,1
-humid,galv,4,by load,1,1
-humor,hoit,4,by load,1,1
-icon,jufk,4,by load,1,1
-ignore,yagd,4,by load,2,1
-imitate,koic,4,by load,1,1
-impress,loid,4,by load,1,1
-industry,moip,4,by load,1,1
-insert,nazg,4,by load,3,1
-install,noic,4,by load,1,1
-instinct,poic,4,by load,1,1
-insult,roid,4,by load,1,1
-jail,salc,4,by load,1,1
+herd,yauj,4,by load,4,1
+hire,larf,4,by load,1,1
+honest,Cosp,4,by load,2,1
+host,maqk,4,by load,3,1
+humid,moid,4,by load,1,1
+humor,noiv,4,by load,1,1
+icon,poiv,4,by load,1,1
+ignore,cadj,4,by load,2,1
+imitate,ralc,4,by load,1,1
+impress,salv,4,by load,1,1
+industry,toik,4,by load,1,1
+insert,nasp,4,by load,3,1
+install,vorn,4,by load,1,1
+instinct,xoiv,4,by load,1,1
+insult,yalv,4,by load,1,1
+jail,zorn,4,by load,1,1
 jam,djam,4,echoes the english,2,1
-jelly,zoiC,4,by load,2,1
-jolt,toiv,4,by load,1,1
-journal,vorb,4,by load,1,1
+jelly,dadj,4,by load,2,1
+jolt,Cutx,4,by load,1,1
+journal,balc,4,by load,1,1
 jug,djag,4,echoes the english,1,1
 just,djas,4,pinned,3,1
-kiss,xoic,4,by load,1,1
-kit,yalc,4,by load,1,1
-knee,wolc,4,by load,4,1
-knuckle,zorb,4,by load,1,1
-lake,Cukt,4,by load,1,1
+keen,pakt,4,by load,3,1
+kiss,coid,4,by load,1,1
+kit,dalv,4,by load,1,1
+knee,zoit,4,by load,4,1
+knuckle,foid,4,by load,1,1
+lake,galv,4,by load,1,1
 latch,latx,4,echoes the english,1,1
-leak,xagd,4,by load,4,1
-leather,boid,4,by load,1,1
+leak,Coix,4,by load,4,1
+leather,hoit,4,by load,1,1
 lend,lend,4,echoes the english,1,1
-lever,Cozg,4,by load,2,1
-lion,coip,4,by load,1,1
-loan,pask,4,by load,3,1
-local,yaux,4,by load,8,1
+lever,gagd,4,by load,2,1
+lion,jufk,4,by load,1,1
+loan,raul,4,by load,3,1
+local,daux,4,by load,8,1
 loft,loft,4,echoes the english,1,1
-mail,ramp,4,by load,3,1
-mania,dalc,4,by load,1,1
-market,Coix,4,by load,5,1
-mast,foip,4,by load,1,1
-mature,cask,4,by load,2,1
-melody,galc,4,by load,1,1
-military,samp,4,by load,3,1
-mine,fazg,4,by load,2,1
-minister,hoik,4,by load,1,1
-mob,gadj,4,by load,2,1
-mode,kont,4,by load,1,1
-modest,haft,4,by load,2,1
-moist,nadj,4,by load,6,1
+mail,saul,4,by load,3,1
+mania,koic,4,by load,1,1
+market,dauj,4,by load,5,1
+mast,loid,4,by load,1,1
+mature,hazb,4,by load,2,1
+melody,moip,4,by load,1,1
+military,tagd,4,by load,3,1
+mine,jorn,4,by load,2,1
+minister,noic,4,by load,1,1
+mob,karn,4,by load,2,1
+mode,poic,4,by load,1,1
+modest,lagd,4,by load,2,1
+moist,tauC,4,by load,6,1
 molecule,molk,4,pinned,1,1
-monopoly,loip,4,by load,1,1
-motive,moik,4,by load,1,1
-mount,nomp,4,by load,1,1
+monopoly,roid,4,by load,1,1
+motive,salc,4,by load,1,1
+mount,toiv,4,by load,1,1
 mouse,maus,4,echoes the english,2,1
-mud,zoib,4,by load,8,1
-mug,pont,4,by load,1,1
-murmur,jorg,4,by load,2,1
-mystery,yauC,4,by load,4,1
-nap,maft,4,by load,2,1
-narrow,joif,4,by load,15,1
-negotiate,roip,4,by load,1,1
-nervous,hauC,4,by load,7,1
-nucleus,nalk,4,by load,2,1
-oar,soid,4,by load,1,1
-oath,toic,4,by load,1,1
-observe,volk,4,by load,1,1
-obvious,voif,4,by load,3,1
-occasion,xomp,4,by load,1,1
-odd,nand,4,by load,10,1
-ointment,yoid,4,by load,1,1
-ore,zolk,4,by load,1,1
-ovary,Cusp,4,by load,1,1
-oven,boip,4,by load,1,1
-owe,radj,4,by load,2,1
-package,coik,4,by load,1,1
-paddle,tarn,4,by load,2,1
-palm,vont,4,by load,2,1
-parade,doid,4,by load,1,1
+mud,fauj,4,by load,8,1
+mug,vorb,4,by load,1,1
+murmur,mazb,4,by load,2,1
+mystery,baul,4,by load,4,1
+nap,narb,4,by load,2,1
+narrow,namp,4,by load,15,1
+negotiate,xoic,4,by load,1,1
+nervous,nand,4,by load,7,1
+nucleus,parm,4,by load,2,1
+oar,yalc,4,by load,1,1
+oath,zorb,4,by load,1,1
+observe,Cukt,4,by load,1,1
+obvious,voiz,4,by load,3,1
+occasion,boid,4,by load,1,1
+odd,tauj,4,by load,10,1
+ointment,coip,4,by load,1,1
+ore,dalc,4,by load,1,1
+ovary,foip,4,by load,1,1
+oven,galc,4,by load,1,1
+owe,ragd,4,by load,2,1
+package,hoik,4,by load,1,1
+paddle,sagd,4,by load,2,1
+palm,tafk,4,by load,2,1
+parade,kont,4,by load,1,1
 patch,patx,4,echoes the english,1,1
-peach,foik,4,by load,1,1
-pellet,goid,4,by load,1,1
-penalty,xazb,4,by load,3,1
-penis,hoiv,4,by load,1,1
+peach,loip,4,by load,1,1
+pellet,moik,4,by load,1,1
+penalty,wump,4,by load,3,1
+penis,nomp,4,by load,1,1
 pest,pest,4,echoes the english,4,1
-pet,zois,4,by load,4,1
-pill,kogd,4,by load,1,1
-pilot,wusk,4,by load,2,1
+pet,caul,4,by load,4,1
+pill,pont,4,by load,1,1
+pilot,voiC,4,by load,2,1
 pink,piqk,4,echoes the english,1,1
-pity,loik,4,by load,1,1
+pity,roip,4,by load,1,1
 plume,plum,4,echoes the english,1,1
-pocket,moiv,4,by load,1,1
-pod,nond,4,by load,1,1
-popular,xalp,4,by load,2,1
-porch,potx,4,by load,1,1
-pose,roik,4,by load,1,1
-pray,soip,4,by load,1,1
-pregnant,tont,4,by load,1,1
-preserve,yamp,4,by load,3,1
-pretend,yadj,4,by load,2,1
-prick,volf,4,by load,1,1
-profile,xond,4,by load,1,1
-project,yoip,4,by load,1,1
-promote,zont,4,by load,2,1
-prompt,Cofk,4,by load,2,1
-pronounce,zolf,4,by load,1,1
-propaganda,Cuzg,4,by load,1,1
-propose,bazg,4,by load,2,1
-protest,boik,4,by load,1,1
-punch,coiv,4,by load,1,1
-puncture,doip,4,by load,1,1
-quake,Coij,4,by load,4,1
-quote,cazb,4,by load,2,1
-rack,foiv,4,by load,1,1
-recognize,faft,4,by load,2,1
-refer,zoif,4,by load,3,1
-regard,jolp,4,by load,2,1
-register,goip,4,by load,1,1
-reign,hoic,4,by load,1,1
-rein,kotx,4,by load,1,1
-rely,kalk,4,by load,2,1
-remedy,loiv,4,by load,1,1
-reputation,moic,4,by load,1,1
-resent,notx,4,by load,1,1
-residue,pokt,4,by load,1,1
-resist,marm,4,by load,2,1
-revenge,nalf,4,by load,2,1
-rim,sask,4,by load,2,1
-rival,rauj,4,by load,6,1
-roast,roiv,4,by load,1,1
-rob,baul,4,by load,5,1
-rocket,soik,4,by load,1,1
-rot,camp,4,by load,4,1
-rough,fauj,4,by load,18,1
-routine,totx,4,by load,1,1
-ruin,Cotx,4,by load,3,1
-rumor,tarb,4,by load,2,1
-salad,vunt,4,by load,1,1
-sane,xoqk,4,by load,1,1
+pocket,soid,4,by load,1,1
+pod,toic,4,by load,1,1
+popular,wudj,4,by load,2,1
+porch,volk,4,by load,1,1
+pose,xomp,4,by load,1,1
+pray,yoid,4,by load,1,1
+pregnant,zolk,4,by load,1,1
+preserve,xask,4,by load,3,1
+pretend,yagd,4,by load,2,1
+prick,Cusp,4,by load,1,1
+profile,boip,4,by load,1,1
+project,coik,4,by load,1,1
+promote,zoiC,4,by load,2,1
+prompt,Cozg,4,by load,2,1
+pronounce,doid,4,by load,1,1
+propaganda,foik,4,by load,1,1
+propose,cask,4,by load,2,1
+protest,goid,4,by load,1,1
+punch,hoiv,4,by load,1,1
+puncture,kogd,4,by load,1,1
+quake,dauC,4,by load,4,1
+quote,fazg,4,by load,2,1
+rack,loik,4,by load,1,1
+recognize,gadj,4,by load,2,1
+refer,yaul,4,by load,3,1
+regard,haft,4,by load,2,1
+register,moiv,4,by load,1,1
+reign,nond,4,by load,1,1
+rein,potx,4,by load,1,1
+rely,jorg,4,by load,2,1
+remedy,roik,4,by load,1,1
+reputation,soip,4,by load,1,1
+resent,tont,4,by load,1,1
+residue,volf,4,by load,1,1
+resist,maft,4,by load,2,1
+revenge,nalk,4,by load,2,1
+rim,radj,4,by load,2,1
+rival,voib,4,by load,6,1
+roast,xond,4,by load,1,1
+rob,fauC,4,by load,5,1
+rocket,yoip,4,by load,1,1
+rot,faul,4,by load,4,1
+rough,kauC,4,by load,18,1
+routine,zolf,4,by load,1,1
+ruin,zoiz,4,by load,3,1
+rumor,tarn,4,by load,2,1
+salad,Cuzg,4,by load,1,1
+sane,boik,4,by load,1,1
 scheme,skim,4,echoes the english,1,1
-scold,dand,4,by load,3,1
+scold,Cont,4,by load,3,1
 scoop,skup,4,echoes the english,2,1
 sect,sekt,4,echoes the english,1,1
-seem,votx,4,by load,2,1
-serious,Coif,4,by load,8,1
-shard,yoik,4,by load,1,1
+seem,vont,4,by load,2,1
+serious,gauf,4,by load,8,1
+shard,coiv,4,by load,1,1
 shark,xark,4,echoes the english,1,1
-sheep,caul,4,by load,5,1
-shelf,faqk,4,by load,3,1
-shoe,gand,4,by load,3,1
-shrine,zunt,4,by load,1,1
-shut,jozg,4,by load,3,1
-sibling,wuzb,4,by load,2,1
-silk,kazb,4,by load,3,1
+sheep,gaux,4,by load,5,1
+shelf,cand,4,by load,3,1
+shoe,gaul,4,by load,3,1
+shrine,doip,4,by load,1,1
+shut,hagd,4,by load,3,1
+sibling,wusk,4,by load,2,1
+silk,josp,4,by load,3,1
 simple,smip,4,pinned,13,1
-sin,Cufk,4,by load,1,1
-sip,xalv,4,by load,2,1
+sin,foiv,4,by load,1,1
+sip,xalp,4,by load,2,1
 skull,skal,4,echoes the english,2,1
-slave,nafk,4,by load,3,1
+slave,magd,4,by load,3,1
 sled,sled,4,echoes the english,3,1
 smoke,smok,4,echoes the english,8,1
 sniff,snif,4,echoes the english,1,1
-snout,boiv,4,by load,1,1
-sober,yask,4,by load,2,1
-sole,comp,4,by load,1,1
-sorry,daul,4,by load,4,1
+snout,goip,4,by load,1,1
+sober,yadj,4,by load,2,1
+sole,hoic,4,by load,1,1
+sorry,gauj,4,by load,4,1
 spade,sped,4,echoes the english,1,1
-spare,doik,4,by load,1,1
-spasm,foic,4,by load,1,1
-spawn,goik,4,by load,1,1
+spare,kotx,4,by load,1,1
+spasm,loiv,4,by load,1,1
+spawn,moic,4,by load,1,1
 speck,spek,4,echoes the english,1,1
 spin,spin,4,echoes the english,17,1
-spiral,zotx,4,by load,2,1
-sponsor,homp,4,by load,1,1
-spool,Corm,4,by load,2,1
-square,loic,4,by load,1,1
-stare,pazb,4,by load,3,1
+spiral,zont,4,by load,2,1
+sponsor,notx,4,by load,1,1
+square,pokt,4,by load,1,1
+stare,nazg,4,by load,3,1
 stash,stax,4,echoes the english,1,1
-statue,moqk,4,by load,1,1
-steer,famp,4,by load,4,1
-sterile,nokt,4,by load,1,1
-steward,posp,4,by load,1,1
+statue,roiv,4,by load,1,1
+steer,haul,4,by load,4,1
+sterile,soik,4,by load,1,1
+steward,totx,4,by load,1,1
 sting,stiq,4,echoes the english,2,1
-stir,paul,4,by load,10,1
-stock,baft,4,by load,2,1
-stool,roic,4,by load,1,1
-strain,gauC,4,by load,4,1
-straw,caft,4,by load,2,1
-stroll,dazb,4,by load,2,1
-stupid,soiv,4,by load,1,1
-succeed,tokt,4,by load,1,1
-suggest,dauC,4,by load,5,1
-summer,rand,4,by load,3,1
-surrender,vutx,4,by load,1,1
-swallow,gazg,4,by load,2,1
+stir,voig,4,by load,10,1
+stock,Cofk,4,by load,2,1
+stool,vunt,4,by load,1,1
+strain,jont,4,by load,4,1
+straw,bazg,4,by load,2,1
+stroll,cazb,4,by load,2,1
+stupid,xoqk,4,by load,1,1
+succeed,yoik,4,by load,1,1
+suggest,hauC,4,by load,5,1
+summer,pask,4,by load,3,1
+surrender,zunt,4,by load,1,1
+swallow,faft,4,by load,2,1
 sync,siqk,4,echoes the english,1,1
-tablet,xogd,4,by load,1,1
-tail,faul,4,by load,5,1
-tall,laux,4,by load,14,1
-tax,tasp,4,by load,3,1
-tea,kaul,4,by load,15,1
-temper,yoiv,4,by load,1,1
-temporary,jolf,4,by load,2,1
-tempt,gauj,4,by load,5,1
-terror,zutx,4,by load,1,1
-thaw,kalf,4,by load,2,1
-thirst,boic,4,by load,1,1
-threat,joiC,4,by load,7,1
-tile,lazg,4,by load,2,1
-tin,noid,4,by load,2,1
-toast,palf,4,by load,2,1
-ton,cond,4,by load,1,1
-transfer,doiv,4,by load,1,1
-translate,fomp,4,by load,1,1
-traverse,goiv,4,by load,1,1
-tread,voix,4,by load,3,1
-treasure,razg,4,by load,2,1
-tremor,hond,4,by load,1,1
+tablet,Cufk,4,by load,1,1
+tail,joiC,4,by load,5,1
+tall,rauf,4,by load,14,1
+tax,ramp,4,by load,3,1
+tea,pauC,4,by load,15,1
+temper,boiv,4,by load,1,1
+temporary,jolp,4,by load,2,1
+tempt,lauj,4,by load,5,1
+terror,comp,4,by load,1,1
+thaw,kalk,4,by load,2,1
+thirst,doik,4,by load,1,1
+threat,paul,4,by load,7,1
+tile,marm,4,by load,2,1
+tin,nalf,4,by load,2,1
+toast,sask,4,by load,2,1
+ton,foic,4,by load,1,1
+transfer,goik,4,by load,1,1
+translate,homp,4,by load,1,1
+traverse,loic,4,by load,1,1
+tread,samp,4,by load,3,1
+treasure,tarb,4,by load,2,1
+tremor,moqk,4,by load,1,1
 triangle,draq,4,pinned,8,1
-trim,haul,4,by load,5,1
+trim,mauc,4,by load,5,1
 troop,trup,4,echoes the english,3,1
-tumor,kozg,4,by load,1,1
-tutor,lomp,4,by load,1,1
-umbrella,mogd,4,by load,1,1
-uniform,sazb,4,by load,2,1
-unite,nosp,4,by load,1,1
-van,pozg,4,by load,1,1
-vault,romp,4,by load,1,1
-verify,soic,4,by load,1,1
-violate,tosp,4,by load,1,1
-vomit,vukt,4,by load,1,1
-window,jont,4,by load,5,1
-wine,talk,4,by load,2,1
-witness,xosk,4,by load,1,1
-wizard,yoic,4,by load,1,1
-wool,wuqk,4,by load,3,1
-worm,sauj,4,by load,6,1
-yell,zukt,4,by load,1,1
-yield,vokt,4,by load,2,1
-zip,bomp,4,by load,1,1
-abort,freb,4,by load,0,0
-absent,greb,4,by load,0,0
-absolute,bozb,4,by load,2,0
-abstract,kros,4,by load,0,0
-absurd,nufk,4,by load,1,0
-abundant,dosk,4,by load,2,0
-abyss,prof,4,by load,0,0
-academy,smet,4,by load,0,0
-accommodate,txog,4,by load,0,0
-accord,xlag,4,by load,0,0
-accumulate,brev,4,by load,0,0
-accurate,cref,4,by load,0,0
-acute,djeC,4,by load,0,0
-adapt,gres,4,by load,0,0
-address,krov,4,by load,0,0
-adhesive,prin,4,by load,1,0
-adjacent,proC,4,by load,0,0
-administer,smes,4,by load,0,0
-admire,txod,4,by load,0,0
-admit,rund,4,by load,1,0
-adopt,xlab,4,by load,0,0
-adventure,solv,4,by load,1,0
-advise,brex,4,by load,0,0
-affair,crex,4,by load,0,0
-afford,fres,4,by load,0,0
-aggregate,grez,4,by load,0,0
-aggressive,tufk,4,by load,1,0
-alarm,kroc,4,by load,0,0
-alert,norg,4,by load,3,0
-alias,prun,4,by load,0,0
-alien,xusk,4,by load,1,0
-allegiance,smez,4,by load,0,0
-alley,txop,4,by load,0,0
-allure,polk,4,by load,3,0
-ally,foft,4,by load,2,0
-altar,xlat,4,by load,0,0
-alternate,brej,4,by load,0,0
-altitude,yolv,4,by load,1,0
-ambiguous,crej,4,by load,0,0
-ambush,djaq,4,by load,0,0
-amuse,rodj,4,by load,3,0
-analyze,frez,4,by load,0,0
-ancestor,bolc,4,by load,1,0
-anchor,gref,4,by load,0,0
-ancient,tofk,4,by load,5,0
-angel,cuqk,4,by load,1,0
-anguish,prub,4,by load,0,0
-ankle,smef,4,by load,0,0
-anomaly,txov,4,by load,0,0
-ant,gosk,4,by load,2,0
-antenna,xlas,4,by load,0,0
-anticipate,brec,4,by load,0,0
-apathy,cram,4,by load,0,0
-ape,fref,4,by load,0,0
-apology,grex,4,by load,0,0
-apparatus,krun,4,by load,0,0
-apparent,dolv,4,by load,1,0
-appetite,prut,4,by load,0,0
-apple,smex,4,by load,0,0
-apply,txoc,4,by load,0,0
-appoint,xlaz,4,by load,0,0
-appreciate,fump,4,by load,1,0
-appropriate,bram,4,by load,0,0
-approximate,craq,4,by load,0,0
-arbitrary,grej,4,by load,0,0
-archive,pruk,4,by load,0,0
-arena,golv,4,by load,1,0
-arithmetic,smej,4,by load,0,0
-arouse,txor,4,by load,0,0
-arrogant,hund,4,by load,1,0
-arson,krid,4,by load,1,0
-artifact,xlaf,4,by load,0,0
-artificial,luqk,4,by load,1,0
-assemble,braq,4,by load,0,0
-assimilate,crab,4,by load,0,0
-atmosphere,mudj,4,by load,1,0
-attach,soqk,4,by load,4,0
-attend,prig,4,by load,1,0
-audio,djat,4,by load,0,0
-audit,frej,4,by load,0,0
-aura,greC,4,by load,0,0
-automatic,sogd,4,by load,3,0
-autumn,kruk,4,by load,0,0
-available,pruf,4,by load,0,0
-awe,smeC,4,by load,0,0
-backward,txun,4,by load,0,0
-bacteria,xlaC,4,by load,0,0
-bait,brag,4,by load,0,0
-balloon,ruqk,4,by load,1,0
-banana,solc,4,by load,1,0
-bang,crat,4,by load,0,0
+tumor,nokt,4,by load,1,1
+tutor,posp,4,by load,1,1
+umbrella,roic,4,by load,1,1
+uniform,votx,4,by load,2,1
+unite,soiv,4,by load,1,1
+van,tokt,4,by load,1,1
+vault,vutx,4,by load,1,1
+verify,xogd,4,by load,1,1
+violate,yoiv,4,by load,1,1
+vomit,zutx,4,by load,1,1
+window,nadj,4,by load,5,1
+wine,wuzb,4,by load,2,1
+witness,boic,4,by load,1,1
+wizard,cond,4,by load,1,1
+wool,voif,4,by load,3,1
+worm,worg,4,by load,6,1
+yell,doiv,4,by load,1,1
+yield,xalv,4,by load,2,1
+zip,fomp,4,by load,1,1
+abort,xlaz,4,by load,0,0
+absent,bram,4,by load,0,0
+absolute,coft,4,by load,2,0
+abstract,craq,4,by load,0,0
+absurd,muqk,4,by load,1,0
+abundant,dodj,4,by load,2,0
+abyss,grej,4,by load,0,0
+academy,pruk,4,by load,0,0
+accommodate,smej,4,by load,0,0
+accord,txor,4,by load,0,0
+accumulate,xlaf,4,by load,0,0
+accurate,braq,4,by load,0,0
+acute,crab,4,by load,0,0
+adapt,djat,4,by load,0,0
+address,frej,4,by load,0,0
+adhesive,nuzb,4,by load,1,0
+adjacent,greC,4,by load,0,0
+administer,kruk,4,by load,0,0
+admire,pruf,4,by load,0,0
+admit,pufk,4,by load,1,0
+adopt,smeC,4,by load,0,0
+adventure,rump,4,by load,1,0
+advise,txun,4,by load,0,0
+adze,tuzg,4,by load,1,0
+affair,xlaC,4,by load,0,0
+afford,brag,4,by load,0,0
+aggregate,crat,4,by load,0,0
+aggressive,xugd,4,by load,1,0
+alarm,djaz,4,by load,0,0
+alert,soqk,4,by load,3,0
+alias,freC,4,by load,0,0
+alien,yolk,4,by load,1,0
+allegiance,gran,4,by load,0,0
+alley,kruf,4,by load,0,0
+allure,torn,4,by load,3,0
+ally,fozb,4,by load,2,0
+altar,pruC,4,by load,0,0
+alternate,smam,4,by load,0,0
+altitude,bolv,4,by load,1,0
+ambiguous,txud,4,by load,0,0
+ambush,xlar,4,by load,0,0
+amuse,vufk,4,by load,3,0
+analyze,brat,4,by load,0,0
+ancestor,cund,4,by load,1,0
+anchor,cras,4,by load,0,0
+ancient,xozb,4,by load,5,0
+angel,dolk,4,by load,1,0
+anguish,djaf,4,by load,0,0
+ankle,fraq,4,by load,0,0
+anomaly,graq,4,by load,0,0
+ant,gokt,4,by load,2,0
+antenna,kruC,4,by load,0,0
+anticipate,plin,4,by load,0,0
+ape,smaq,4,by load,0,0
+apology,txup,4,by load,0,0
+apparatus,xlom,4,by load,0,0
+apparent,folc,4,by load,1,0
+appetite,bras,4,by load,0,0
+apple,craz,4,by load,0,0
+apply,djaC,4,by load,0,0
+appoint,frag,4,by load,0,0
+appreciate,golk,4,by load,1,0
+appropriate,grag,4,by load,0,0
+approximate,klim,4,by load,0,0
+arbitrary,plig,4,by load,0,0
+archive,smag,4,by load,0,0
+arena,hump,4,by load,1,0
+arithmetic,txuk,4,by load,0,0
+arouse,xloq,4,by load,0,0
+arrogant,lund,4,by load,1,0
+arson,mugd,4,by load,1,0
+artifact,braz,4,by load,0,0
+artificial,nufk,4,by load,1,0
+assemble,craf,4,by load,0,0
+assimilate,frab,4,by load,0,0
+atmosphere,prin,4,by load,1,0
+attach,sond,4,by load,4,0
+attend,rund,4,by load,1,0
+audio,smab,4,by load,0,0
+audit,txuz,4,by load,0,0
+aura,xlog,4,by load,0,0
+automatic,xorm,4,by load,3,0
+autumn,braf,4,by load,0,0
+available,crax,4,by load,0,0
+awe,djom,4,by load,0,0
+backward,frat,4,by load,0,0
+bacteria,grat,4,by load,0,0
+bait,klig,4,by load,0,0
+balloon,solv,4,by load,1,0
+banana,tufk,4,by load,1,0
+bang,plip,4,by load,0,0
 barb,barb,4,echoes the english,0,0
-bargain,djaz,4,by load,0,0
-barley,txim,4,by load,1,0
-barren,kugd,4,by load,2,0
-basin,freC,4,by load,0,0
-bass,gran,4,by load,0,0
-batch,kruf,4,by load,0,0
-battery,pruC,4,by load,0,0
-beach,smam,4,by load,0,0
-beak,txud,4,by load,0,0
-beard,xlar,4,by load,0,0
-beer,xuzb,4,by load,1,0
-behave,brat,4,by load,0,0
-belt,molv,4,by load,2,0
-beneath,yolc,4,by load,1,0
-betray,torg,4,by load,3,0
-bid,bump,4,by load,1,0
-bill,cras,4,by load,0,0
-bladder,cugd,4,by load,1,0
+bargain,smat,4,by load,0,0
+barley,xusk,4,by load,1,0
+barren,hoft,4,by load,2,0
+basin,txuv,4,by load,0,0
+bass,xlob,4,by load,0,0
+batch,craj,4,by load,0,0
+battery,djoq,4,by load,0,0
+beach,fras,4,by load,0,0
+beak,klib,4,by load,0,0
+beard,pliv,4,by load,0,0
+beer,yolv,4,by load,1,0
+behave,smas,4,by load,0,0
+belt,kund,4,by load,2,0
+beneath,bolc,4,by load,1,0
+betray,yoqk,4,by load,3,0
+bid,cuqk,4,by load,1,0
+bill,txuc,4,by load,0,0
+bladder,dolv,4,by load,1,0
 bliss,blis,4,echoes the english,0,0
-bloat,djaf,4,by load,0,0
+bloat,xlot,4,by load,0,0
 blob,blab,4,echoes the english,0,0
 blot,blat,4,echoes the english,1,0
 bluff,blaf,4,echoes the english,0,0
-blur,fraq,4,by load,0,0
-boast,graq,4,by load,0,0
-bondage,kruC,4,by load,0,0
-bonus,dump,4,by load,1,0
-bore,yogd,4,by load,3,0
-borrow,fund,4,by load,1,0
-bound,plin,4,by load,0,0
+blur,braj,4,by load,0,0
+boast,cral,4,by load,0,0
+bolt_fastener,fump,4,by load,1,0
+bondage,djob,4,by load,0,0
+bonus,golv,4,by load,1,0
+bore,zufk,4,by load,3,0
+bore_drill,hund,4,by load,1,0
+borrow,krid,4,by load,1,0
+bound,fraz,4,by load,0,0
 braid,bred,4,pinned,1,0
-brake,smaq,4,by load,0,0
+brake,graz,4,by load,0,0
 brim,brim,4,echoes the english,0,0
-brittle,txup,4,by load,0,0
+brittle,klit,4,by load,0,0
 brood,brud,4,echoes the english,0,0
 broth,broc,4,echoes the english,0,0
 brow,brol,4,pinned,0,0
-browse,xlom,4,by load,0,0
+browse,plic,4,by load,0,0
 bruise,bruz,4,echoes the english,1,0
-buckle,bras,4,by load,0,0
-buffer,craz,4,by load,0,0
-bulb,djaC,4,by load,0,0
+buckle,smaz,4,by load,0,0
+buffer,trin,4,by load,0,0
+bulb,xlos,4,by load,0,0
 bulk,balk,4,echoes the english,0,0
-bull,nunt,4,by load,2,0
-bullet,frag,4,by load,0,0
-burp,golc,4,by load,1,0
-burrow,huqk,4,by load,1,0
-bury,vusp,4,by load,7,0
+bull,lozb,4,by load,2,0
+bullet,braC,4,by load,0,0
+burp,luqk,4,by load,1,0
+burrow,mudj,4,by load,1,0
+bury,zukt,4,by load,7,0
 bust,bast,4,echoes the english,0,0
-butcher,grag,4,by load,0,0
-butter,klim,4,by load,0,0
-cabbage,lugd,4,by load,1,0
-cable,putx,4,by load,2,0
-cache,plig,4,by load,0,0
-cactus,smag,4,by load,0,0
-cage,txuk,4,by load,0,0
-calculus,xloq,4,by load,0,0
-calendar,roft,4,by load,2,0
-camouflage,braz,4,by load,0,0
-cancer,craf,4,by load,0,0
-candidate,frab,4,by load,0,0
-candor,smab,4,by load,0,0
-canon,txuz,4,by load,0,0
-canvas,xlog,4,by load,0,0
-canyon,braf,4,by load,0,0
-capital,crax,4,by load,0,0
-carcass,djom,4,by load,0,0
+butcher,croq,4,by load,0,0
+butter,djot,4,by load,0,0
+buttock,prig,4,by load,1,0
+cabbage,ruqk,4,by load,1,0
+cabinet,solc,4,by load,1,0
+cable,morb,4,by load,2,0
+cache,fraf,4,by load,0,0
+cactus,smaf,4,by load,0,0
+cage,trid,4,by load,0,0
+calculus,xloz,4,by load,0,0
+calendar,nolf,4,by load,2,0
+calf_leg,txim,4,by load,1,0
+camouflage,bral,4,by load,0,0
+cancer,crog,4,by load,0,0
+candidate,djos,4,by load,0,0
+canon,frax,4,by load,0,0
+canvas,graj,4,by load,0,0
+canyon,klic,4,by load,0,0
+capital,pleb,4,by load,0,0
+carcass,xlof,4,by load,0,0
 carp,karp,4,echoes the english,0,0
-cartilage,frat,4,by load,0,0
-cascade,grat,4,by load,0,0
-castle,klig,4,by load,0,0
-casual,muzg,4,by load,1,0
-catalog,plip,4,by load,0,0
-cattle,sozb,4,by load,2,0
-caution,prib,4,by load,1,0
-cavity,smat,4,by load,0,0
-ceiling,txuv,4,by load,0,0
-celebrate,rugd,4,by load,1,0
-cement,xlob,4,by load,0,0
-certificate,sump,4,by load,1,0
-chalk,craj,4,by load,0,0
-chapter,djoq,4,by load,0,0
+cartilage,brom,4,by load,0,0
+cascade,crob,4,by load,0,0
+castle,djoz,4,by load,0,0
+casual,xuzb,4,by load,1,0
+catalog,fraj,4,by load,0,0
+cattle,punt,4,by load,2,0
+caution,yolc,4,by load,1,0
+cavity,graC,4,by load,0,0
+ceiling,klen,4,by load,0,0
+celebrate,bump,4,by load,1,0
+cement,smaj,4,by load,0,0
+centipede,cugd,4,by load,1,0
+certificate,dump,4,by load,1,0
+chalk,triv,4,by load,0,0
+chapter,xloC,4,by load,0,0
 cheap,txip,4,echoes the english,0,0
-cheat,torn,4,by load,4,0
+cheat,tofk,4,by load,4,0
 cheek,txik,4,echoes the english,1,0
 cheese,txiz,4,echoes the english,0,0
-chick,txid,4,by load,1,0
-chime,fras,4,by load,0,0
-chin,klib,4,by load,0,0
-chisel,pliv,4,by load,0,0
-chocolate,smas,4,by load,0,0
-choir,xuft,4,by load,1,0
-choke,yump,4,by load,1,0
-chord,txuc,4,by load,0,0
-chorus,xlot,4,by load,0,0
-chronic,bund,4,by load,1,0
-circuit,braj,4,by load,0,0
-circulate,cral,4,by load,0,0
-circumvent,djob,4,by load,0,0
-citizen,cudj,4,by load,1,0
-citrus,fraz,4,by load,0,0
-civil,graz,4,by load,0,0
+chick,fund,4,by load,1,0
+chime,broq,4,by load,0,0
+chin,djof,4,by load,0,0
+chisel,fraC,4,by load,0,0
+chocolate,gral,4,by load,0,0
+choir,golc,4,by load,1,0
+choke,huqk,4,by load,1,0
+chord,kled,4,by load,0,0
+chorus,plek,4,by load,0,0
+chronic,lugd,4,by load,1,0
+circuit,smaC,4,by load,0,0
+circulate,tric,4,by load,0,0
+circumvent,xlor,4,by load,0,0
+citizen,muzg,4,by load,1,0
+citrus,brog,4,by load,0,0
+civil,cros,4,by load,0,0
 clam,klam,4,echoes the english,0,0
-clamp,dund,4,by load,1,0
-clan,fuqk,4,by load,1,0
+clamp,prib,4,by load,1,0
+clan,rugd,4,by load,1,0
 clang,klaq,4,echoes the english,0,0
-clap,tunt,4,by load,2,0
-clatter,gump,4,by load,1,0
-claw,hugd,4,by load,1,0
-clerk,klit,4,by load,0,0
-cliff,ludj,4,by load,1,0
+clap,rozb,4,by load,2,0
+clatter,sump,4,by load,1,0
+claw,txid,4,by load,1,0
+clerk,djoC,4,by load,0,0
+cliff,xuft,4,by load,1,0
 cling,kliq,4,echoes the english,0,0
-clone,plic,4,by load,0,0
-clumsy,xolc,4,by load,2,0
-cluster,muft,4,by load,1,0
-coarse,smaz,4,by load,0,0
-coincide,trin,4,by load,0,0
-collaborate,xlos,4,by load,0,0
-collapse,yozb,4,by load,2,0
-college,prit,4,by load,1,0
-collide,braC,4,by load,0,0
-colony,croq,4,by load,0,0
-column,djot,4,by load,0,0
-common,hoqk,4,by load,16,0
-communicate,fraf,4,by load,0,0
-community,boft,4,by load,2,0
-compass,smaf,4,by load,0,0
-compassion,trid,4,by load,0,0
-compete,rudj,4,by load,1,0
-complement,xloz,4,by load,0,0
-component,bral,4,by load,0,0
-compose,crog,4,by load,0,0
-composite,djos,4,by load,0,0
-compress,sund,4,by load,1,0
-compute,frax,4,by load,0,0
-conceal,graj,4,by load,0,0
-conceive,klic,4,by load,0,0
-concentrate,pleb,4,by load,0,0
-concert,xlof,4,by load,0,0
-conclude,brom,4,by load,0,0
-concrete,crob,4,by load,0,0
-condemn,xlim,4,by load,1,0
-cone,djoz,4,by load,0,0
-confess,yund,4,by load,1,0
-confine,buqk,4,by load,1,0
-confirm,vufk,4,by load,4,0
-conform,fraj,4,by load,0,0
-confront,graC,4,by load,0,0
-consent,cusk,4,by load,1,0
-conserve,klen,4,by load,0,0
-conspicuous,smaj,4,by load,0,0
-constant,bodj,4,by load,3,0
-constellation,triv,4,by load,0,0
-constitute,xloC,4,by load,0,0
-contaminate,duqk,4,by load,1,0
-contempt,broq,4,by load,0,0
-context,djof,4,by load,0,0
-contrast,fraC,4,by load,0,0
-contribute,gral,4,by load,0,0
-convenient,kled,4,by load,0,0
-converge,plek,4,by load,0,0
-conversation,smaC,4,by load,0,0
-conviction,tric,4,by load,0,0
-cooperate,xlor,4,by load,0,0
-coordinate,brog,4,by load,0,0
-cope,cros,4,by load,0,0
-coral,djoC,4,by load,0,0
-corpse,fugd,4,by load,1,0
-corrupt,fral,4,by load,0,0
-cotton,grom,4,by load,0,0
-council,guqk,4,by load,1,0
-covenant,klep,4,by load,0,0
-cow,pofk,4,by load,8,0
-coward,plev,4,by load,0,0
-cozy,corb,4,by load,2,0
-cradle,smal,4,by load,0,0
-crane,xlum,4,by load,0,0
-crater,brob,4,by load,0,0
+clone,fral,4,by load,0,0
+clumsy,sosk,4,by load,2,0
+cluster,yump,4,by load,1,0
+coarse,grom,4,by load,0,0
+coincide,klep,4,by load,0,0
+collaborate,plev,4,by load,0,0
+collapse,tolf,4,by load,2,0
+college,bund,4,by load,1,0
+collide,smal,4,by load,0,0
+colony,xlum,4,by load,0,0
+column,brob,4,by load,0,0
+common,mogd,4,by load,16,0
+communicate,croz,4,by load,0,0
+community,xolv,4,by load,2,0
+compass,djol,4,by load,0,0
+compassion,from,4,by load,0,0
+compete,cudj,4,by load,1,0
+complement,groq,4,by load,0,0
+component,klek,4,by load,0,0
+compose,plec,4,by load,0,0
+composite,smom,4,by load,0,0
+compress,dund,4,by load,1,0
+compute,treb,4,by load,0,0
+conceal,xluq,4,by load,0,0
+conceive,brot,4,by load,0,0
+concentrate,crof,4,by load,0,0
+concert,djum,4,by load,0,0
+conclude,froq,4,by load,0,0
+concrete,grog,4,by load,0,0
+condemn,fuqk,4,by load,1,0
+cone,klev,4,by load,0,0
+confess,gump,4,by load,1,0
+confine,hugd,4,by load,1,0
+confirm,vuzg,4,by load,4,0
+conform,plam,4,by load,0,0
+confront,smoq,4,by load,0,0
+consent,ludj,4,by load,1,0
+conserve,tret,4,by load,0,0
+conspicuous,xlug,4,by load,0,0
+constant,bogd,4,by load,3,0
+constellation,bros,4,by load,0,0
+constitute,crox,4,by load,0,0
+contaminate,muft,4,by load,1,0
+contempt,djuq,4,by load,0,0
+context,grob,4,by load,0,0
+contrast,klec,4,by load,0,0
+contribute,smob,4,by load,0,0
+convenient,trek,4,by load,0,0
+converge,xlub,4,by load,0,0
+conversation,broz,4,by load,0,0
+cooperate,croj,4,by load,0,0
+coordinate,djug,4,by load,0,0
+cope,frob,4,by load,0,0
+coral,grot,4,by load,0,0
+corpse,prit,4,by load,1,0
+corrupt,plad,4,by load,0,0
+cotton,smot,4,by load,0,0
+council,rudj,4,by load,1,0
+covenant,trev,4,by load,0,0
+cow,tosp,4,by load,8,0
+coward,xlut,4,by load,0,0
+cozy,yosk,4,by load,2,0
+cradle,brov,4,by load,0,0
+crane,crol,4,by load,0,0
+crater,djub,4,by load,0,0
 crawl,krol,4,echoes the english,0,0
 creak,krik,4,echoes the english,0,0
-crease,dozb,4,by load,2,0
-creek,croz,4,by load,0,0
+crease,bozb,4,by load,2,0
+creek,frot,4,by load,0,0
 creep,krip,4,echoes the english,2,0
-crescent,djol,4,by load,0,0
-critic,from,4,by load,0,0
-crooked,hudj,4,by load,1,0
-crouch,groq,4,by load,0,0
-crow,kriv,4,by load,1,0
-crucial,lusk,4,by load,1,0
+crescent,groz,4,by load,0,0
+critic,plap,4,by load,0,0
+crooked,sund,4,by load,1,0
+crouch,trec,4,by load,0,0
+crow,xlim,4,by load,1,0
+crucial,yund,4,by load,1,0
 crude,krud,4,echoes the english,1,0
 crumb,kram,4,echoes the english,0,0
-crumble,klek,4,by load,0,0
-cryptic,plec,4,by load,0,0
-cuckoo,smom,4,by load,0,0
-cucumber,priv,4,by load,1,0
-cultivate,treb,4,by load,0,0
-cunning,suqk,4,by load,1,0
-curious,cozb,4,by load,3,0
-curl,dogd,4,by load,3,0
-currency,xluq,4,by load,0,0
-curtain,brot,4,by load,0,0
-custom,crof,4,by load,0,0
-cute,gozb,4,by load,2,0
-cylinder,djum,4,by load,0,0
-cynical,froq,4,by load,0,0
+crumble,xlus,4,by load,0,0
+cryptic,brox,4,by load,0,0
+cuckoo,cruq,4,by load,0,0
+cucumber,buqk,4,by load,1,0
+cultivate,djut,4,by load,0,0
+cunning,cusk,4,by load,1,0
+curious,cosk,4,by load,3,0
+curl,doqk,4,by load,3,0
+currency,fros,4,by load,0,0
+curtain,grof,4,by load,0,0
+custom,smos,4,by load,0,0
+cute,dosk,4,by load,2,0
+cylinder,tran,4,by load,0,0
+cynical,xluz,4,by load,0,0
 damp,damp,4,echoes the english,1,0
-dangle,xliq,4,by load,1,0
-dare,fosk,4,by load,3,0
-daze,yuqk,4,by load,1,0
-dazzle,grog,4,by load,0,0
-deaf,klev,4,by load,0,0
-deceive,horb,4,by load,2,0
-decimal,plam,4,by load,0,0
-deck,smoq,4,by load,0,0
-declare,vuzg,4,by load,5,0
-decline,bugd,4,by load,1,0
-dedicate,cuzb,4,by load,1,0
-deduce,tret,4,by load,0,0
-default,xlug,4,by load,0,0
-defeat,godj,4,by load,3,0
-defect,bros,4,by load,0,0
-defend,dugd,4,by load,1,0
-deficit,crox,4,by load,0,0
-define,kutx,4,by load,2,0
-definite,fudj,4,by load,1,0
-defy,lorm,4,by load,2,0
-degrade,djuq,4,by load,0,0
-delegate,gudj,4,by load,1,0
-delete,grob,4,by load,0,0
-deliberate,klec,4,by load,0,0
-delicious,smob,4,by load,0,0
-deliver,husk,4,by load,1,0
-demon,trek,4,by load,0,0
-demonstrate,kric,4,by load,1,0
-dense,molc,4,by load,2,0
-depict,xlub,4,by load,0,0
-depress,broz,4,by load,0,0
-depression,croj,4,by load,0,0
-deprive,djug,4,by load,0,0
-derive,frob,4,by load,0,0
-descend,grot,4,by load,0,0
-describe,luzb,4,by load,1,0
-desert,plad,4,by load,0,0
-deserve,pric,4,by load,1,0
-designate,smot,4,by load,0,0
+dangle,duqk,4,by load,1,0
+dare,fodj,4,by load,3,0
+daze,fugd,4,by load,1,0
+dazzle,broj,4,by load,0,0
+deaf,crug,4,by load,0,0
+deceive,foft,4,by load,2,0
+decimal,froz,4,by load,0,0
+deck,grox,4,by load,0,0
+declare,yomp,4,by load,5,0
+decline,guqk,4,by load,1,0
+dedicate,hudj,4,by load,1,0
+deduce,klat,4,by load,0,0
+default,plav,4,by load,0,0
+defeat,goqk,4,by load,3,0
+defect,smoz,4,by load,0,0
+defend,kriv,4,by load,1,0
+deficit,trag,4,by load,0,0
+define,gosk,4,by load,2,0
+definite,lusk,4,by load,1,0
+defy,kugd,4,by load,2,0
+degrade,xluf,4,by load,0,0
+delegate,priv,4,by load,1,0
+delete,crub,4,by load,0,0
+deliberate,djuf,4,by load,0,0
+delicious,frof,4,by load,0,0
+deliver,suqk,4,by load,1,0
+demon,groj,4,by load,0,0
+demonstrate,xliq,4,by load,1,0
+dense,molv,4,by load,2,0
+depict,plac,4,by load,0,0
+depress,smof,4,by load,0,0
+depression,trab,4,by load,0,0
+deprive,xluC,4,by load,0,0
+derive,crut,4,by load,0,0
+descend,djuC,4,by load,0,0
+describe,yuqk,4,by load,1,0
+desert,frox,4,by load,0,0
+deserve,bugd,4,by load,1,0
+designate,groC,4,by load,0,0
 desk,desk,4,echoes the english,0,0
-despair,trev,4,by load,0,0
-destination,xlut,4,by load,0,0
-destiny,brov,4,by load,0,0
-determine,crol,4,by load,0,0
-deviate,djub,4,by load,0,0
-devil,frot,4,by load,0,0
-devote,nutx,4,by load,2,0
-dew,ruzg,4,by load,1,0
-diagonal,groz,4,by load,0,0
-diagram,plap,4,by load,0,0
-dialect,trec,4,by load,0,0
-diameter,xlus,4,by load,0,0
-diaphragm,brox,4,by load,0,0
-dictate,cruq,4,by load,0,0
-difficult,hogd,4,by load,6,0
-diffuse,djut,4,by load,0,0
-dignity,fros,4,by load,0,0
-diligent,sugd,4,by load,1,0
-dim,grof,4,by load,0,0
-diplomatic,hozb,4,by load,3,0
-disappoint,pukt,4,by load,2,0
-discern,smos,4,by load,0,0
-discharge,tran,4,by load,0,0
-discipline,xluz,4,by load,0,0
-discuss,xorm,4,by load,4,0
-disguise,xlig,4,by load,1,0
-dismiss,broj,4,by load,0,0
-dispatch,yugd,4,by load,1,0
-dispose,crug,4,by load,0,0
-disrupt,budj,4,by load,1,0
-distinguish,froz,4,by load,0,0
-distract,grox,4,by load,0,0
-district,cuft,4,by load,1,0
-disturb,klat,4,by load,0,0
-diverse,plav,4,by load,0,0
-divorce,dudj,4,by load,1,0
-dizzy,fusk,4,by load,1,0
-doctrine,smoz,4,by load,0,0
-doll,trag,4,by load,0,0
-domestic,xluf,4,by load,0,0
-donate,gukt,4,by load,1,0
-dormant,crub,4,by load,0,0
-dose,huzb,4,by load,1,0
-drag,kolf,4,by load,3,0
-dragon,djuf,4,by load,0,0
-drill,krem,4,by load,1,0
+despair,klav,4,by load,0,0
+destination,plon,4,by load,0,0
+destiny,smox,4,by load,0,0
+determine,trat,4,by load,0,0
+deviate,bruq,4,by load,0,0
+devil,crus,4,by load,0,0
+devote,nunt,4,by load,2,0
+dew,cuzb,4,by load,1,0
+diagnose,dugd,4,by load,1,0
+diagonal,driq,4,by load,0,0
+diagram,froj,4,by load,0,0
+dialect,grum,4,by load,0,0
+diameter,plod,4,by load,0,0
+diaphragm,smoj,4,by load,0,0
+dictate,trav,4,by load,0,0
+difficult,modj,4,by load,6,0
+diffuse,brug,4,by load,0,0
+dignity,cruz,4,by load,0,0
+diligent,fudj,4,by load,1,0
+dim,drig,4,by load,0,0
+diplomatic,hosk,4,by load,3,0
+disappoint,putx,4,by load,2,0
+discern,froC,4,by load,0,0
+discharge,gruq,4,by load,0,0
+discipline,klac,4,by load,0,0
+discuss,xoft,4,by load,4,0
+disguise,gudj,4,by load,1,0
+dismiss,plop,4,by load,0,0
+dispatch,husk,4,by load,1,0
+dispose,smoC,4,by load,0,0
+disrupt,kric,4,by load,1,0
+distinguish,trac,4,by load,0,0
+distract,cruf,4,by load,0,0
+district,luzb,4,by load,1,0
+disturb,drib,4,by load,0,0
+diverse,frol,4,by load,0,0
+divorce,pric,4,by load,1,0
+dizzy,ruzg,4,by load,1,0
+doctrine,grug,4,by load,0,0
+doll,klon,4,by load,0,0
+domestic,plok,4,by load,0,0
+donate,sugd,4,by load,1,0
+dormant,tron,4,by load,0,0
+dose,xlig,4,by load,1,0
+draft_air,yugd,4,by load,1,0
+drag,kolp,4,by load,3,0
+dragon,brup,4,by load,0,0
+drill,budj,4,by load,1,0
+drill_practice,cuft,4,by load,1,0
 drool,drul,4,echoes the english,1,0
-drown,frof,4,by load,0,0
-duck,luft,4,by load,1,0
+drown,crux,4,by load,0,0
+duck,dudj,4,by load,1,0
 duct,dakt,4,echoes the english,0,0
-dumb,groj,4,by load,0,0
-dump,plac,4,by load,0,0
+dumb,drit,4,by load,0,0
+dump,frum,4,by load,0,0
 dusk,dask,4,echoes the english,1,0
-dwarf,smof,4,by load,0,0
-dynamic,trab,4,by load,0,0
-eagle,xluC,4,by load,0,0
-ecstasy,crut,4,by load,0,0
-edit,djuC,4,by load,0,0
-eel,frox,4,by load,0,0
-efficient,groC,4,by load,0,0
-elastic,klav,4,by load,0,0
-elbow,plon,4,by load,0,0
-elder,prem,4,by load,1,0
-elect,smox,4,by load,0,0
-elegant,ruft,4,by load,1,0
-elephant,trat,4,by load,0,0
-elevate,rolk,4,by load,2,0
-ellipse,bruq,4,by load,0,0
-eloquent,crus,4,by load,0,0
-embed,driq,4,by load,0,0
-embrace,sudj,4,by load,1,0
-embryo,soft,4,by load,2,0
-emerge,froj,4,by load,0,0
-emergency,grum,4,by load,0,0
-empathy,plod,4,by load,0,0
-emphasis,smoj,4,by load,0,0
-empire,trav,4,by load,0,0
-engage,tutx,4,by load,2,0
-enthusiastic,xlib,4,by load,1,0
-envelope,brug,4,by load,0,0
-envy,cruz,4,by load,0,0
-enzyme,drig,4,by load,0,0
-episode,froC,4,by load,0,0
-equilibrium,gruq,4,by load,0,0
-erect,klac,4,by load,0,0
-erosion,plop,4,by load,0,0
-escort,yudj,4,by load,1,0
-ethics,smoC,4,by load,0,0
-evening,xoft,4,by load,5,0
-evolve,trac,4,by load,0,0
-exceed,busk,4,by load,1,0
-exclusive,crim,4,by load,1,0
-exempt,cruf,4,by load,0,0
-exercise,xump,4,by load,2,0
-exhaust,drib,4,by load,0,0
-expand,yoft,4,by load,2,0
-expel,dusk,4,by load,1,0
-experiment,frol,4,by load,0,0
-expire,grug,4,by load,0,0
-explicit,klon,4,by load,0,0
-explode,borm,4,by load,2,0
-exploit,plok,4,by load,0,0
-exponent,tron,4,by load,0,0
-export,brup,4,by load,0,0
-expose,fuzb,4,by load,1,0
-express,yoqk,4,by load,4,0
-extend,rond,4,by load,8,0
-extinct,crux,4,by load,0,0
-extinguish,drit,4,by load,0,0
-extra,goic,4,by load,24,0
-facilitate,frum,4,by load,0,0
-faint,losk,4,by load,3,0
-fairy,grup,4,by load,0,0
-feces,gusk,4,by load,1,0
-fellow,klod,4,by load,0,0
-fern,huft,4,by load,1,0
-ferry,plov,4,by load,0,0
+dwarf,grup,4,by load,0,0
+dynamic,klod,4,by load,0,0
+eagle,plov,4,by load,0,0
+ear_grain,fusk,4,by load,1,0
+ecstasy,smum,4,by load,0,0
+edit,trod,4,by load,0,0
+eel,brus,4,by load,0,0
+efficient,cruj,4,by load,0,0
+elastic,dris,4,by load,0,0
+elbow,fruq,4,by load,0,0
+elder,gukt,4,by load,1,0
+elect,grus,4,by load,0,0
+elegant,huzb,4,by load,1,0
+elephant,klop,4,by load,0,0
+elevate,roft,4,by load,2,0
+ellipse,ploc,4,by load,0,0
+eloquent,smuq,4,by load,0,0
+embed,trop,4,by load,0,0
+ember,krem,4,by load,1,0
+embrace,luft,4,by load,1,0
+embryo,sozb,4,by load,2,0
+emerge,crul,4,by load,0,0
+emergency,driz,4,by load,0,0
+empathy,frug,4,by load,0,0
+emphasis,gruz,4,by load,0,0
+empire,smug,4,by load,0,0
+engage,tunt,4,by load,2,0
+enthusiastic,prem,4,by load,1,0
+envelope,trok,4,by load,0,0
+envy,brux,4,by load,0,0
+enzyme,drif,4,by load,0,0
+episode,frub,4,by load,0,0
+equilibrium,plud,4,by load,0,0
+erect,smub,4,by load,0,0
+erosion,bruj,4,by load,0,0
+escort,ruft,4,by load,1,0
+ethics,drix,4,by load,0,0
+evening,zusp,4,by load,5,0
+evolve,grux,4,by load,0,0
+exceed,sudj,4,by load,1,0
+exclusive,xlib,4,by load,1,0
+exempt,klov,4,by load,0,0
+exercise,xolc,4,by load,2,0
+exhaust,plup,4,by load,0,0
+expand,yozb,4,by load,2,0
+expel,yudj,4,by load,1,0
+experiment,smut,4,by load,0,0
+expire,troC,4,by load,0,0
+explicit,bruc,4,by load,0,0
+explode,boft,4,by load,2,0
+exploit,drij,4,by load,0,0
+exponent,frus,4,by load,0,0
+export,gruj,4,by load,0,0
+expose,busk,4,by load,1,0
+express,yond,4,by load,4,0
+extend,vukt,4,by load,8,0
+extinct,pluk,4,by load,0,0
+extinguish,smus,4,by load,0,0
+extra,lomp,4,by load,24,0
+facilitate,trun,4,by load,0,0
+faint,lodj,4,by load,3,0
+fairy,brul,4,by load,0,0
+fart,fart,4,echoes the english,1,0
+fast_abstain,crim,4,by load,1,0
+feces,dusk,4,by load,1,0
+fellow,driC,4,by load,0,0
+fern,fuzb,4,by load,1,0
+ferry,fruz,4,by load,0,0
 fetch,fetx,4,echoes the english,0,0
-fever,kred,4,by load,1,0
-fierce,colk,4,by load,2,0
-file,smum,4,by load,0,0
-filter,zufk,4,by load,4,0
-fin,trod,4,by load,0,0
-finger,doft,4,by load,2,0
+fever,gusk,4,by load,1,0
+fierce,corb,4,by load,2,0
+file,gruc,4,by load,0,0
+filter,zuzg,4,by load,4,0
+fin,klun,4,by load,0,0
+finger,dozb,4,by load,2,0
 flag,flag,4,echoes the english,4,0
-flair,preb,4,by load,1,0
-flake,susk,4,by load,1,0
-flax,txiC,4,by load,1,0
-flee,goft,4,by load,2,0
-fleet,brus,4,by load,0,0
-flex,xozb,4,by load,7,0
+flair,huft,4,by load,1,0
+flake,kred,4,by load,1,0
+flax,preb,4,by load,1,0
+flee,gozb,4,by load,2,0
+fleet,pluv,4,by load,0,0
+flex,bomp,4,by load,7,0
 flip,flip,4,echoes the english,3,0
-float,yomp,4,by load,7,0
-flour,cruj,4,by load,0,0
+float,coqk,4,by load,7,0
+flour,smuz,4,by load,0,0
 fluff,flaf,4,echoes the english,1,0
-flush,dris,4,by load,0,0
+flush,trud,4,by load,0,0
 flute,flut,4,echoes the english,0,0
-flutter,fruq,4,by load,0,0
-foil,grus,4,by load,0,0
-fond,klop,4,by load,0,0
-font,xlit,4,by load,1,0
-forbid,zusp,4,by load,7,0
-foreign,holk,4,by load,2,0
-forge,ploc,4,by load,0,0
+flutter,blim,4,by load,0,0
+foil,drem,4,by load,0,0
+fond,fruf,4,by load,0,0
+font,susk,4,by load,1,0
+forbid,doic,4,by load,7,0
+foreign,horb,4,by load,2,0
+forge,grul,4,by load,0,0
 fork,fork,4,echoes the english,1,0
-format,smuq,4,by load,0,0
-formula,trop,4,by load,0,0
-fort,crul,4,by load,0,0
-forward,driz,4,by load,0,0
-foul,kusp,4,by load,2,0
-found,frug,4,by load,0,0
-fountain,gruz,4,by load,0,0
-fracture,smug,4,by load,0,0
-fragile,yusk,4,by load,1,0
-fragrant,lorg,4,by load,2,0
-frenzy,trok,4,by load,0,0
+format,klud,4,by load,0,0
+formula,pluc,4,by load,0,0
+fort,smuf,4,by load,0,0
+forward,bliq,4,by load,0,0
+foul,kutx,4,by load,2,0
+found,dreq,4,by load,0,0
+fountain,frux,4,by load,0,0
+fracture,glid,4,by load,0,0
+fragile,txiC,4,by load,1,0
+fragrant,lorm,4,by load,2,0
+frenzy,klup,4,by load,0,0
 fret,fret,4,echoes the english,0,0
-friction,brux,4,by load,0,0
+friction,smux,4,by load,0,0
 frog,frog,4,echoes the english,1,0
-frown,buzb,4,by load,1,0
-fulfill,drif,4,by load,0,0
-fumble,criq,4,by load,1,0
-funeral,nolp,4,by load,3,0
-funnel,duzb,4,by load,1,0
-gallop,frub,4,by load,0,0
-gamble,plud,4,by load,0,0
-genius,smub,4,by load,0,0
-genuine,trov,4,by load,0,0
-geometry,bruj,4,by load,0,0
-gesture,mump,4,by load,2,0
-global,fuft,4,by load,1,0
+frown,xlit,4,by load,1,0
+fulfill,truk,4,by load,0,0
+fumble,yusk,4,by load,1,0
+funeral,moft,4,by load,3,0
+funnel,buzb,4,by load,1,0
+gallop,blib,4,by load,0,0
+gamble,dreg,4,by load,0,0
+genius,fruj,4,by load,0,0
+genuine,gliz,4,by load,0,0
+geometry,kluk,4,by load,0,0
+gesture,molc,4,by load,2,0
+global,criq,4,by load,1,0
 gloom,glum,4,echoes the english,2,0
 glyph,glif,4,echoes the english,0,0
-gong,drix,4,by load,0,0
-goods,grux,4,by load,0,0
-gossip,guzb,4,by load,1,0
+gong,smuj,4,by load,0,0
+goods,blit,4,by load,0,0
+gossip,duzb,4,by load,1,0
 gourd,gord,4,echoes the english,1,0
-gravity,klov,4,by load,0,0
-graze,plup,4,by load,0,0
+gravity,fruC,4,by load,0,0
+graze,kluv,4,by load,0,0
 grease,gris,4,echoes the english,1,0
-greed,krep,4,by load,1,0
-grid,nukt,4,by load,2,0
-grill,pusp,4,by load,2,0
-grind,loqk,4,by load,6,0
-grit,smut,4,by load,0,0
+greed,fuft,4,by load,1,0
+grid,nutx,4,by load,2,0
+grill,pukt,4,by load,2,0
+grind,nozg,4,by load,6,0
+grit,truv,4,by load,0,0
 groove,gruv,4,echoes the english,1,0
-gross,troc,4,by load,0,0
-grove,bruc,4,by load,0,0
-guarantee,rolv,4,by load,2,0
+gross,drep,4,by load,0,0
+grove,frul,4,by load,0,0
+guarantee,rolk,4,by load,2,0
 gulp,galp,4,echoes the english,5,0
-gum,yond,4,by load,5,0
-habitat,drij,4,by load,0,0
-hail,frus,4,by load,0,0
-halo,gruj,4,by load,0,0
-hamper,pluk,4,by load,0,0
-hang,kofk,4,by load,14,0
-harass,smus,4,by load,0,0
+gum,bond,4,by load,5,0
+gum_mouth,guzb,4,by load,1,0
+habitat,glix,4,by load,0,0
+hail,kluc,4,by load,0,0
+hail_greet,krep,4,by load,1,0
+halo,smul,4,by load,0,0
+hamper,truc,4,by load,0,0
+hang,nosp,4,by load,14,0
+harass,flim,4,by load,0,0
 harbor,pret,4,by load,1,0
-harvest,suzb,4,by load,1,0
-hasty,sorm,4,by load,2,0
-hay,polf,4,by load,3,0
-hazard,trun,4,by load,0,0
-heir,xlis,4,by load,1,0
-helm,yuzb,4,by load,1,0
-herb,buft,4,by load,1,0
-heritage,crig,4,by load,1,0
-herring,brul,4,by load,0,0
+hare,suzb,4,by load,1,0
+harvest,xlis,4,by load,1,0
+hasty,soft,4,by load,2,0
+hay,norg,4,by load,3,0
+hazard,glij,4,by load,0,0
+heir,yuzb,4,by load,1,0
+helm,buft,4,by load,1,0
+herb,crig,4,by load,1,0
+herring,kwim,4,by load,0,0
 hesitate,duft,4,by load,1,0
-hierarchy,driC,4,by load,0,0
-hip,tukt,4,by load,2,0
-hiss,fruz,4,by load,0,0
+hiccup,frim,4,by load,1,0
+hierarchy,snin,4,by load,0,0
+hip,tutx,4,by load,2,0
+hiss,blif,4,by load,0,0
 hitch,hitx,4,echoes the english,0,0
-hive,gruc,4,by load,0,0
-honey,zuzg,4,by load,5,0
-horizon,klun,4,by load,0,0
-hormone,pluv,4,by load,0,0
-hospital,frim,4,by load,1,0
-hostile,guft,4,by load,1,0
-hover,smuz,4,by load,0,0
-howl,trud,4,by load,0,0
-humble,bogd,4,by load,4,0
-humiliate,blim,4,by load,0,0
-hump,drem,4,by load,0,0
-hunger,xund,4,by load,2,0
-hut,fruf,4,by load,0,0
-hybrid,grul,4,by load,0,0
-hydrogen,klud,4,by load,0,0
-hypocrite,pluc,4,by load,0,0
-hypothesis,smuf,4,by load,0,0
-ideal,boqk,4,by load,5,0
-idle,bliq,4,by load,0,0
-idol,yorm,4,by load,2,0
-ignite,dreq,4,by load,0,0
-immediate,frux,4,by load,0,0
-immune,cosk,4,by load,4,0
-import,glid,4,by load,0,0
-impulse,klup,4,by load,0,0
-incorporate,smux,4,by load,0,0
-index,truk,4,by load,0,0
-indicate,blib,4,by load,0,0
-induce,dreg,4,by load,0,0
-indulge,fruj,4,by load,0,0
-inertia,gliz,4,by load,0,0
-inevitable,kluk,4,by load,0,0
-inflammation,smuj,4,by load,0,0
-inflate,krek,4,by load,1,0
-inform,borg,4,by load,2,0
-ingredient,blit,4,by load,0,0
-initiate,prek,4,by load,1,0
-inject,fruC,4,by load,0,0
-ink,lond,4,by load,11,0
-innocent,kluv,4,by load,0,0
-insight,truv,4,by load,0,0
-inspect,drep,4,by load,0,0
-instant,suft,4,by load,1,0
-institution,frul,4,by load,0,0
-integrate,glix,4,by load,0,0
-intellect,kluc,4,by load,0,0
-intense,mosk,4,by load,6,0
-interfere,txed,4,by load,1,0
-interpret,smul,4,by load,0,0
-interrupt,rosk,4,by load,3,0
-intervene,truc,4,by load,0,0
-intestine,xliz,4,by load,1,0
-intimidate,flim,4,by load,0,0
-introduce,glij,4,by load,0,0
-invade,kwim,4,by load,0,0
-invent,snin,4,by load,0,0
-invest,blif,4,by load,0,0
-investigate,yuft,4,by load,1,0
-iris,drez,4,by load,0,0
-irrigate,fliq,4,by load,0,0
-isolate,sodj,4,by load,3,0
-itch,gliC,4,by load,0,0
-jab,kwiq,4,by load,0,0
-jack,snib,4,by load,0,0
-jealous,crib,4,by load,1,0
+hive,drez,4,by load,0,0
+hoe,guft,4,by load,1,0
+honey,cogd,4,by load,5,0
+horizon,fliq,4,by load,0,0
+hormone,gliC,4,by load,0,0
+horn_music,krek,4,by load,1,0
+hospital,prek,4,by load,1,0
+hostile,suft,4,by load,1,0
+hover,kwiq,4,by load,0,0
+howl,snib,4,by load,0,0
+humble,boqk,4,by load,4,0
+humiliate,twiq,4,by load,0,0
+hump,blix,4,by load,0,0
+hunger,xump,4,by load,2,0
+hut,dref,4,by load,0,0
+hybrid,flig,4,by load,0,0
+hydrogen,glem,4,by load,0,0
+hypocrite,kwib,4,by load,0,0
+hypothesis,snit,4,by load,0,0
+ideal,domp,4,by load,5,0
+idle,blij,4,by load,0,0
+idol,yoft,4,by load,2,0
+ignite,drex,4,by load,0,0
+immediate,flid,4,by load,0,0
+immune,codj,4,by load,4,0
+import,gleq,4,by load,0,0
+impulse,twib,4,by load,0,0
+incorporate,bliC,4,by load,0,0
+index,drej,4,by load,0,0
+indicate,gleg,4,by load,0,0
+induce,twit,4,by load,0,0
+indulge,blem,4,by load,0,0
+inertia,dreC,4,by load,0,0
+inevitable,flis,4,by load,0,0
+inflammation,gleb,4,by load,0,0
+inflate,txed,4,by load,1,0
+inform,borm,4,by load,2,0
+initiate,xliz,4,by load,1,0
+inject,kwis,4,by load,0,0
+ink,pozg,4,by load,11,0
+innocent,sniC,4,by load,0,0
+insight,twis,4,by load,0,0
+inspect,bleq,4,by load,0,0
+instant,yuft,4,by load,1,0
+institution,fliz,4,by load,0,0
+integrate,glet,4,by load,0,0
+intellect,kwiz,4,by load,0,0
+intense,pofk,4,by load,6,0
+interfere,crib,4,by load,1,0
+interpret,snen,4,by load,0,0
+interrupt,polk,4,by load,3,0
+intervene,twiz,4,by load,0,0
+intestine,djiq,4,by load,1,0
+intimidate,bleg,4,by load,0,0
+introduce,draz,4,by load,0,0
+invade,flif,4,by load,0,0
+invent,gles,4,by load,0,0
+invest,kwif,4,by load,0,0
+investigate,friq,4,by load,1,0
+iris,sned,4,by load,0,0
+irrigate,twif,4,by load,0,0
+isolate,rodj,4,by load,3,0
+itch,draf,4,by load,0,0
+jab,flix,4,by load,0,0
+jack,glez,4,by load,0,0
+jealous,krev,4,by load,1,0
 jewel,djul,4,pinned,1,0
-jungle,twiq,4,by load,0,0
-kangaroo,blix,4,by load,0,0
-kick,djiq,4,by load,1,0
-kidney,colf,4,by load,2,0
-knit,dorm,4,by load,2,0
-ladder,friq,4,by load,1,0
-lag,dref,4,by load,0,0
-lamb,krev,4,by load,1,0
-lamp,smim,4,by load,1,0
-larva,txep,4,by load,1,0
-larynx,flig,4,by load,0,0
-lateral,gorm,4,by load,2,0
-lava,glem,4,by load,0,0
-layer,kwib,4,by load,0,0
-lazy,tolp,4,by load,3,0
+jungle,kwix,4,by load,0,0
+kangaroo,snep,4,by load,0,0
+kick,smim,4,by load,1,0
+kidney,colk,4,by load,2,0
+kneel,txep,4,by load,1,0
+knit,doft,4,by load,2,0
+ladder,xlif,4,by load,1,0
+lag,twix,4,by load,0,0
+lamb,crit,4,by load,1,0
+lamp,djig,4,by load,1,0
+lantern,frig,4,by load,1,0
+lap_lick,griq,4,by load,1,0
+larva,krec,4,by load,1,0
+larynx,blep,4,by load,0,0
+lash_whip,pref,4,by load,1,0
+lateral,goft,4,by load,2,0
+lava,drax,4,by load,0,0
+layer,flij,4,by load,0,0
+lazy,sogd,4,by load,3,0
+lean_tilt,smiq,4,by load,1,0
 leech,litx,4,echoes the english,0,0
-legend,xlif,4,by load,1,0
-legitimate,snit,4,by load,0,0
-leisure,crit,4,by load,1,0
-lemon,holv,4,by load,2,0
-lenient,blij,4,by load,0,0
-lens,kuzg,4,by load,2,0
-liberty,drex,4,by load,0,0
-library,djig,4,by load,1,0
-license,frig,4,by load,1,0
-lightning,flid,4,by load,0,0
+legend,xliC,4,by load,1,0
+legitimate,glef,4,by load,0,0
+leisure,brip,4,by load,1,0
+lemon,holk,4,by load,2,0
+lenient,kwij,4,by load,0,0
+lens,kusp,4,by load,2,0
+liberty,snek,4,by load,0,0
+library,cris,4,by load,1,0
+license,djib,4,by load,1,0
+lightning,twij,4,by load,0,0
 lime,laim,4,echoes the english,0,0
+lime_fruit,frib,4,by load,1,0
 limp,limp,4,echoes the english,1,0
-lineage,xolk,4,by load,3,0
-linen,gleq,4,by load,0,0
-linger,griq,4,by load,1,0
-liquor,krec,4,by load,1,0
-lobster,twib,4,by load,0,0
-locate,bliC,4,by load,0,0
-lonely,drej,4,by load,0,0
-loot,gleg,4,by load,0,0
-lot,twit,4,by load,0,0
-luggage,lorf,4,by load,2,0
-lust,blem,4,by load,0,0
-luxury,mund,4,by load,2,0
-magnitude,dreC,4,by load,0,0
-maintain,pref,4,by load,1,0
-major,flis,4,by load,0,0
-mammal,smiq,4,by load,1,0
-mandate,gleb,4,by load,0,0
-mane,kwis,4,by load,0,0
-manifest,sniC,4,by load,0,0
-manufacture,twis,4,by load,0,0
-marrow,bleq,4,by load,0,0
-marsh,xliC,4,by load,1,0
-marvel,fliz,4,by load,0,0
-matrix,glet,4,by load,0,0
-maze,kwiz,4,by load,0,0
-meadow,snen,4,by load,0,0
-mechanism,brip,4,by load,1,0
-media,twiz,4,by load,0,0
-meditate,cris,4,by load,1,0
-melancholy,bleg,4,by load,0,0
-membrane,draz,4,by load,0,0
+lineage,torg,4,by load,3,0
+linen,blez,4,by load,0,0
+linger,grig,4,by load,1,0
+liquor,preC,4,by load,1,0
+lobster,draj,4,by load,0,0
+locate,fliC,4,by load,0,0
+lonely,glex,4,by load,0,0
+loot,kwiC,4,by load,0,0
+lot,snev,4,by load,0,0
+luggage,lorg,4,by load,2,0
+lust,twiC,4,by load,0,0
+luxury,mump,4,by load,2,0
+magnitude,blef,4,by load,0,0
+maintain,smig,4,by load,1,0
+major,draC,4,by load,0,0
+mammal,xlem,4,by load,1,0
+mandate,glej,4,by load,0,0
+mane,kwem,4,by load,0,0
+manifest,snec,4,by load,0,0
+manufacture,twem,4,by load,0,0
+marrow,blex,4,by load,0,0
+marsh,criz,4,by load,1,0
+marvel,dral,4,by load,0,0
+mass_ritual,djit,4,by load,1,0
+matrix,fleq,4,by load,0,0
+maze,gleC,4,by load,0,0
+meadow,kweq,4,by load,0,0
+mechanism,frit,4,by load,1,0
+media,snan,4,by load,0,0
+meditate,grib,4,by load,1,0
+melancholy,tweq,4,by load,0,0
+membrane,blej,4,by load,0,0
 mend,mend,4,echoes the english,0,0
-merit,flif,4,by load,0,0
-meta,gles,4,by load,0,0
-metabolism,kwif,4,by load,0,0
-metaphor,sned,4,by load,0,0
-mild,djib,4,by load,1,0
-mimic,frib,4,by load,1,0
-minor,nusk,4,by load,2,0
+merit,droq,4,by load,0,0
+meta,fleg,4,by load,0,0
+metabolism,glan,4,by load,0,0
+metaphor,kweg,4,by load,0,0
+mild,krad,4,by load,1,0
+millet,pran,4,by load,1,0
+mimic,smid,4,by load,1,0
+minor,nukt,4,by load,2,0
 mint,mint,4,echoes the english,1,0
-miracle,twif,4,by load,0,0
-missile,grig,4,by load,1,0
-mobile,preC,4,by load,1,0
-mock,bond,4,by load,7,0
-modern,smig,4,by load,1,0
-module,draf,4,by load,0,0
-momentum,flix,4,by load,0,0
-monitor,glez,4,by load,0,0
-monkey,kwix,4,by load,0,0
-monument,snep,4,by load,0,0
-morning,codj,4,by load,5,0
-mosquito,twix,4,by load,0,0
-moth,blep,4,by load,0,0
-motor,drax,4,by load,0,0
+miracle,snad,4,by load,0,0
+missile,txev,4,by load,1,0
+mobile,xleq,4,by load,1,0
+mock,fond,4,by load,7,0
+modern,bris,4,by load,1,0
+module,tweg,4,by load,0,0
+momentum,bleC,4,by load,0,0
+monitor,drog,4,by load,0,0
+monkey,fleb,4,by load,0,0
+monument,glag,4,by load,0,0
+morning,foqk,4,by load,5,0
+mortar,crif,4,by load,1,0
+mosquito,kweb,4,by load,0,0
+moth,tweb,4,by load,0,0
+motor,blaq,4,by load,0,0
 mourn,morn,4,echoes the english,1,0
-multiple,doic,4,by load,32,0
-mumble,flij,4,by load,0,0
-murky,glef,4,by load,0,0
-museum,kwij,4,by load,0,0
-mutant,snek,4,by load,0,0
-mutual,yodj,4,by load,3,0
-muzzle,twij,4,by load,0,0
-naive,xlem,4,by load,1,0
-nasty,blez,4,by load,0,0
-native,dond,4,by load,5,0
-navel,draj,4,by load,0,0
-navigate,fliC,4,by load,0,0
-navy,bosk,4,by load,3,0
-neck,cogd,4,by load,7,0
-nectar,glex,4,by load,0,0
-needle,puzg,4,by load,2,0
-neglect,kwiC,4,by load,0,0
-nipple,rolc,4,by load,2,0
-nitrogen,snev,4,by load,0,0
-nostalgia,twiC,4,by load,0,0
-nostril,blef,4,by load,0,0
-notch,sorg,4,by load,2,0
-nuisance,criz,4,by load,1,0
-nurse,djit,4,by load,1,0
-nurture,draC,4,by load,0,0
-oak,frit,4,by load,1,0
-oat,grib,4,by load,1,0
-obscure,glej,4,by load,0,0
-obsess,krad,4,by load,1,0
-octopus,kwem,4,by load,0,0
-offend,pran,4,by load,1,0
-omen,smid,4,by load,1,0
-opaque,snec,4,by load,0,0
-operate,twem,4,by load,0,0
-opponent,blex,4,by load,0,0
-opportunity,dral,4,by load,0,0
-oracle,fleq,4,by load,0,0
-orbit,txev,4,by load,1,0
-ordinary,gleC,4,by load,0,0
-orient,kweq,4,by load,0,0
-oval,xleq,4,by load,1,0
-owl,bris,4,by load,1,0
-palate,snan,4,by load,0,0
-pale,tusp,4,by load,2,0
+mow,djis,4,by load,1,0
+multiple,hond,4,by load,32,0
+mumble,drob,4,by load,0,0
+murky,flet,4,by load,0,0
+museum,glad,4,by load,0,0
+mutant,kwet,4,by load,0,0
+mutual,yogd,4,by load,3,0
+muzzle,twet,4,by load,0,0
+naive,fris,4,by load,1,0
+nasty,drot,4,by load,0,0
+native,gomp,4,by load,5,0
+navel,fles,4,by load,0,0
+navigate,glap,4,by load,0,0
+navy,bodj,4,by load,3,0
+neck,goic,4,by load,7,0
+nectar,kwes,4,by load,0,0
+needle,pusp,4,by load,2,0
+neglect,snav,4,by load,0,0
+nipple,rolv,4,by load,2,0
+nit,prad,4,by load,1,0
+nitrogen,twes,4,by load,0,0
+nostalgia,dros,4,by load,0,0
+nostril,flez,4,by load,0,0
+notch,sorm,4,by load,2,0
+nuisance,smis,4,by load,1,0
+nurse,txec,4,by load,1,0
+nurture,kwez,4,by load,0,0
+oak,xleg,4,by load,1,0
+oat,crix,4,by load,1,0
+obscure,snac,4,by load,0,0
+obsess,djiv,4,by load,1,0
+octopus,twez,4,by load,0,0
+offend,griz,4,by load,1,0
+omen,prap,4,by load,1,0
+opaque,droz,4,by load,0,0
+operate,flef,4,by load,0,0
+opponent,glaz,4,by load,0,0
+opportunity,kwef,4,by load,0,0
+oracle,snar,4,by load,0,0
+orbit,smiv,4,by load,1,0
+ordinary,twef,4,by load,0,0
+orient,blaz,4,by load,0,0
+orphan,txan,4,by load,1,0
+oval,xleb,4,by load,1,0
+owl,brix,4,by load,1,0
+palate,drov,4,by load,0,0
+pale,tukt,4,by load,2,0
 pant,pant,4,echoes the english,1,0
-paradox,tweq,4,by load,0,0
-parasite,crif,4,by load,1,0
-parcel,blej,4,by load,0,0
+paradox,glaf,4,by load,0,0
+parasite,crij,4,by load,1,0
+parcel,kwex,4,by load,0,0
 park,park,4,echoes the english,1,0
-parliament,droq,4,by load,0,0
-participate,fleg,4,by load,0,0
-particular,xuqk,4,by load,2,0
-passage,yorb,4,by load,2,0
-passenger,glan,4,by load,0,0
-paste,kweg,4,by load,0,0
-pasture,snad,4,by load,0,0
-paw,tweg,4,by load,0,0
-pea,djis,4,by load,1,0
-pedal,bleC,4,by load,0,0
-peer,drog,4,by load,0,0
-pelvis,fleb,4,by load,0,0
-penetrate,glag,4,by load,0,0
-peninsula,kweb,4,by load,0,0
-pepper,tweb,4,by load,0,0
-permeate,blaq,4,by load,0,0
-perspective,drob,4,by load,0,0
-petal,flet,4,by load,0,0
-pheasant,glad,4,by load,0,0
-phenomenon,kwet,4,by load,0,0
-pierce,coft,4,by load,3,0
-pillar,twet,4,by load,0,0
-pillow,drot,4,by load,0,0
+parliament,snon,4,by load,0,0
+participate,twex,4,by load,0,0
+particular,xund,4,by load,2,0
+passage,yorm,4,by load,2,0
+passenger,drox,4,by load,0,0
+paste,flej,4,by load,0,0
+pasture,glaj,4,by load,0,0
+paw,kwej,4,by load,0,0
+pea,djic,4,by load,1,0
+pedal,snog,4,by load,0,0
+peer,twej,4,by load,0,0
+pelvis,droj,4,by load,0,0
+penetrate,fleC,4,by load,0,0
+peninsula,glaC,4,by load,0,0
+pepper,kweC,4,by load,0,0
+permeate,snod,4,by load,0,0
+perspective,tweC,4,by load,0,0
+petal,blaj,4,by load,0,0
+pheasant,droc,4,by load,0,0
+phenomenon,flam,4,by load,0,0
+pierce,cozb,4,by load,3,0
+pillar,glar,4,by load,0,0
+pillow,kwam,4,by load,0,0
 pine,pain,4,echoes the english,0,0
-pitch,fles,4,by load,0,0
+pitch,snop,4,by load,0,0
 plain,plen,4,echoes the english,4,0
-planet,fris,4,by load,1,0
-plank,glap,4,by load,0,0
-plasma,kwes,4,by load,0,0
-plateau,snav,4,by load,0,0
+planet,frif,4,by load,1,0
+plank,twam,4,by load,0,0
+plasma,blaC,4,by load,0,0
+plateau,drol,4,by load,0,0
 plead,plid,4,echoes the english,3,0
-plow,twes,4,by load,0,0
+plow,flaq,4,by load,0,0
 plus,plas,4,echoes the english,0,0
-police,prad,4,by load,1,0
-policy,dros,4,by load,0,0
-polish,flez,4,by load,0,0
-poll,smis,4,by load,1,0
-pond,kwez,4,by load,0,0
-portal,snac,4,by load,0,0
-posture,twez,4,by load,0,0
-potato,droz,4,by load,0,0
-pound,flef,4,by load,0,0
-practical,cump,4,by load,2,0
-precious,txec,4,by load,1,0
-precise,glaz,4,by load,0,0
-predator,kwef,4,by load,0,0
-predict,dorb,4,by load,2,0
-prefer,folv,4,by load,2,0
-prepare,doqk,4,by load,4,0
-presume,snar,4,by load,0,0
-primate,twef,4,by load,0,0
-prime,blaz,4,by load,0,0
-primitive,drof,4,by load,0,0
-prism,glaf,4,by load,0,0
-private,dodj,4,by load,3,0
-privilege,xleg,4,by load,1,0
-probable,kwex,4,by load,0,0
-procedure,snon,4,by load,0,0
-profane,twex,4,by load,0,0
-prominent,crix,4,by load,1,0
-prophecy,drox,4,by load,0,0
-prophet,djiv,4,by load,1,0
-prose,flej,4,by load,0,0
-prostitute,griz,4,by load,1,0
-protein,glaj,4,by load,0,0
-protocol,kwej,4,by load,0,0
-provoke,snog,4,by load,0,0
-proxy,twej,4,by load,0,0
-prudent,droj,4,by load,0,0
-pry,fleC,4,by load,0,0
+pole_axis,krav,4,by load,1,0
+police,prak,4,by load,1,0
+policy,glom,4,by load,0,0
+polish,kwaq,4,by load,0,0
+poll,smix,4,by load,1,0
+pond,snov,4,by load,0,0
+portal,twaq,4,by load,0,0
+posture,blar,4,by load,0,0
+potato,drum,4,by load,0,0
+pound,gloq,4,by load,0,0
+pound_strike,txad,4,by load,1,0
+practical,borg,4,by load,2,0
+precious,xlet,4,by load,1,0
+precise,kwag,4,by load,0,0
+predator,snoc,4,by load,0,0
+predict,colf,4,by load,2,0
+prefer,dorm,4,by load,2,0
+prepare,dond,4,by load,4,0
+presume,twag,4,by load,0,0
+primate,blom,4,by load,0,0
+prime,druq,4,by load,0,0
+primitive,glog,4,by load,0,0
+prism,kwab,4,by load,0,0
+private,dogd,4,by load,3,0
+privilege,brij,4,by load,1,0
+probable,twab,4,by load,0,0
+procedure,bloq,4,by load,0,0
+profane,drug,4,by load,0,0
+prominent,crem,4,by load,1,0
+prophecy,glob,4,by load,0,0
+prophet,frix,4,by load,1,0
+prose,kwat,4,by load,0,0
+prostitute,grix,4,by load,1,0
+protein,snun,4,by load,0,0
+protocol,twat,4,by load,0,0
+provoke,blog,4,by load,0,0
+proxy,drub,4,by load,0,0
+prudent,flas,4,by load,0,0
+pry,glot,4,by load,0,0
 pulp,palp,4,echoes the english,0,0
-pulse,fozb,4,by load,3,0
-pump,glaC,4,by load,0,0
-punish,gokt,4,by load,3,0
-pupil,prap,4,by load,1,0
-quantum,kweC,4,by load,0,0
-queue,snod,4,by load,0,0
-quill,smiv,4,by load,1,0
+pulse,fosk,4,by load,3,0
+pump,kwas,4,by load,0,0
+punish,godj,4,by load,3,0
+pupil,prav,4,by load,1,0
+quail,smij,4,by load,1,0
+quantum,snud,4,by load,0,0
+queue,twas,4,by load,0,0
+quill,xles,4,by load,1,0
 quit,kwit,4,echoes the english,2,0
-quota,tweC,4,by load,0,0
-rabbit,blaj,4,by load,0,0
-racket,txan,4,by load,1,0
-radar,droC,4,by load,0,0
-radiant,flam,4,by load,0,0
-radio,glar,4,by load,0,0
-radius,kwam,4,by load,0,0
+quota,blob,4,by load,0,0
+rabbit,drut,4,by load,0,0
+racket,briC,4,by load,1,0
+radar,flaz,4,by load,0,0
+radiant,glos,4,by load,0,0
+radio,kwaz,4,by load,0,0
+radius,snup,4,by load,0,0
 raft,raft,4,echoes the english,1,0
-rag,snop,4,by load,0,0
-raid,xleb,4,by load,1,0
-random,fodj,4,by load,4,0
-ransom,twam,4,by load,0,0
-rape,blaC,4,by load,0,0
-rat,drol,4,by load,0,0
-rattle,flaq,4,by load,0,0
-raw,hoft,4,by load,3,0
-rebel,domp,4,by load,7,0
-receipt,glom,4,by load,0,0
-recipe,kwaq,4,by load,0,0
-reckless,kund,4,by load,3,0
-recommend,snov,4,by load,0,0
-recover,foqk,4,by load,7,0
-recruit,twaq,4,by load,0,0
-rectangle,blar,4,by load,0,0
-redeem,drum,4,by load,0,0
-reed,gloq,4,by load,0,0
-reel,kwag,4,by load,0,0
-reflex,snoc,4,by load,0,0
-refuge,brix,4,by load,1,0
-refute,twag,4,by load,0,0
-regulate,blom,4,by load,0,0
-rehearse,druq,4,by load,0,0
-relapse,glog,4,by load,0,0
-relevant,kwab,4,by load,0,0
-reluctant,twab,4,by load,0,0
-remorse,bloq,4,by load,0,0
-remote,crij,4,by load,1,0
-render,drug,4,by load,0,0
-renounce,djic,4,by load,1,0
-repair,fogd,4,by load,5,0
-repent,frif,4,by load,1,0
-replenish,glob,4,by load,0,0
-rescue,lozb,4,by load,3,0
-research,holc,4,by load,2,0
-resemble,kwat,4,by load,0,0
-reserve,snun,4,by load,0,0
-resonate,twat,4,by load,0,0
-resource,krav,4,by load,1,0
-respond,prak,4,by load,1,0
-restore,somp,4,by load,8,0
-restraint,blog,4,by load,0,0
-restrict,drub,4,by load,0,0
-retain,flas,4,by load,0,0
-retaliate,smix,4,by load,1,0
-retard,glot,4,by load,0,0
-retire,kwas,4,by load,0,0
-retrieve,snud,4,by load,0,0
-reveal,txad,4,by load,1,0
-revere,twas,4,by load,0,0
-revise,xlet,4,by load,1,0
-revolve,blob,4,by load,0,0
+rag,twaz,4,by load,0,0
+raid,creq,4,by load,1,0
+rake,djeq,4,by load,1,0
+random,fogd,4,by load,4,0
+ransom,blot,4,by load,0,0
+rape,druz,4,by load,0,0
+rash_skin,frij,4,by load,1,0
+rat,glof,4,by load,0,0
+rattle,kwaf,4,by load,0,0
+raw,hozb,4,by load,3,0
+rebel,hoqk,4,by load,7,0
+receipt,snuk,4,by load,0,0
+recipe,twaf,4,by load,0,0
+reckless,kolf,4,by load,3,0
+recommend,blos,4,by load,0,0
+recover,kofk,4,by load,7,0
+recruit,druf,4,by load,0,0
+rectangle,glox,4,by load,0,0
+redeem,kwax,4,by load,0,0
+reed,snuv,4,by load,0,0
+reel,twax,4,by load,0,0
+reflex,bloz,4,by load,0,0
+refuge,grij,4,by load,1,0
+refuse_trash,krac,4,by load,1,0
+refute,drux,4,by load,0,0
+regulate,flaj,4,by load,0,0
+rehearse,gloj,4,by load,0,0
+relapse,kwaj,4,by load,0,0
+relevant,snuc,4,by load,0,0
+reluctant,twaj,4,by load,0,0
+remorse,blof,4,by load,0,0
+remote,prac,4,by load,1,0
+render,druj,4,by load,0,0
+renounce,smic,4,by load,1,0
+repair,hogd,4,by load,5,0
+repent,txak,4,by load,1,0
+replenish,flaC,4,by load,0,0
+rescue,losk,4,by load,3,0
+research,gorm,4,by load,2,0
+resemble,gloC,4,by load,0,0
+reserve,kwaC,4,by load,0,0
+resonate,twaC,4,by load,0,0
+resource,xlez,4,by load,1,0
+respond,creg,4,by load,1,0
+restore,xosk,4,by load,8,0
+restraint,blox,4,by load,0,0
+restrict,druC,4,by load,0,0
+retain,flar,4,by load,0,0
+retaliate,djeg,4,by load,1,0
+retard,kwal,4,by load,0,0
+retire,twal,4,by load,0,0
+retrieve,bloj,4,by load,0,0
+reveal,friC,4,by load,1,0
+revere,flom,4,by load,0,0
+revise,griC,4,by load,1,0
+revolve,gluq,4,by load,0,0
 rice,rais,4,echoes the english,0,0
-riddle,drut,4,by load,0,0
+riddle,kwom,4,by load,0,0
 ridge,ridj,4,echoes the english,1,0
 rift,rift,4,echoes the english,0,0
-rig,flaz,4,by load,0,0
-rigid,glos,4,by load,0,0
-riot,kwaz,4,by load,0,0
-ripe,snup,4,by load,0,0
-ripple,twaz,4,by load,0,0
-ritual,blot,4,by load,0,0
-roam,brij,4,by load,1,0
-roar,druz,4,by load,0,0
-robust,glof,4,by load,0,0
-rodent,crem,4,by load,1,0
+rig,twom,4,by load,0,0
+rigid,blor,4,by load,0,0
+riot,floq,4,by load,0,0
+ripe,glug,4,by load,0,0
+ripple,kwoq,4,by load,0,0
+ritual,spiC,4,by load,0,0
+roam,kron,4,by load,1,0
+roar,twoq,4,by load,0,0
+robust,bluq,4,by load,0,0
+rodent,pron,4,by load,1,0
 roost,rust,4,echoes the english,0,0
-rose,kwaf,4,by load,0,0
-rug,snuk,4,by load,0,0
-rumble,twaf,4,by load,0,0
-rupture,blos,4,by load,0,0
+rose,flog,4,by load,0,0
+rug,glub,4,by load,0,0
+rumble,kwog,4,by load,0,0
+rupture,twog,4,by load,0,0
 rust,rast,4,echoes the english,0,0
-sacrifice,frix,4,by load,1,0
-saliva,grix,4,by load,1,0
-sanctuary,druf,4,by load,0,0
+rye,smem,4,by load,1,0
+sacrifice,txav,4,by load,1,0
+sage_herb,xlef,4,by load,1,0
+saliva,breq,4,by load,1,0
+sanctuary,blug,4,by load,0,0
 sand,sand,4,echoes the english,7,0
-sap,prav,4,by load,1,0
-sarcasm,glox,4,by load,0,0
-satire,smij,4,by load,1,0
-saturate,kwax,4,by load,0,0
-scandal,xles,4,by load,1,0
-scar,snuv,4,by load,0,0
-scarce,twax,4,by load,0,0
-schedule,briC,4,by load,1,0
+sandal,djeb,4,by load,1,0
+sap,frem,4,by load,1,0
+sarcasm,flob,4,by load,0,0
+satire,krod,4,by load,1,0
+saturate,glut,4,by load,0,0
+scandal,prod,4,by load,1,0
+scar,kwob,4,by load,0,0
+scarce,twob,4,by load,0,0
+schedule,smeq,4,by load,1,0
 score,skor,4,echoes the english,1,0
-scorpion,bloz,4,by load,0,0
-scrape,kufk,4,by load,2,0
-sculpture,drux,4,by load,0,0
-seam,flaj,4,by load,0,0
-sector,gloj,4,by load,0,0
-secure,morb,4,by load,3,0
-seductive,creq,4,by load,1,0
-segment,kwaj,4,by load,0,0
-serene,snuc,4,by load,0,0
-severe,djeq,4,by load,1,0
-shadow,goqk,4,by load,4,0
+scorpion,blub,4,by load,0,0
+scrape,holv,4,by load,2,0
+sculpture,flot,4,by load,0,0
+seam,glus,4,by load,0,0
+sector,kwot,4,by load,0,0
+secure,nolp,4,by load,3,0
+seductive,txac,4,by load,1,0
+segment,spes,4,by load,0,0
+serene,twot,4,by load,0,0
+severe,xleC,4,by load,1,0
+shadow,gond,4,by load,4,0
 shaft,xaft,4,echoes the english,0,0
-shallow,twaj,4,by load,0,0
-shatter,blof,4,by load,0,0
-shin,druj,4,by load,0,0
-shoulder,lump,4,by load,2,0
-shred,frij,4,by load,1,0
-shrimp,flaC,4,by load,0,0
-shun,grij,4,by load,1,0
-shy,muqk,4,by load,2,0
+shallow,blut,4,by load,0,0
+shatter,flos,4,by load,0,0
+shave,breg,4,by load,1,0
+shin,gluz,4,by load,0,0
+shoulder,kuzg,4,by load,2,0
+shred,crep,4,by load,1,0
+shrimp,kwos,4,by load,0,0
+shun,freq,4,by load,1,0
+shy,lorf,4,by load,2,0
 siege,sidj,4,echoes the english,0,0
-signature,krac,4,by load,1,0
-silent,modj,4,by load,10,0
-silicon,gloC,4,by load,0,0
-simulate,kwaC,4,by load,0,0
-simultaneous,twaC,4,by load,0,0
-sincere,blox,4,by load,0,0
-single,coqk,4,by load,40,0
-singular,druC,4,by load,0,0
-sister,prac,4,by load,1,0
-skeleton,flar,4,by load,0,0
-skeptical,kwal,4,by load,0,0
+signature,greq,4,by load,1,0
+silent,romp,4,by load,10,0
+silicon,spev,4,by load,0,0
+simulate,twos,4,by load,0,0
+simultaneous,blus,4,by load,0,0
+sincere,floz,4,by load,0,0
+single,goiv,4,by load,40,0
+singular,gluf,4,by load,0,0
+sister,krop,4,by load,1,0
+skeleton,kwoz,4,by load,0,0
+skeptical,spec,4,by load,0,0
 skip,skip,4,echoes the english,2,0
 slab,slab,4,echoes the english,0,0
 slack,slak,4,echoes the english,0,0
 slam,slam,4,echoes the english,0,0
-slander,twal,4,by load,0,0
-slant,gomp,4,by load,7,0
+slander,twoz,4,by load,0,0
+slant,lond,4,by load,7,0
 sleeve,sliv,4,echoes the english,2,0
-slippery,hosk,4,by load,4,0
-slit,bloj,4,by load,0,0
-slogan,smic,4,by load,1,0
+sling,sliq,4,echoes the english,1,0
+slippery,hodj,4,by load,4,0
+slit,bluz,4,by load,0,0
+slogan,prop,4,by load,1,0
 slot,slat,4,echoes the english,0,0
-sloth,flom,4,by load,0,0
-sly,gond,4,by load,5,0
+sloth,flof,4,by load,0,0
+sly,loqk,4,by load,5,0
 smash,smax,4,echoes the english,3,0
-smear,txak,4,by load,1,0
-smuggle,gluq,4,by load,0,0
-snail,xlez,4,by load,1,0
+smear,smeg,4,by load,1,0
+smuggle,glux,4,by load,0,0
+snail,txal,4,by load,1,0
 snap,snap,4,echoes the english,2,0
-snare,kwom,4,by load,0,0
+snare,kwof,4,by load,0,0
 sneak,snik,4,echoes the english,4,0
 sneeze,sniz,4,pinned,0,0
-soap,hodj,4,by load,5,0
-socket,twom,4,by load,0,0
-solemn,blor,4,by load,0,0
-soot,floq,4,by load,0,0
-sorcery,glug,4,by load,0,0
-soup,creg,4,by load,1,0
-sour,nofk,4,by load,6,0
-sparkle,porn,4,by load,6,0
-sparrow,kwoq,4,by load,0,0
-species,spiC,4,by load,0,0
-spectrum,djeg,4,by load,1,0
-sperm,friC,4,by load,1,0
-spike,nolf,4,by load,3,0
-spit,logd,4,by load,5,0
-spite,griC,4,by load,1,0
-spontaneous,kron,4,by load,1,0
-sprout,twoq,4,by load,0,0
-spur,bluq,4,by load,0,0
-spy,nuzb,4,by load,2,0
-squash,pron,4,by load,1,0
-squat,smem,4,by load,1,0
-squeak,txav,4,by load,1,0
-squirm,xlef,4,by load,1,0
-staff,punt,4,by load,3,0
-stair,flog,4,by load,0,0
-stale,glub,4,by load,0,0
+soap,mosk,4,by load,5,0
+socket,spam,4,by load,0,0
+solemn,twof,4,by load,0,0
+soot,bluf,4,by load,0,0
+sorcery,flox,4,by load,0,0
+soup,xlam,4,by load,1,0
+sour,rond,4,by load,6,0
+sow_pig,brep,4,by load,1,0
+sparkle,somp,4,by load,6,0
+sparrow,gluj,4,by load,0,0
+species,kwox,4,by load,0,0
+spectrum,cres,4,by load,1,0
+sperm,djez,4,by load,1,0
+spike,polf,4,by load,3,0
+spindle,freg,4,by load,1,0
+spit,nofk,4,by load,5,0
+spite,greg,4,by load,1,0
+spontaneous,krok,4,by load,1,0
+sprout,twox,4,by load,0,0
+spur,blux,4,by load,0,0
+spy,mund,4,by load,2,0
+squash,prok,4,by load,1,0
+squash_plant,smeb,4,by load,1,0
+squat,txon,4,by load,1,0
+squeak,xlaq,4,by load,1,0
+squirm,brez,4,by load,1,0
+stable_barn,crez,4,by load,1,0
+staff,rosk,4,by load,3,0
+stair,floj,4,by load,0,0
+stale,gluC,4,by load,0,0
+stalk_hunt,djef,4,by load,1,0
 stall,stol,4,echoes the english,0,0
-stamina,kwog,4,by load,0,0
-starch,twog,4,by load,0,0
-steam,breq,4,by load,1,0
-steep,rozb,4,by load,3,0
-stew,pufk,4,by load,2,0
+starch,kwoj,4,by load,0,0
+steam,freb,4,by load,1,0
+steep,sodj,4,by load,3,0
+stern_ship,greb,4,by load,1,0
+stew,nusk,4,by load,2,0
 stiff,stif,4,echoes the english,3,0
-stimulus,blug,4,by load,0,0
-strange,fond,4,by load,26,0
-strategy,rump,4,by load,2,0
-stray,djeb,4,by load,1,0
-stroke,flob,4,by load,0,0
-strut,tuzg,4,by load,2,0
-stubborn,kolp,4,by load,4,0
-stumble,frem,4,by load,1,0
-stump,glut,4,by load,0,0
-subject,krod,4,by load,1,0
-submit,kwob,4,by load,0,0
-substitute,prod,4,by load,1,0
-subtle,twob,4,by load,0,0
-sue,smeq,4,by load,1,0
-sulfur,blub,4,by load,0,0
-summit,flot,4,by load,0,0
-summon,glus,4,by load,0,0
-superior,xugd,4,by load,2,0
-suppose,kwot,4,by load,0,0
-suppress,txac,4,by load,1,0
-surge,spes,4,by load,0,0
-surplus,twot,4,by load,0,0
-surround,nozg,4,by load,9,0
-survive,sosk,4,by load,3,0
-suspect,blut,4,by load,0,0
-suspend,xleC,4,by load,1,0
-sway,tolf,4,by load,3,0
+stimulus,spaC,4,by load,0,0
+strange,kozg,4,by load,26,0
+strategy,puzg,4,by load,2,0
+stray,kros,4,by load,1,0
+stride,prof,4,by load,1,0
+stroke,twoj,4,by load,0,0
+strut,rolc,4,by load,2,0
+stubborn,logd,4,by load,4,0
+stumble,smet,4,by load,1,0
+stump,bluj,4,by load,0,0
+subject,txog,4,by load,1,0
+submit,floC,4,by load,0,0
+substitute,xlag,4,by load,1,0
+subtle,kwoC,4,by load,0,0
+sue,brev,4,by load,1,0
+sulfur,spod,4,by load,0,0
+summit,twoC,4,by load,0,0
+summon,bluC,4,by load,0,0
+superior,sorg,4,by load,2,0
+suppose,kwol,4,by load,0,0
+suppress,cref,4,by load,1,0
+surge,spop,4,by load,0,0
+surplus,twol,4,by load,0,0
+surround,soic,4,by load,9,0
+survive,tolp,4,by load,3,0
+suspect,flum,4,by load,0,0
+suspend,djeC,4,by load,1,0
+swallow_bird,gres,4,by load,1,0
+sway,xolk,4,by load,3,0
 swim,swim,4,echoes the english,2,0
 swing,swiq,4,echoes the english,6,0
-swirl,flos,4,by load,0,0
-sympathy,breg,4,by load,1,0
-symptom,gluz,4,by load,0,0
-taboo,kwos,4,by load,0,0
-tact,spev,4,by load,0,0
-talon,twos,4,by load,0,0
-tar,blus,4,by load,0,0
-tattoo,floz,4,by load,0,0
-tempo,gluf,4,by load,0,0
+swirl,kwum,4,by load,0,0
+sympathy,krov,4,by load,1,0
+symptom,spov,4,by load,0,0
+taboo,twum,4,by load,0,0
+tact,fluq,4,by load,0,0
+talon,kwuq,4,by load,0,0
+tar,spoc,4,by load,0,0
+tattoo,twuq,4,by load,0,0
+tempo,flug,4,by load,0,0
 tend,tend,4,echoes the english,0,0
-tense,kwoz,4,by load,0,0
-theater,xolv,4,by load,3,0
-therapy,spec,4,by load,0,0
-thigh,crep,4,by load,1,0
+tendon,proC,4,by load,1,0
+tense,kwug,4,by load,0,0
+tense_grammar,smes,4,by load,1,0
+testicle,txod,4,by load,1,0
+theater,yodj,4,by load,3,0
+therapy,twug,4,by load,0,0
+thigh,xlab,4,by load,1,0
 thorn,corn,4,echoes the english,0,0
+thresh,crex,4,echoes the english,1,0
 thunder,crum,4,pinned,0,0
-ticket,freq,4,by load,1,0
-tickle,twoz,4,by load,0,0
+tick_bug,brex,4,by load,1,0
+ticket,fres,4,by load,1,0
+tickle,flub,4,by load,0,0
 tide,taid,4,echoes the english,0,0
-tilt,mozb,4,by load,5,0
-timber,greq,4,by load,1,0
-tobacco,yolk,4,by load,2,0
-tolerate,bluz,4,by load,0,0
-toll,flof,4,by load,0,0
-torment,glux,4,by load,0,0
-tornado,kwof,4,by load,0,0
-torso,spam,4,by load,0,0
-total,tozg,4,by load,8,0
-tough,roqk,4,by load,6,0
-tour,twof,4,by load,0,0
-tow,bolv,4,by load,2,0
-tower,bluf,4,by load,0,0
-toxic,cund,4,by load,2,0
-traffic,flox,4,by load,0,0
-trail,krop,4,by load,1,0
-trajectory,gluj,4,by load,0,0
-trample,kwox,4,by load,0,0
-trance,twox,4,by load,0,0
-transit,blux,4,by load,0,0
-transition,floj,4,by load,0,0
-transmit,gluC,4,by load,0,0
-transparent,prop,4,by load,1,0
-trauma,kwoj,4,by load,0,0
-tremble,yosk,4,by load,3,0
-tribe,smeg,4,by load,1,0
-tribute,spaC,4,by load,0,0
-tropical,twoj,4,by load,0,0
+till_plow,grez,4,by load,1,0
+tilt,porn,4,by load,5,0
+timber,kroc,4,by load,1,0
+tobacco,tusp,4,by load,2,0
+tolerate,kwub,4,by load,0,0
+toll,spub,4,by load,0,0
+torment,twub,4,by load,0,0
+tornado,kwut,4,by load,0,0
+torso,sput,4,by load,0,0
+total,yoic,4,by load,8,0
+tough,tozg,4,by load,6,0
+tour,twut,4,by load,0,0
+tow,xuqk,4,by load,2,0
+tower,flus,4,by load,0,0
+toxic,yorb,4,by load,2,0
+traffic,kwus,4,by load,0,0
+trail,prun,4,by load,1,0
+trajectory,spuk,4,by load,0,0
+trample,twus,4,by load,0,0
+trance,fluz,4,by load,0,0
+transit,kwuz,4,by load,0,0
+transition,spuv,4,by load,0,0
+transmit,twuz,4,by load,0,0
+transparent,smez,4,by load,1,0
+trauma,fluf,4,by load,0,0
+tremble,bosk,4,by load,3,0
+tribe,txop,4,by load,1,0
+tribute,kwuf,4,by load,0,0
+tropical,spuc,4,by load,0,0
+trough,trof,4,echoes the english,1,0
 truce,trus,4,echoes the english,0,0
-trumpet,bluj,4,by load,0,0
-trunk,floC,4,by load,0,0
-tug,kwoC,4,by load,0,0
-tumble,txal,4,by load,1,0
-tuna,spod,4,by load,0,0
-tunnel,xlam,4,by load,1,0
-turkey,twoC,4,by load,0,0
-turtle,bluC,4,by load,0,0
+trumpet,twuf,4,by load,0,0
+trunk,flux,4,by load,0,0
+tug,kwux,4,by load,0,0
+tumble,xlat,4,by load,1,0
+tuna,twux,4,by load,0,0
+tunnel,brej,4,by load,1,0
+turkey,fluj,4,by load,0,0
+turtle,kwuj,4,by load,0,0
 twin,twin,4,echoes the english,1,0
-twirl,brep,4,by load,1,0
-ugly,kwol,4,by load,0,0
-ultimate,spop,4,by load,0,0
-undergo,twol,4,by load,0,0
-unique,dolk,4,by load,2,0
-unravel,folc,4,by load,2,0
-urgent,lodj,4,by load,4,0
-vacuum,flum,4,by load,0,0
-vagina,kwum,4,by load,0,0
-vain,spov,4,by load,0,0
+twirl,crej,4,by load,1,0
+udder,djaq,4,by load,1,0
+ugly,stib,4,by load,0,0
+ultimate,twuj,4,by load,0,0
+undergo,fluC,4,by load,0,0
+unique,cump,4,by load,2,0
+unravel,dorb,4,by load,2,0
+urgent,mozb,4,by load,4,0
+vacuum,kwuC,4,by load,0,0
+vagina,stit,4,by load,0,0
+vain,twuC,4,by load,0,0
 valve,valv,4,echoes the english,0,0
-vapor,cres,4,by load,1,0
-vast,twum,4,by load,0,0
-vector,fluq,4,by load,0,0
-veil,kwuq,4,by load,0,0
-velocity,djez,4,by load,1,0
+vapor,frez,4,by load,1,0
+vast,kwul,4,by load,0,0
+vector,twul,4,by load,0,0
+veil,step,4,by load,0,0
+velocity,gref,4,by load,1,0
 vent,vent,4,echoes the english,1,0
-venture,spoc,4,by load,0,0
-vertical,golk,4,by load,2,0
-vibrate,freg,4,by load,1,0
-vice,twuq,4,by load,0,0
-video,greg,4,by load,1,0
-village,flug,4,by load,0,0
+venture,skig,4,by load,0,0
+vertical,folv,4,by load,2,0
+vibrate,prub,4,by load,1,0
+vice,skis,4,by load,0,0
+video,smef,4,by load,1,0
+village,skiz,4,by load,0,0
 vine,vain,4,echoes the english,0,0
-virgin,kwug,4,by load,0,0
-virtue,twug,4,by load,0,0
-vital,krok,4,by load,1,0
-vivid,prok,4,by load,1,0
-voluntary,flub,4,by load,0,0
-voyage,kwub,4,by load,0,0
-vulnerable,spub,4,by load,0,0
-wage,smeb,4,by load,1,0
-wagon,twub,4,by load,0,0
+virgin,skiv,4,by load,0,0
+virtue,skix,4,by load,0,0
+vital,txov,4,by load,1,0
+vivid,xlas,4,by load,1,0
+voluntary,skij,4,by load,0,0
+voyage,skic,4,by load,0,0
+vulnerable,sken,4,by load,0,0
+vulva,brec,4,by load,1,0
+wage,cram,4,by load,1,0
+wagon,skeq,4,by load,0,0
 waist,west,4,echoes the english,2,0
-ward,kwut,4,by load,0,0
-warp,sput,4,by load,0,0
-wasp,twut,4,by load,0,0
-wax,rogd,4,by load,5,0
-weasel,flus,4,by load,0,0
+ward,skeg,4,by load,0,0
+warp,skeb,4,by load,0,0
+wasp,sket,4,by load,0,0
+wax,roqk,4,by load,5,0
+weasel,skez,4,by load,0,0
 wedge,wedj,4,echoes the english,0,0
-weed,kwus,4,by load,0,0
-weird,moft,4,by load,4,0
-weld,spuk,4,by load,0,0
-whale,twus,4,by load,0,0
-wheat,fluz,4,by load,0,0
-whim,txon,4,by load,1,0
-whine,xlaq,4,by load,1,0
-whip,kwuz,4,by load,0,0
-whirl,brez,4,by load,1,0
-whisper,spuv,4,by load,0,0
-whistle,twuz,4,by load,0,0
-wiggle,hump,4,by load,2,0
+weed,skef,4,by load,0,0
+weird,rogd,4,by load,4,0
+weld,skex,4,by load,0,0
+whale,skej,4,by load,0,0
+wheat,skeC,4,by load,0,0
+whim,fref,4,by load,1,0
+whine,grex,4,by load,1,0
+whip,skaq,4,by load,0,0
+whirl,krun,4,by load,1,0
+whisper,skag,4,by load,0,0
+whistle,skad,4,by load,0,0
+widow,prut,4,by load,1,0
+wiggle,holc,4,by load,2,0
 wink,wiqk,4,echoes the english,0,0
-wipe,sond,4,by load,6,0
-wit,fluf,4,by load,0,0
-witch,crez,4,by load,1,0
-wobble,djef,4,by load,1,0
-wolf,kwuf,4,by load,0,0
+wipe,vusp,4,by load,6,0
+wit,skap,4,by load,0,0
+witch,smex,4,by load,1,0
+wobble,txoc,4,by load,1,0
+wolf,skas,4,by load,0,0
 wound,wund,4,echoes the english,0,0
-wreck,spuc,4,by load,0,0
-wrist,lund,4,by load,2,0
-yard,mugd,4,by load,2,0
-yearn,twuf,4,by load,0,0
+wreck,skaz,4,by load,0,0
+wrist,kufk,4,by load,2,0
+yard,lump,4,by load,2,0
+yearn,skav,4,by load,0,0
 yeast,yist,4,echoes the english,0,0
 strong,stroq,5,echoes the english,183,51
 plant,plant,5,echoes the english,66,34
@@ -3630,7 +3669,6 @@ bench,bentx,5,echoes the english,4,4
 blend,blend,5,echoes the english,9,4
 gland,gland,5,echoes the english,9,4
 scream,skrim,5,echoes the english,4,4
-sketch,sketx,5,echoes the english,4,4
 chest,txest,5,echoes the english,8,2
 cloud,klaud,5,echoes the english,3,2
 clump,klamp,5,echoes the english,3,2
@@ -3670,6 +3708,7 @@ frank,fraqk,5,echoes the english,0,0
 graft,graft,5,echoes the english,0,0
 hinge,hindj,5,echoes the english,0,0
 jagged,djagd,5,echoes the english,0,0
+priest,prist,5,echoes the english,1,0
 quest,kwest,5,echoes the english,0,0
 scarf,skarf,5,echoes the english,0,0
 scorn,skorn,5,echoes the english,1,0
