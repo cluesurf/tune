@@ -22,7 +22,9 @@ import {
   VOWEL,
   ceiling,
   everyRoot,
+  fricMate,
   kindOf,
+  lastOf,
   read,
   seam,
   templateOf,
@@ -162,15 +164,56 @@ describe('the other seams', () => {
  * so this agrees with the reader by construction. Memoised, since the
  * round trips ask the same pairs repeatedly.
  */
+const lengths = [...new Set(roots.map(r => r.text.length))].sort((a, b) => a - b)
+const SHORTEST = lengths[0] ?? 3
+const LONGEST = lengths[lengths.length - 1] ?? 6
+
+function pairsOf(bare: string): Array<[Root, Root]> {
+  const out: Array<[Root, Root]> = []
+  const seen = new Set<string>()
+  const see = (x?: Root, y?: Root) => {
+    if (!x || !y) return
+    const key = `${x.text}|${y.text}`
+    if (seen.has(key)) return
+    if (write([x, y]) !== bare) return
+    seen.add(key)
+    out.push([x, y])
+  }
+  for (let L = SHORTEST; L <= Math.min(bare.length - SHORTEST + 1, LONGEST); L++) {
+    const x = at.get(bare.slice(0, L))
+    if (x) {
+      see(x, at.get(bare.slice(L)))
+      see(x, at.get(bare.slice(L + 1)))
+      see(x, at.get(lastOf(x.text) + bare.slice(L)))
+      if (bare[L] === 'w') {
+        const rest = bare.slice(L + 1)
+        const end = lastOf(x.text)
+        see(x, at.get(end + rest))
+        const mate = fricMate(end)
+        if (mate) see(x, at.get(mate + rest))
+      }
+    }
+    if (bare[L] !== 'w') continue
+    for (const c of [1, 2]) {
+      const atPos = L - c
+      if (atPos < 1) continue
+      if (bare[atPos] !== 'l' && bare[atPos] !== 'r') continue
+      const x2 = at.get(bare.slice(0, atPos) + bare.slice(atPos + 1, L))
+      if (!x2) continue
+      const mate = fricMate(lastOf(x2.text))
+      if (mate) see(x2, at.get(mate + bare.slice(L + 1)))
+    }
+  }
+  return out
+}
+
 const held = new Map<string, boolean>()
 const doubt = (a: Root, b: Root) => {
   const key = `${a.text}|${b.text}`
   const had = held.get(key)
   if (had !== undefined) return had
-  held.set(key, false)
-  const got =
-    kindOf(a, b) === '' &&
-    read(a.text + b.text, roots, () => false, 2).length > 1
+  const forced = a.co.length > 2 || b.on.length > 2
+  const got = kindOf(a, b) === '' && !forced && pairsOf(a.text + b.text).length > 1
   held.set(key, got)
   return got
 }
