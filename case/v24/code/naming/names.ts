@@ -6,15 +6,20 @@
  * cross-cultural poetic imagery traditions), carrying `-a` as an object term
  * (`wild+horse-a`, `calm+river-a`, `bright+star-a`).
  *
- * Ingests both archived source inspiration files under
- * `note/project/tune/naming/source/`:
- *   1. `name-list.md` (100 historically recorded Indigenous-style names)
- *   2. `poetic-compound-names-2000.csv` (2,000 coined compound names across
- *      7 poetic imagery families: Indigenous North American, Hebrew, Sanskrit,
- *      Classical Chinese, Arabic, Latin, and Ancient Greek)
- * alongside curated world-name etymology anchors and balanced nature/virtue
- * pools to output exactly 2,000 distinct, non-tautological, 100.0%
- * v24-unambiguous 2-root Tune bootstrapping names.
+ * Ingests all archived source files under `note/project/tune/naming/source/`
+ * in strict authority order (real attested names first, coined imagery last):
+ *   1. `real-names-2000.csv` (2,000 real, source-attested personal names across
+ *      66 languages and traditions with literal etymologies)
+ *   2. `name-list.md` (100 historically recorded Indigenous-style names)
+ *   3. Curated world-name etymology anchors
+ *   4. `poetic-compound-names-2000.csv` (2,000 coined compound inspirations
+ *      across 7 poetic imagery families, tagged `coined_poetic`)
+ *
+ * Writes both:
+ *   - `real-names-tune.csv`: Tune v24 translations of all mappable real
+ *     source-attested names (both 2-root compounds and 1-root real names)
+ *   - `names.csv` & `report.md`: 2,000 distinct, non-tautological, 100.0%
+ *     v24-unambiguous 2-root Tune bootstrapping names with explicit `source_kind`
  *
  * Usage:
  *   pnpm --dir /Users/lancepollard/base/crew/cluesurf/deck/tune v24:naming:names
@@ -49,15 +54,31 @@ type NameRow = {
   tune_name: string
   meaning: string
   domain: string
+  source_kind: string
   inspiration: string
   origin: string
   unambiguous: string
   joiner: string
 }
 
+type RealNameRow = {
+  source_rank: string
+  attested_name: string
+  language: string
+  literal_gloss: string
+  tune_roots: string
+  gloss: string
+  tune_stem: string
+  tune_name: string
+  unambiguous: string
+  joiner: string
+  source_url: string
+}
+
 const TARGET_COUNT = 2000
 const SOURCE_DIR = path.join(NAMING_DIR, 'source')
 const OUT_DIR = path.join(NAMING_DIR, 'run', 'bootstrapping-names')
+const REAL_CSV = path.join(SOURCE_DIR, 'real-names-2000.csv')
 const HISTORICAL_MD = path.join(SOURCE_DIR, 'name-list.md')
 const POETIC_CSV = path.join(SOURCE_DIR, 'poetic-compound-names-2000.csv')
 
@@ -235,7 +256,171 @@ const POETIC_MAP: Record<string, string> = {
   maiden: 'person',
   alights: 'land',
   touch: 'touch',
+  // Real attested world-name etymology roots
+  live: 'life',
+  gracious: 'kind',
+  graced: 'grace',
+  lord: 'chief',
+  ruler: 'chief',
+  prince: 'chief',
+  princess: 'chief',
+  lady: 'chief',
+  royal: 'chief',
+  yahweh: 'god',
+  deity: 'god',
+  goddess: 'god',
+  divine: 'god',
+  victory: 'win',
+  victor: 'win',
+  gift: 'give',
+  given: 'give',
+  beautiful: 'fair',
+  beauty: 'fair',
+  handsome: 'fair',
+  famous: 'fame',
+  glory: 'bright',
+  glorious: 'bright',
+  servant: 'serve',
+  exalted: 'high',
+  descendant: 'child',
+  offspring: 'child',
+  elf: 'spirit',
+  clearing: 'field',
+  lea: 'field',
+  moor: 'field',
+  woodland: 'forest',
+  riches: 'rich',
+  wealth: 'rich',
+  wealthy: 'rich',
+  strength: 'strong',
+  powerful: 'strong',
+  defender: 'guard',
+  protector: 'guard',
+  protection: 'guard',
+  guardian: 'guard',
+  warrior: 'fight',
+  fighter: 'fight',
+  advice: 'wise',
+  counsel: 'wise',
+  wisdom: 'wise',
+  enclosure: 'fort',
+  fortress: 'fort',
+  stronghold: 'fort',
+  settlement: 'town',
+  village: 'town',
+  immortal: 'ever',
+  messenger: 'send',
+  farmer: 'farm',
+  cauldron: 'pot',
+  chaste: 'pure',
+  helper: 'help',
+  gazelle: 'deer',
+  roe: 'deer',
+  fawn: 'deer',
+  ewe: 'sheep',
+  daring: 'bold',
+  fortunate: 'luck',
+  lucky: 'luck',
+  condor: 'bird',
+  ptarmigan: 'bird',
+  hen: 'bird',
+  jaguar: 'cat',
+  leader: 'lead',
+  salvation: 'save',
+  savior: 'save',
+  pleasantness: 'sweet',
+  pleasant: 'sweet',
+  haired: 'hair',
+  swimming: 'swim',
+  raiding: 'raid',
+  remembered: 'mind',
+  lover: 'love',
+  loving: 'love',
+  devoted: 'true',
+  mankind: 'person',
+  people: 'person',
+  men: 'person',
+  humans: 'person',
+  human: 'person',
+  blossom: 'flower',
+  lily: 'flower',
+  wreath: 'leaf',
+  oakwood: 'oak',
+  brooklet: 'stream',
+  mountainous: 'mountain',
+  brightly: 'bright',
+  swiftly: 'fast',
+  sweetly: 'sweet',
+  first: 'one',
+  playful: 'play',
+  protect: 'guard',
+  protects: 'guard',
+  protected: 'guard',
+  defend: 'guard',
+  defends: 'guard',
+  clever: 'wise',
+  understand: 'know',
 }
+
+/** Solid English compound glosses that unpack directly into two Tune v24 bases. */
+const COMPOUND_WORD_SPLITS: Record<string, [string, string]> = {
+  snowflake: ['snow', 'flake'],
+  cornstalk: ['corn', 'stalk'],
+  bowstring: ['bow', 'string'],
+  sunshine: ['sun', 'shine'],
+  sunbeam: ['sun', 'ray'],
+  sunflower: ['sun', 'flower'],
+  moonlight: ['moon', 'light'],
+  starlight: ['star', 'light'],
+  daybreak: ['day', 'break'],
+  waterfall: ['water', 'fall'],
+  wildflower: ['wild', 'flower'],
+  songbird: ['sing', 'bird'],
+  warhorse: ['battle', 'horse'],
+  homestead: ['home', 'place'],
+  nobleman: ['high', 'person'],
+  horseman: ['horse', 'person'],
+  woodland: ['forest', 'land'],
+  cowberry: ['red', 'berry'],
+  lingonberry: ['red', 'berry'],
+  blackbird: ['black', 'bird'],
+  bluebird: ['blue', 'bird'],
+  firefly: ['fire', 'fly'],
+  thunderbolt: ['thunder', 'bolt'],
+  peacemaker: ['peace', 'make'],
+  godsend: ['god', 'send'],
+  almighty: ['all', 'strong'],
+  evergreen: ['ever', 'green'],
+  firstborn: ['one', 'birth'],
+  newborn: ['new', 'birth'],
+  seafarer: ['sea', 'travel'],
+  wayfarer: ['way', 'travel'],
+  shepherd: ['sheep', 'guard'],
+  blacksmith: ['iron', 'make'],
+  goldsmith: ['gold', 'make'],
+  sunlight: ['sun', 'light'],
+  firelight: ['fire', 'light'],
+  raindrop: ['rain', 'drop'],
+  dewdrop: ['dew', 'drop'],
+  springtime: ['spring', 'time'],
+  nightfall: ['night', 'fall'],
+  daylight: ['day', 'light'],
+  hillside: ['hill', 'side'],
+  riverside: ['river', 'side'],
+  seashore: ['sea', 'shore'],
+}
+
+const GLOSS_STOP = new Set([
+  'the', 'a', 'an', 'of', 'in', 'on', 'at', 'to', 'for', 'from', 'by', 'with',
+  'and', 'or', 'is', 'are', 'be', 'was', 'were', 'has', 'have', 'had', 'shall',
+  'will', 'may', 'can', 'could', 'would', 'should', 'who', 'that', 'which', 'as',
+  'he', 'she', 'it', 'they', 'his', 'her', 'its', 'my', 'our', 'their', 'him',
+  'them', 'this', 'these', 'those', 'into', 'away', 'out', 'about', 'through',
+  'along', 'over', 'under', 'just', 'there', 'here', 'very', 'much', 'like',
+  'kind', 'type', 'sort', 'one', 'ones', 'someone', 'something', 'pertaining',
+  'belonging', 'related', 'derived', 'forming', 'inhabitant', 'literally',
+  'diminutive', 'feminine', 'masculine', 'ess', 'suffix', 'prefix',
+])
 
 /** Curated etymology anchors from world given names + iconic Native American names. */
 const ANCHORS: AnchorSeed[] = [
@@ -345,6 +530,141 @@ function phraseToTwoBases(phrase: string, vocab: Vocab): [string, string] | null
   return [mod, head]
 }
 
+/**
+ * Parse a real source-attested literal gloss into either a genuine 2-root
+ * compound (`{ kind: 'two', mod, head }`) or a 1-root concept (`{ kind: 'one', base }`).
+ *
+ * Semicolons (`eagle; power`, `battle; wolf`, `sacred; name`) represent distinct
+ * etymological components; commas (`hawk, falcon`) represent alternative glosses
+ * for a single component and are NEVER joined into a compound.
+ */
+function parseRealGloss(
+  rawGloss: string,
+  vocab: Vocab,
+): { kind: 'two'; mod: string; head: string } | { kind: 'one'; base: string } | null {
+  const cleaned = rawGloss.replace(/\([^)]*\)/g, ' ').replace(/["'`]/g, '').trim()
+  if (!cleaned) return null
+
+  const firstMappedIn = (fragment: string): string | null => {
+    const primary = (fragment.split(',')[0] ?? '').trim()
+    const words = primary.toLowerCase().match(/[a-z]+/g) ?? []
+    for (const w of words) {
+      if (GLOSS_STOP.has(w) || w.length < 2) continue
+      const mapped = mapWordToBase(w, vocab)
+      if (mapped) return mapped
+    }
+    return null
+  }
+
+  // Helper for a single clause (no semicolons)
+  const parseClause = (clause: string): { kind: 'two'; mod: string; head: string } | { kind: 'one'; base: string } | null => {
+    const primary = ((clause.split(',')[0] ?? '').split(/\s+or\s+/i)[0] ?? '').trim()
+    if (!primary) return null
+
+    // 1. Check `A of (the) B` -> Tune head-final [B, A] (`eagle of the sun` -> `sun+eagle`, `father of light` -> `light+father`)
+    const ofMatch = primary.match(/^(.+?)\s+of\s+(?:the\s+)?(.+)$/i)
+    if (ofMatch) {
+      const a = firstMappedIn(ofMatch[1] as string)
+      const b = firstMappedIn(ofMatch[2] as string)
+      if (a && b && a !== b) return { kind: 'two', mod: b, head: a }
+    }
+
+    // 2. Check `devoted to X` / `beloved by X` / `gift from X` -> [X, pred]
+    const prepMatch = primary.match(/^(.+?)\s+(?:to|from|by)\s+(?:the\s+)?(.+)$/i)
+    if (prepMatch) {
+      const a = firstMappedIn(prepMatch[1] as string)
+      const b = firstMappedIn(prepMatch[2] as string)
+      if (a && b && a !== b) return { kind: 'two', mod: b, head: a }
+    }
+
+    const rawWords = primary.toLowerCase().match(/[a-z]+/g) ?? []
+    // 3. Check solid English compounds (`snowflake`, `cornstalk`, `bowstring`)
+    for (const w of rawWords) {
+      const split = COMPOUND_WORD_SPLITS[w]
+      if (split && vocab.byConcept.has(split[0]) && vocab.byConcept.has(split[1])) {
+        return { kind: 'two', mod: split[0], head: split[1] }
+      }
+    }
+
+    // 4. Map meaningful tokens inside the single clause
+    const mapped: string[] = []
+    for (const w of rawWords) {
+      if (GLOSS_STOP.has(w) || w.length < 2) continue
+      const b = mapWordToBase(w, vocab)
+      if (b && !mapped.includes(b)) mapped.push(b)
+    }
+
+    if (mapped.length >= 2) {
+      return { kind: 'two', mod: mapped[0] as string, head: mapped[mapped.length - 1] as string }
+    }
+    if (mapped.length === 1) {
+      return { kind: 'one', base: mapped[0] as string }
+    }
+    return null
+  }
+
+  const semiParts = cleaned
+    .split(';')
+    .map(s => s.trim())
+    .filter(s => s && !/^-[a-z]+$/i.test(s) && !/^(diminutive|feminine|masculine|suffix|prefix)/i.test(s))
+
+  // First try the leading clause if it's already a complete 2-root phrase (e.g. `father of light; father; light`)
+  if (semiParts.length > 0) {
+    const firstParsed = parseClause(semiParts[0] as string)
+    if (firstParsed?.kind === 'two') return firstParsed
+  }
+
+  // Otherwise combine distinct etymological components across semicolon parts (`eagle; power`, `battle; wolf`, `sacred; name`)
+  if (semiParts.length >= 2) {
+    const parts: string[] = []
+    for (const seg of semiParts) {
+      const b = firstMappedIn(seg)
+      if (b && !parts.includes(b)) parts.push(b)
+    }
+    if (parts.length >= 2) {
+      return { kind: 'two', mod: parts[0] as string, head: parts[1] as string }
+    }
+  }
+
+  // Fallback: single-clause parse across first non-affix segment
+  for (const seg of semiParts) {
+    const parsed = parseClause(seg)
+    if (parsed) return parsed
+  }
+
+  return null
+}
+
+function realFamily(lang: string): string {
+  const s = lang.toLowerCase()
+  if (s.includes('latin') || s.includes('italian') || s.includes('spanish') || s.includes('french') || s.includes('portuguese') || s.includes('romanian')) return 'Latin'
+  if (s.includes('greek')) return 'Greek'
+  if (s.includes('hebrew') || s.includes('aramaic')) return 'Hebrew'
+  if (s.includes('arabic') || s.includes('persian') || s.includes('turkish')) return 'Arabic'
+  if (s.includes('sanskrit') || s.includes('hindi') || s.includes('pali')) return 'Sanskrit'
+  if (s.includes('chinese') || s.includes('japanese') || s.includes('korean')) return 'East Asian'
+  if (s.includes('english') || s.includes('german') || s.includes('norse') || s.includes('dutch') || s.includes('swedish') || s.includes('danish') || s.includes('norwegian')) return 'Germanic'
+  if (s.includes('irish') || s.includes('gaelic') || s.includes('welsh') || s.includes('breton') || s.includes('celtic') || s.includes('cornish')) return 'Celtic'
+  if (s.includes('slav') || s.includes('russian') || s.includes('polish') || s.includes('czech') || s.includes('serb') || s.includes('croat') || s.includes('bulgar')) return 'Slavic'
+  if (s.includes('hawaiian') || s.includes('maori') || s.includes('samoan') || s.includes('polynesian')) return 'Polynesian'
+  if (
+    s.includes('ojibwe') || s.includes('cherokee') || s.includes('cheyenne') || s.includes('cree') ||
+    s.includes('navajo') || s.includes('sioux') || s.includes('lakota') || s.includes('dakota') ||
+    s.includes('apache') || s.includes('comanche') || s.includes('shawnee') || s.includes('siksika') ||
+    s.includes('nahuatl') || s.includes('quechua') || s.includes('mapuche') || s.includes('greenlandic') ||
+    s.includes('inuit') || s.includes('tupi') || s.includes('mayan') || s.includes('hopi') ||
+    s.includes('choctaw') || s.includes('iroquois') || s.includes('mohawk') || s.includes('algonquin') ||
+    s.includes('arapaho') || s.includes('crow') || s.includes('pawnee') || s.includes('zuni') ||
+    s.includes('guarani') || s.includes('aymara') || s.includes('indigenous') || s.includes('native') ||
+    s.includes('oneida') || s.includes('powhatan') || s.includes('seneca') || s.includes('osage') ||
+    s.includes('seminole') || s.includes('chippewa') || s.includes('lenape') || s.includes('delaware') ||
+    s.includes('mohican') || s.includes('onondaga') || s.includes('cayuga') || s.includes('huron') ||
+    s.includes('kiowa') || s.includes('shoshone') || s.includes('paiute') || s.includes('tlingit') ||
+    s.includes('haida') || s.includes('yupik') || s.includes('taíno') || s.includes('taino')
+  ) return 'Indigenous'
+  return lang || 'World'
+}
+
 const titleCase = (w: string): string => w.slice(0, 1).toUpperCase() + w.slice(1)
 
 /** Fallback balanced nature/virtue pools to complete any remaining slots up to 2,000. */
@@ -389,6 +709,7 @@ function main(): void {
   )
 
   const rows: NameRow[] = []
+  const realMappedRows: RealNameRow[] = []
   const seenGloss = new Set<string>()
   const seenTune = new Set<string>()
 
@@ -397,6 +718,7 @@ function main(): void {
     head: string
     meaning: string
     domain: string
+    source_kind: string
     inspiration: string
     origin: string
   }): boolean => {
@@ -423,6 +745,7 @@ function main(): void {
       tune_name: tuneName,
       meaning: input.meaning,
       domain: input.domain,
+      source_kind: input.source_kind,
       inspiration: input.inspiration,
       origin: input.origin,
       unambiguous: '1',
@@ -431,13 +754,137 @@ function main(): void {
     return true
   }
 
-  // Layer 1: Curated world etymology & iconic Indigenous anchors
-  let anchorCount = 0
-  for (const a of ANCHORS) {
-    if (tryAdd(a)) anchorCount += 1
+  // Layer 1: Real source-attested personal names from `source/real-names-2000.csv`
+  let realTotalInCsv = 0
+  let realTwoRootMapped = 0
+  let realOneRootMapped = 0
+  let realSeededCount = 0
+  if (fs.existsSync(REAL_CSV)) {
+    const rawReal = readCsv<Record<string, string>>(REAL_CSV)
+    realTotalInCsv = rawReal.length
+    const realBuckets = new Map<
+      string,
+      Array<{
+        attestedName: string
+        language: string
+        family: string
+        literalGloss: string
+        mod: string
+        head: string
+        score: number
+      }>
+    >()
+
+    for (const r of rawReal) {
+      const sourceRank = (r['#'] ?? '').trim()
+      const attestedName = (r['Name (attested form)'] ?? '').trim()
+      const language = (r['Language / tradition'] ?? '').trim()
+      const literalGloss = (r['Literal gloss from source'] ?? '').trim()
+      const sourceUrl = (r['Source URL'] ?? '').trim()
+      if (!attestedName || !literalGloss) continue
+
+      const parsed = parseRealGloss(literalGloss, vocab)
+      if (!parsed) continue
+
+      if (parsed.kind === 'two') {
+        const modForm = baseForms.get(parsed.mod)
+        const headForm = baseForms.get(parsed.head)
+        if (!modForm || !headForm) continue
+        const spelled = vocab.spellTune([parsed.mod, parsed.head])
+        if (!spelled.unambiguous || !spelled.form) continue
+        const joinerUsed = spelled.form.length > modForm.length + headForm.length
+        realTwoRootMapped += 1
+        realMappedRows.push({
+          source_rank: sourceRank,
+          attested_name: attestedName,
+          language,
+          literal_gloss: literalGloss,
+          tune_roots: '2',
+          gloss: `${parsed.mod}+${parsed.head}-a`,
+          tune_stem: spelled.form,
+          tune_name: `${spelled.form}a`,
+          unambiguous: '1',
+          joiner: joinerUsed ? '1' : '0',
+          source_url: sourceUrl,
+        })
+        const fam = realFamily(language)
+        const score = (joinerUsed ? 0 : 2.5) + Math.max(0, 9 - (modForm.length + headForm.length))
+        if (!realBuckets.has(fam)) realBuckets.set(fam, [])
+        realBuckets.get(fam)?.push({
+          attestedName,
+          language,
+          family: fam,
+          literalGloss,
+          mod: parsed.mod,
+          head: parsed.head,
+          score,
+        })
+      } else {
+        const form = baseForms.get(parsed.base)
+        if (!form) continue
+        realOneRootMapped += 1
+        realMappedRows.push({
+          source_rank: sourceRank,
+          attested_name: attestedName,
+          language,
+          literal_gloss: literalGloss,
+          tune_roots: '1',
+          gloss: `${parsed.base}-a`,
+          tune_stem: form,
+          tune_name: `${form}a`,
+          unambiguous: '1',
+          joiner: '0',
+          source_url: sourceUrl,
+        })
+      }
+    }
+
+    // Round-robin real attested 2-root names across language families so Indigenous & world traditions lead evenly
+    for (const list of realBuckets.values()) {
+      list.sort((a, b) => b.score - a.score || a.attestedName.localeCompare(b.attestedName))
+    }
+    const families = ['Indigenous', ...[...realBuckets.keys()].filter(f => f !== 'Indigenous').sort()]
+    const cursors = new Map(families.map(f => [f, 0]))
+    let progressed = true
+    while (rows.length < TARGET_COUNT && progressed) {
+      progressed = false
+      for (const fam of families) {
+        if (rows.length >= TARGET_COUNT) break
+        const list = realBuckets.get(fam) ?? []
+        let idx = cursors.get(fam) ?? 0
+        while (idx < list.length) {
+          const item = list[idx] as (typeof list)[number]
+          idx += 1
+          if (
+            tryAdd({
+              mod: item.mod,
+              head: item.head,
+              meaning: `${titleCase(item.mod)} ${titleCase(item.head)}`,
+              domain: item.family,
+              source_kind: 'real_attested',
+              inspiration: `${item.attestedName} (${item.language}: ${item.literalGloss})`,
+              origin: `${item.language} (real-names-2000.csv)`,
+            })
+          ) {
+            realSeededCount += 1
+            progressed = true
+            break
+          }
+        }
+        cursors.set(fam, idx)
+      }
+    }
   }
 
-  // Layer 2: Historically recorded Indigenous-style names from `source/name-list.md`
+  // Layer 2: Curated world etymology & iconic Indigenous anchors
+  let anchorCount = 0
+  for (const a of ANCHORS) {
+    if (tryAdd({ ...a, source_kind: a.origin.includes('historical') ? 'historical_indigenous' : 'curated_etymology' })) {
+      anchorCount += 1
+    }
+  }
+
+  // Layer 3: Historically recorded Indigenous-style names from `source/name-list.md`
   let historicalCount = 0
   if (fs.existsSync(HISTORICAL_MD)) {
     const mdLines = fs.readFileSync(HISTORICAL_MD, 'utf8').split('\n')
@@ -454,6 +901,7 @@ function main(): void {
           head,
           meaning: rawName,
           domain: 'Indigenous',
+          source_kind: 'historical_indigenous',
           inspiration: rawName,
           origin: 'Historical Indigenous list (name-list.md)',
         })
@@ -463,7 +911,7 @@ function main(): void {
     }
   }
 
-  // Layer 3: All 7 poetic imagery families from `source/poetic-compound-names-2000.csv` (round-robined evenly!)
+  // Layer 4: Coined poetic imagery families from `source/poetic-compound-names-2000.csv` (round-robined evenly, explicitly tagged `coined_poetic`)
   let poeticCount = 0
   if (fs.existsSync(POETIC_CSV)) {
     const poeticRows = readCsv<Record<string, string>>(POETIC_CSV)
@@ -527,6 +975,7 @@ function main(): void {
                 head: item.head,
                 meaning: `${titleCase(item.mod)} ${titleCase(item.head)}`,
                 domain: item.family,
+                source_kind: 'coined_poetic',
                 inspiration: item.rawName,
                 origin: `${item.family} poetic imagery (poetic-compound-names-2000)`,
               })
@@ -545,7 +994,7 @@ function main(): void {
     }
   }
 
-  // Layer 4: Balanced nature/virtue fill to reach exactly 2,000 if deduplication left slots open
+  // Layer 5: Balanced nature/virtue fill to reach exactly 2,000 if deduplication left slots open
   let fallbackCount = 0
   if (rows.length < TARGET_COUNT) {
     const modCap = new Map<string, number>()
@@ -594,6 +1043,7 @@ function main(): void {
               head: c.head,
               meaning: `${titleCase(c.mod)} ${titleCase(c.head)}`,
               domain: c.domain,
+              source_kind: 'balanced_fill',
               inspiration: '',
               origin: c.origin,
             })
@@ -617,10 +1067,12 @@ function main(): void {
   }
 
   console.log(`TUNE v24 BOOTSTRAPPING NAMES`)
+  console.log(`  real names source ${realMappedRows.length}/${realTotalInCsv} mapped (${realTwoRootMapped} 2-root compounds, ${realOneRootMapped} 1-root names)`)
   console.log(`  total generated   ${rows.length} (target ${TARGET_COUNT})`)
+  console.log(`  real attested     ${realSeededCount} (distinct 2-root compounds from source/real-names-2000.csv)`)
   console.log(`  curated anchors   ${anchorCount}`)
   console.log(`  historical list   ${historicalCount} (from source/name-list.md)`)
-  console.log(`  poetic catalog    ${poeticCount} (from source/poetic-compound-names-2000.csv)`)
+  console.log(`  coined poetic     ${poeticCount} (from source/poetic-compound-names-2000.csv)`)
   console.log(`  balanced fill     ${fallbackCount}`)
   console.log(`  unambiguous v24   ${rows.length}/${rows.length} (100.0%)`)
   console.log(`  distinct stems    ${seenTune.size}`)
@@ -628,60 +1080,73 @@ function main(): void {
   console.log(`  by family         ${[...byDomain.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join('  ')}`)
 
   if (!commit) {
-    console.log('\nreport only: pass --commit to write names.csv and report.md')
+    console.log('\nreport only: pass --commit to write real-names-tune.csv, names.csv, and report.md')
     return
   }
 
   fs.mkdirSync(OUT_DIR, { recursive: true })
+  const realOutPath = path.join(OUT_DIR, 'real-names-tune.csv')
+  writeCsv(
+    realOutPath,
+    ['source_rank', 'attested_name', 'language', 'literal_gloss', 'tune_roots', 'gloss', 'tune_stem', 'tune_name', 'unambiguous', 'joiner', 'source_url'],
+    realMappedRows,
+  )
+
   const csvPath = path.join(OUT_DIR, 'names.csv')
   writeCsv(
     csvPath,
-    ['rank', 'gloss', 'tune_stem', 'tune_name', 'meaning', 'domain', 'inspiration', 'origin', 'unambiguous', 'joiner'],
+    ['rank', 'gloss', 'tune_stem', 'tune_name', 'meaning', 'domain', 'source_kind', 'inspiration', 'origin', 'unambiguous', 'joiner'],
     rows,
   )
 
-  const sampleByFamily = (fam: string, limit: number) =>
-    rows.filter(r => r.domain === fam).slice(0, limit)
+  const sampleReal = rows.filter(r => r.source_kind === 'real_attested').slice(0, 30)
+  const sampleOneRoot = realMappedRows.filter(r => r.tune_roots === '1').slice(0, 15)
 
   const report = [
-    '# Tune v24 Bootstrapping Names (2,000 Meaningful Compounds)',
+    '# Tune v24 Bootstrapping Names',
     '',
-    'Proper names in Tune are never foreign transliterations (`Johna`). Every name is a meaningful two-root Tune compound ending in `-a`, verified 100% unambiguous under the v24 seam and pair-doubt rules across the full 3,739-base lexicon.',
+    'Proper names in Tune are never foreign transliterations (`Johna`). Every name translates the meaning directly into Tune v24 roots ending in `-a`, verified 100% unambiguous under the v24 seam and pair-doubt rules across the full 3,739-base lexicon.',
     '',
-    '## Sources Captured',
+    '## Sources Captured (Authority Order)',
     '',
-    '- `note/project/tune/naming/source/name-list.md` (100 historically recorded Indigenous-style names)',
-    '- `note/project/tune/naming/source/poetic_compound_names_2000.xlsx` & `poetic-compound-names-2000.csv` (2,000 poetic compound names across 7 world literary/imagery families)',
-    '- Curated etymologies of world given names (Lakota, Greek, Latin, Hebrew, Sanskrit, Chinese, Japanese, Arabic, Norse, Swahili, Polynesian)',
+    '1. **Real source-attested names:** `note/project/tune/naming/source/real_names_2000_with_literal_meanings.xlsx` & `real-names-2000.csv` (2,000 real attested personal names across 66 languages and traditions, including 194 North and South American Indigenous entries from Behind the Name and 1,806 entries from Wiktionary / NameForIt CC BY-SA 4.0).',
+    '2. **Historical Indigenous names:** `note/project/tune/naming/source/name-list.md` (100 historically recorded Indigenous-style names).',
+    '3. **Coined poetic inspirations (tagged separately as `coined_poetic`):** `note/project/tune/naming/source/poetic_compound_names_2000.xlsx` & `poetic-compound-names-2000.csv` (2,000 coined compound names across 7 poetic imagery families).',
     '',
     '## Summary',
     '',
-    `- Total names: **${rows.length}** (target ${TARGET_COUNT})`,
-    `- Curated world-name & iconic anchors: **${anchorCount}**`,
-    `- Historical Indigenous-style inspirations (\`name-list.md\`): **${historicalCount}**`,
-    `- Poetic catalog inspirations (\`poetic-compound-names-2000.csv\`): **${poeticCount}**`,
-    `- Balanced nature/virtue fill: **${fallbackCount}**`,
+    `- Real source-attested names mapped into Tune v24 (\`real-names-tune.csv\`): **${realMappedRows.length}/${realTotalInCsv}** (**${realTwoRootMapped}** 2-root compounds, **${realOneRootMapped}** 1-root names, 100.0% unambiguous v24)`,
+    `- Distinct 2-root bootstrapping catalog (\`names.csv\`): **${rows.length}** (target ${TARGET_COUNT})`,
+    `  - \`real_attested\` (from \`real-names-2000.csv\`): **${realSeededCount}**`,
+    `  - \`historical_indigenous\` + \`curated_etymology\`: **${historicalCount + anchorCount}**`,
+    `  - \`coined_poetic\` (from \`poetic-compound-names-2000.csv\`): **${poeticCount}**`,
+    `  - \`balanced_fill\`: **${fallbackCount}**`,
     `- Unambiguous v24 spellings: **${rows.length}/${rows.length} (100.0%)**`,
     `- Distinct Tune stems: **${seenTune.size}** (0 duplicates, 0 tautologies)`,
     `- Direct cluster join (zero joiner consonant): **${rows.length - joinerCount}/${rows.length} (${((100 * (rows.length - joinerCount)) / rows.length).toFixed(1)}%)**`,
     `- Family breakdown: ${[...byDomain.entries()].sort((a, b) => b[1] - a[1]).map(([k, v]) => `\`${k}\` (${v})`).join(', ')}`,
     '',
-    '## Sample Names Across Inspiration Families',
+    '## Sample Real Attested 2-Root Compound Names',
     '',
-    '| Family | Tune | Gloss | Meaning | Inspiration |',
+    '| Family | Tune | Gloss | Meaning | Real Attested Source |',
     '| --- | --- | --- | --- | --- |',
-    ...['Indigenous', 'Hebrew', 'Sanskrit', 'Chinese', 'Arabic', 'Latin', 'Greek']
-      .flatMap(fam => sampleByFamily(fam, 6))
-      .map(r => `| ${r.domain} | \`${r.tune_name}\` | \`${r.gloss}\` | ${r.meaning} | ${r.inspiration || r.origin} |`),
+    ...sampleReal.map(r => `| ${r.domain} | \`${r.tune_name}\` | \`${r.gloss}\` | ${r.meaning} | ${r.inspiration} |`),
     '',
-    '## Full Dataset',
+    '## Sample Real Attested 1-Root Names (in `real-names-tune.csv`)',
     '',
-    'All 2,000 rows are stored in `names.csv` beside this report.',
+    '| Attested Name | Language | Literal Gloss | Tune | Gloss |',
+    '| --- | --- | --- | --- | --- |',
+    ...sampleOneRoot.map(r => `| ${r.attested_name} | ${r.language} | ${r.literal_gloss} | \`${r.tune_name}\` | \`${r.gloss}\` |`),
+    '',
+    '## Full Datasets',
+    '',
+    '- `real-names-tune.csv`: Tune v24 translations for all mapped real attested names (both 2-root compounds and 1-root names, preserving source URLs).',
+    '- `names.csv`: 2,000 distinct 2-root Tune bootstrapping names with explicit `source_kind` provenance.',
     '',
   ].join('\n')
 
   fs.writeFileSync(path.join(OUT_DIR, 'report.md'), report, 'utf8')
-  console.log(`\nwrote ${csvPath} and ${path.join(OUT_DIR, 'report.md')}`)
+  console.log(`\nwrote ${realOutPath}, ${csvPath}, and ${path.join(OUT_DIR, 'report.md')}`)
 }
 
 main()
