@@ -170,7 +170,8 @@
     "v24:naming:assign": "tsx case/v24/code/naming/assign.ts",
     "v24:naming:review": "tsx case/v24/code/naming/review.ts",
     "v24:naming:test": "tsx case/v24/code/naming/test.ts",
-    "v24:naming:rosaceae": "tsx case/v24/code/naming/rosaceae.ts"
+    "v24:naming:rosaceae": "tsx case/v24/code/naming/rosaceae.ts",
+    "v24:naming:names": "tsx case/v24/code/naming/names.ts"
   },
   "devDependencies": {
     "compromise": "^14.15.0",
