@@ -279,18 +279,23 @@ function generateForProfile(
       const allowFiller = (t.distinct ?? 0) >= 0.85
       const pattern = FACET_TO_PATTERN[t.facet] ?? 'look'
 
-      // Standalone 2-word likeness (e.g. lion tooth) or 3-word likeness + kind (dog tail grass)
+      // Standalone 2-word likeness (e.g. lion tooth, cat tail) or 3-word likeness + kind
+      // Require a noun/kind head on standalone 2-word likenesses so adjectives never land in the head slot.
       if ((t.facet === 'likeness' || t.facet === 'story' || t.facet === 'behavior') && bases.length >= 2) {
-        addCandidate([bases[0], bases[1]], pattern, [`trait:${t.facet}:${t.value}`], [w, w], allowFiller)
-        for (const kind of candidateKinds.slice(0, 2)) {
-          if (!bases.slice(0, 2).includes(kind)) {
-            addCandidate(
-              [bases[0], bases[1], kind],
-              pattern,
-              [`trait:${t.facet}:${t.value}`],
-              [w, w],
-              allowFiller,
-            )
+        const pairs: Array<[string, string]> = [[bases[0], bases[1]]]
+        if (bases.length >= 3) pairs.push([bases[1], bases[2]])
+        for (const [b0, b1] of pairs) {
+          const headMeta = vocab.byConcept.get(b1)
+          const validHead =
+            kinds.has(b1) ||
+            (headMeta != null && headMeta.role !== 'adjective' && headMeta.role !== 'verb')
+          if (validHead) {
+            addCandidate([b0, b1], pattern, [`trait:${t.facet}:${t.value}`], [w, w], allowFiller)
+          }
+          for (const kind of candidateKinds.slice(0, 2)) {
+            if (b0 !== kind && b1 !== kind) {
+              addCandidate([b0, b1, kind], pattern, [`trait:${t.facet}:${t.value}`], [w, w], allowFiller)
+            }
           }
         }
       }

@@ -1,9 +1,9 @@
 /**
  * Stage 1: Build structured 14-facet profiles and compute contrast-set distinctness.
  *
- * Usage:
- *   tsx case/v24/code/naming/profile.ts --domain pilot --engine claude --model sonnet --commit
- *   tsx case/v24/code/naming/profile.ts --domain pilot --engine ollama --model qwen3.5:9b --commit
+ * Supports resumable append-only profiling with parallel workers and batching:
+ *   tsx case/v24/code/naming/profile.ts --domain pilot --engine claude --model sonnet --batch 5 --concurrency 4 --commit
+ *   tsx case/v24/code/naming/profile.ts --domain pilot --engine ollama --model qwen3.5:9b --batch 3 --concurrency 2 --commit
  *   tsx case/v24/code/naming/profile.ts --domain smoke --engine seed --limit 100 --commit
  *   tsx case/v24/code/naming/profile.ts --domain pilot --reweight-only --commit
  */
@@ -13,7 +13,8 @@ import {
   FACETS,
   PATHS,
   appendJsonl,
-  callLlmText,
+  callLlmTextAsync,
+  extractJsonArray,
   extractJsonObject,
   hasFlag,
   loadAskHard,
@@ -25,6 +26,7 @@ import {
   readJsonl,
   resolveSingleWord,
   runDirFor,
+  runPool,
   writeCsv,
   writeJsonl,
   type Facet,
@@ -36,26 +38,70 @@ import {
 
 const PROFILE_SYSTEM = `You describe concepts and organisms in plain, concrete, sensory English for a naming pipeline.
 You NEVER invent or suggest a compound name. You ONLY report real observable traits, uses, likenesses, and cultural stories.
-Reply with ONE valid JSON object and nothing else.`
+Reply with valid JSON and nothing else.`
 
-function buildProfilePrompt(item: PilotItem, kindList: string[]): string {
+interface RawProfileJson {
+  id?: string
+  gloss?: string
+  kind?: string
+  feeling?: string
+  known?: number
+  gendered?: boolean
+  traits?: Array<{ facet?: string; value?: string; salience?: number }>
+}
+
+function buildBatchProfilePrompt(batch: PilotItem[], kindList: string[]): string {
+  const sampleKinds = kindList.slice(0, 80).join(', ')
+  const lines = batch
+    .map(
+      item =>
+        `- id="${item.id}", term="${item.term}"${item.group === 'plant_v4' ? ' (a plant)' : ''}`,
+    )
+    .join('\n')
+
+  return `Describe each of the ${batch.length} concepts below independently:
+${lines}
+
+Return ONLY a JSON array of ${batch.length} objects, each with this exact shape:
+[
+  {
+    "id": "exact id from input",
+    "gloss": "one short plain sentence of what it is",
+    "kind": "single plain concrete category noun (prefer one from: ${sampleKinds}, or another simple concrete noun if none fits)",
+    "feeling": "one short plain word for what it makes a person feel, or empty string",
+    "known": 0.0 to 1.0,
+    "gendered": true ONLY if inherently male or female, else false,
+    "traits": [
+      { "facet": one of [${FACETS.join(', ')}], "value": "1 to 3 concrete plain English words", "salience": 1 to 5 }
+    ]
+  }
+]
+Rules:
+- Include 5 to 9 traits per item across multiple facets.
+- Always check "likeness" (what it looks or acts like, e.g. "lion tooth", "sword leaf") and "story" (how people picture it, e.g. "shy", "turns to sun") separately from "look".
+- Use concrete sensory words people can see, hear, touch, smell, taste, or feel. Avoid vague adjectives like small, big, good, strong, common.
+- Do NOT include proper nouns or Latin words.`
+}
+
+function buildSingleProfilePrompt(item: PilotItem, kindList: string[]): string {
   const sampleKinds = kindList.slice(0, 80).join(', ')
   return `Describe the concept "${item.term}"${item.group === 'plant_v4' ? ' (a plant)' : ''}.
 Return ONLY a JSON object with this exact shape:
 {
+  "id": "${item.id}",
   "gloss": "one short plain sentence of what it is",
   "kind": "single plain concrete category noun (prefer one from: ${sampleKinds}, or another simple concrete noun if none fits)",
   "feeling": "one short plain word for what it makes a person feel, or empty string",
-  "known": 0.0 to 1.0 (everyday human familiarity),
-  "gendered": true ONLY if the meaning is inherently male or female, else false,
+  "known": 0.0 to 1.0,
+  "gendered": true ONLY if inherently male or female, else false,
   "traits": [
     { "facet": one of [${FACETS.join(', ')}], "value": "1 to 3 concrete plain English words", "salience": 1 to 5 }
   ]
 }
 Rules:
-- Include 5 to 10 traits across multiple facets.
-- Always check "likeness" (what it looks or acts like, e.g. "lion tooth", "sword leaf") and "story" (how people picture it, e.g. "shy", "turns to sun") separately from "look".
-- Use concrete sensory words people can see, hear, touch, smell, taste, or feel. Avoid vague adjectives like small, big, good, strong, common.
+- Include 5 to 9 traits across multiple facets.
+- Always check "likeness" and "story" separately from "look".
+- Use concrete sensory words. Avoid vague adjectives like small, big, good, strong, common.
 - Do NOT include proper nouns or Latin words.`
 }
 
@@ -98,7 +144,6 @@ function buildSeedProfile(
       traits.push({ facet: 'likeness', value: marks.slice(0, 2).join(' '), salience: 4, source: 'seed_v4' })
     }
   } else {
-    // Offline seed smoke-test profile using non-leaky English term words only (NEVER holdout_literal!)
     const tokens = item.term
       .toLowerCase()
       .split(/[\s-]+/)
@@ -134,20 +179,12 @@ function buildSeedProfile(
   }
 }
 
-function parseLlmProfile(
+function normalizeParsedProfile(
   item: PilotItem,
-  rawText: string,
+  obj: RawProfileJson | null,
   engine: LlmEngine,
   vocab: ReturnType<typeof loadVocab>,
 ): Profile | null {
-  const obj = extractJsonObject<{
-    gloss?: string
-    kind?: string
-    feeling?: string
-    known?: number
-    gendered?: boolean
-    traits?: Array<{ facet?: string; value?: string; salience?: number }>
-  }>(rawText)
   if (!obj || !Array.isArray(obj.traits)) return null
 
   const facetSet = new Set<string>(FACETS)
@@ -199,7 +236,6 @@ function computeContrastWeights(
   vocab: ReturnType<typeof loadVocab>,
   itemById: Map<string, PilotItem>,
 ): Profile[] {
-  // 1. Canonicalize every trait onto seated base words
   const traitBaseSets = new Map<string, Set<string>>()
   for (const p of profiles) {
     const set = new Set<string>()
@@ -221,7 +257,6 @@ function computeContrastWeights(
     traitBaseSets.set(p.id, set)
   }
 
-  // 2. Group profiles into contrast sets (by group, fallback to kind_base, fallback to all)
   const byGroup = new Map<string, Profile[]>()
   const byKind = new Map<string, Profile[]>()
   for (const p of profiles) {
@@ -259,10 +294,8 @@ function computeContrastWeights(
       t.weight = Number(((t.salience / 5) * t.distinct).toFixed(4))
     }
 
-    // Sort traits by weight descending
     p.traits.sort((a, b) => (b.weight ?? 0) - (a.weight ?? 0))
 
-    // Base test: very familiar (>= 0.8) and not already a seated base in form.csv
     const item = itemById.get(p.id)
     const alreadyBase =
       Boolean(item?.is_base) ||
@@ -293,11 +326,15 @@ function loadPilotItems(inputPath: string): PilotItem[] {
   }))
 }
 
-function main() {
+async function main() {
   const domain = parseArg('--domain', 'pilot')
   const inputPath = parseArg('--input', path.join(PATHS.goldDir, 'pilot.csv'))
-  const engine = (parseArg('--engine', 'claude') as LlmEngine) || 'claude'
-  const model = parseArg('--model', engine === 'ollama' ? 'qwen3.5:9b' : 'sonnet')
+  const engine = (parseArg('--engine', 'agy') as LlmEngine) || 'agy'
+  const defaultModel =
+    engine === 'agy' ? 'gemini-4-carbon-low' : engine === 'ollama' ? 'qwen3.5:9b' : 'sonnet'
+  const model = parseArg('--model', defaultModel)
+  const batchSize = Math.max(1, Number(parseArg('--batch', '5')) || 5)
+  const concurrency = Math.max(1, Number(parseArg('--concurrency', '4')) || 4)
   const limit = Number(parseArg('--limit', '0')) || 0
   const reweightOnly = hasFlag('--reweight-only')
   const commit = hasFlag('--commit')
@@ -322,7 +359,9 @@ function main() {
   console.log(`Input items:       ${items.length} (${inputPath})`)
   console.log(`Already profiled:  ${existingById.size}`)
   console.log(`Remaining to run:  ${reweightOnly ? 0 : missing.length}`)
-  console.log(`Engine / model:    ${reweightOnly ? 'reweight-only' : `${engine} / ${model}`}`)
+  console.log(
+    `Engine / model:    ${reweightOnly ? 'reweight-only' : `${engine} / ${model} (batch=${batchSize}, concurrency=${concurrency})`}`,
+  )
 
   if (!commit) {
     console.log(`\nDry run only. Re-run with --commit to generate profiles and compute contrast weights.`)
@@ -331,44 +370,83 @@ function main() {
 
   let newlyAdded = 0
   let failed = 0
+  let doneCount = 0
 
-  if (!reweightOnly) {
-    for (let i = 0; i < missing.length; i++) {
-      const item = missing[i]
-      let profile: Profile | null = null
-
-      if (engine === 'seed') {
-        profile = buildSeedProfile(item, vocab, askByWord)
-      } else {
-        const prompt = buildProfilePrompt(item, kinds)
-        for (let attempt = 0; attempt < 2 && !profile; attempt++) {
-          try {
-            const raw = callLlmText({
-              engine,
-              model,
-              system: PROFILE_SYSTEM,
-              prompt,
-            })
-            profile = parseLlmProfile(item, raw, engine, vocab)
-          } catch (err) {
-            if (attempt === 1) {
-              console.error(`  [fail] ${item.id} (${item.term}): ${(err as Error).message}`)
-            }
-          }
-        }
-      }
-
-      if (profile) {
+  if (!reweightOnly && missing.length > 0) {
+    if (engine === 'seed') {
+      for (const item of missing) {
+        const profile = buildSeedProfile(item, vocab, askByWord)
         appendJsonl(rawProfilePath, profile)
         existingById.set(profile.id, profile)
         newlyAdded++
-      } else {
-        failed++
+      }
+      console.log(`  progress: ${newlyAdded}/${missing.length} (seed mode)`)
+    } else {
+      const batches: PilotItem[][] = []
+      for (let i = 0; i < missing.length; i += batchSize) {
+        batches.push(missing.slice(i, i + batchSize))
       }
 
-      if ((i + 1) % 20 === 0 || i + 1 === missing.length) {
-        console.log(`  progress: ${i + 1}/${missing.length} (added ${newlyAdded}, failed ${failed})`)
-      }
+      await runPool(batches, concurrency, async batch => {
+        const resolved = new Map<string, Profile>()
+
+        if (batch.length > 1) {
+          try {
+            const raw = await callLlmTextAsync({
+              engine,
+              model,
+              system: PROFILE_SYSTEM,
+              prompt: buildBatchProfilePrompt(batch, kinds),
+              timeoutMs: 150_000,
+            })
+            const arr = extractJsonArray<RawProfileJson>(raw)
+            if (arr) {
+              const byId = new Map(batch.map(b => [b.id, b]))
+              for (const entry of arr) {
+                const target = entry.id ? byId.get(entry.id) : undefined
+                if (!target) continue
+                const prof = normalizeParsedProfile(target, entry, engine, vocab)
+                if (prof) resolved.set(target.id, prof)
+              }
+            }
+          } catch (err) {
+            console.error(`  [batch retry] ${(err as Error).message.slice(0, 140)}`)
+          }
+        }
+
+        // Single-item fallback for anything missed in the batch
+        for (const item of batch) {
+          if (resolved.has(item.id)) continue
+          try {
+            const raw = await callLlmTextAsync({
+              engine,
+              model,
+              system: PROFILE_SYSTEM,
+              prompt: buildSingleProfilePrompt(item, kinds),
+              timeoutMs: 90_000,
+            })
+            const obj = extractJsonObject<RawProfileJson>(raw)
+            const prof = normalizeParsedProfile(item, obj, engine, vocab)
+            if (prof) resolved.set(item.id, prof)
+          } catch (err) {
+            console.error(`  [fail] ${item.id} (${item.term}): ${(err as Error).message.slice(0, 140)}`)
+          }
+        }
+
+        for (const item of batch) {
+          const prof = resolved.get(item.id)
+          if (prof) {
+            appendJsonl(rawProfilePath, prof)
+            existingById.set(prof.id, prof)
+            newlyAdded++
+          } else {
+            failed++
+          }
+          doneCount++
+        }
+
+        console.log(`  progress: ${doneCount}/${missing.length} (added ${newlyAdded}, failed ${failed})`)
+      })
     }
   }
 
@@ -396,4 +474,7 @@ function main() {
   console.log(`  Base candidates:   ${baseCandidates.length} -> ${baseCandPath}`)
 }
 
-main()
+main().catch(err => {
+  console.error(err)
+  process.exit(1)
+})

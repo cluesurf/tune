@@ -9,9 +9,17 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { spawnSync } from 'node:child_process'
+import { spawn, spawnSync } from 'node:child_process'
 import { parse } from 'csv-parse/sync'
-import { everyRoot, read as readTune, write as writeTune, type Root } from '../rule'
+import {
+  everyRoot,
+  fricMate,
+  kindOf,
+  lastOf,
+  read as readTune,
+  write as writeTune,
+  type Root,
+} from '../rule'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 export const V24_DIR = path.resolve(HERE, '../..')
@@ -774,6 +782,62 @@ export function loadVocab(): Vocab {
     }
   }
 
+  // Memoized v24 pair-doubt detector (mirrors book.ts so bare seams with rival cuts take the liquid joiner)
+  const activeByText = new Map<string, Root>(activeRoots.map(r => [r.text, r]))
+  const lengths = [...new Set(activeRoots.map(r => r.text.length))].sort((a, b) => a - b)
+  const shortest = lengths[0] ?? 3
+  const longest = lengths[lengths.length - 1] ?? 6
+
+  const pairsOf = (bare: string) => {
+    const out: Array<[Root, Root]> = []
+    const seen = new Set<string>()
+    const see = (x?: Root, y?: Root) => {
+      if (!x || !y) return
+      const key = `${x.text}|${y.text}`
+      if (seen.has(key)) return
+      if (writeTune([x, y]) !== bare) return
+      seen.add(key)
+      out.push([x, y])
+    }
+    for (let L = shortest; L <= Math.min(bare.length - shortest + 1, longest); L++) {
+      const x = activeByText.get(bare.slice(0, L))
+      if (x) {
+        see(x, activeByText.get(bare.slice(L)))
+        see(x, activeByText.get(bare.slice(L + 1)))
+        see(x, activeByText.get(lastOf(x.text) + bare.slice(L)))
+        if (bare[L] === 'w') {
+          const rest = bare.slice(L + 1)
+          const end = lastOf(x.text)
+          see(x, activeByText.get(end + rest))
+          const mate = fricMate(end)
+          if (mate) see(x, activeByText.get(mate + rest))
+        }
+      }
+      if (bare[L] !== 'w') continue
+      for (const c of [1, 2]) {
+        const at = L - c
+        if (at < 1) continue
+        if (bare[at] !== 'l' && bare[at] !== 'r') continue
+        const x2 = activeByText.get(bare.slice(0, at) + bare.slice(at + 1, L))
+        if (!x2) continue
+        const mate = fricMate(lastOf(x2.text))
+        if (mate) see(x2, activeByText.get(mate + bare.slice(L + 1)))
+      }
+    }
+    return out
+  }
+
+  const doubted = new Map<string, boolean>()
+  const doubt = (a: Root, b: Root) => {
+    const key = `${a.text}|${b.text}`
+    const had = doubted.get(key)
+    if (had !== undefined) return had
+    const forced = a.co.length > 2 || b.on.length > 2
+    const got = kindOf(a, b) === '' && !forced && pairsOf(a.text + b.text).length > 1
+    doubted.set(key, got)
+    return got
+  }
+
   const spellTune = (parts: string[]) => {
     const seq: Root[] = []
     for (const part of parts) {
@@ -781,8 +845,8 @@ export function loadVocab(): Vocab {
       if (!entry) return { form: '', unambiguous: false, readings: 0 }
       seq.push(entry.root)
     }
-    const form = writeTune(seq)
-    const readings = readTune(form, activeRoots, () => false, 2)
+    const form = writeTune(seq, doubt)
+    const readings = readTune(form, activeRoots, doubt, 2)
     const expected = seq.map(r => r.text).join(' ')
     const unambiguous = readings.length === 1 && readings[0].join(' ') === expected
     return { form, unambiguous, readings: readings.length }
@@ -807,8 +871,8 @@ export function resolveSingleWord(raw: string, vocab: Vocab): string | null {
   const stems: string[] = []
   if (clean.endsWith('ies') && clean.length > 4) stems.push(`${clean.slice(0, -3)}y`)
   if (clean.endsWith('ves') && clean.length > 4) stems.push(`${clean.slice(0, -3)}f`, `${clean.slice(0, -3)}fe`)
-  if (clean.endsWith('es') && clean.length > 3) stems.push(clean.slice(0, -2))
   if (clean.endsWith('s') && clean.length > 3) stems.push(clean.slice(0, -1))
+  if (clean.endsWith('es') && clean.length > 4) stems.push(clean.slice(0, -2))
   if (clean.endsWith('ing') && clean.length > 5) {
     const stem = clean.slice(0, -3)
     stems.push(stem, `${stem}e`)
@@ -1033,16 +1097,41 @@ export function hasFlag(flag: string): boolean {
   return process.argv.includes(flag)
 }
 
-export type LlmEngine = 'claude' | 'ollama' | 'seed'
+export type LlmEngine = 'agy' | 'claude' | 'ollama' | 'seed'
 
 export function callLlmText(opts: {
-  engine: 'claude' | 'ollama'
+  engine: 'agy' | 'claude' | 'ollama'
   model: string
   prompt: string
   system?: string
   timeoutMs?: number
 }): string {
   const timeoutMs = opts.timeoutMs ?? 90_000
+  if (opts.engine === 'agy') {
+    const agyBin =
+      process.env.AGY_BIN ||
+      (fs.existsSync('/opt/homebrew/bin/agy') ? '/opt/homebrew/bin/agy' : 'agy')
+    const fullPrompt = opts.system ? `${opts.system}\n\n${opts.prompt}` : opts.prompt
+    const args = [
+      '--model',
+      opts.model || 'gemini-4-carbon-low',
+      '--output-format',
+      'text',
+      '--disable-slash-commands',
+      '-p',
+      fullPrompt,
+    ]
+    const res = spawnSync(agyBin, args, {
+      encoding: 'utf8',
+      timeout: timeoutMs,
+      maxBuffer: 4 * 1024 * 1024,
+    })
+    if (res.error) throw res.error
+    if (res.status !== 0) {
+      throw new Error(`agy exited ${res.status}: ${(res.stderr || res.stdout || '').slice(0, 300)}`)
+    }
+    return (res.stdout ?? '').trim()
+  }
   if (opts.engine === 'claude') {
     const claudeBin =
       process.env.CLAUDE_BIN ||
@@ -1088,6 +1177,147 @@ export function callLlmText(opts: {
   const parsed = JSON.parse(res.stdout) as { response?: string; error?: string }
   if (parsed.error) throw new Error(`ollama error: ${parsed.error}`)
   return (parsed.response ?? '').trim()
+}
+
+export function callLlmTextAsync(opts: {
+  engine: 'agy' | 'claude' | 'ollama'
+  model: string
+  prompt: string
+  system?: string
+  timeoutMs?: number
+}): Promise<string> {
+  const timeoutMs = opts.timeoutMs ?? 120_000
+  return new Promise((resolve, reject) => {
+    let cmd = ''
+    let args: string[] = []
+    let stdinData = ''
+
+    if (opts.engine === 'agy') {
+      cmd =
+        process.env.AGY_BIN ||
+        (fs.existsSync('/opt/homebrew/bin/agy') ? '/opt/homebrew/bin/agy' : 'agy')
+      const fullPrompt = opts.system ? `${opts.system}\n\n${opts.prompt}` : opts.prompt
+      args = [
+        '--model',
+        opts.model || 'gemini-4-carbon-low',
+        '--output-format',
+        'text',
+        '--disable-slash-commands',
+        '-p',
+        fullPrompt,
+      ]
+      stdinData = ''
+    } else if (opts.engine === 'claude') {
+      cmd =
+        process.env.CLAUDE_BIN ||
+        (fs.existsSync('/Users/lancepollard/.local/bin/claude')
+          ? '/Users/lancepollard/.local/bin/claude'
+          : 'claude')
+      args = ['-p', '--model', opts.model || 'sonnet', '--output-format', 'text']
+      if (opts.system) args.push('--system-prompt', opts.system)
+      stdinData = opts.prompt
+    } else {
+      cmd = 'curl'
+      args = [
+        '-sS',
+        '-X',
+        'POST',
+        'http://127.0.0.1:11434/api/generate',
+        '-H',
+        'Content-Type: application/json',
+        '-d',
+        '@-',
+      ]
+      stdinData = JSON.stringify({
+        model: opts.model || 'qwen3.5:9b',
+        prompt: opts.system ? `${opts.system}\n\n${opts.prompt}` : opts.prompt,
+        stream: false,
+        options: { temperature: 0.2 },
+      })
+    }
+
+    const child = spawn(cmd, args, { stdio: ['pipe', 'pipe', 'pipe'] })
+    let out = ''
+    let err = ''
+    let done = false
+
+    const timer = setTimeout(() => {
+      if (done) return
+      done = true
+      child.kill('SIGTERM')
+      reject(new Error(`${opts.engine} timed out after ${timeoutMs}ms`))
+    }, timeoutMs)
+
+    child.stdout.on('data', chunk => {
+      out += String(chunk)
+    })
+    child.stderr.on('data', chunk => {
+      err += String(chunk)
+    })
+    child.on('error', e => {
+      if (done) return
+      done = true
+      clearTimeout(timer)
+      reject(e)
+    })
+    child.on('close', code => {
+      if (done) return
+      done = true
+      clearTimeout(timer)
+      if (code !== 0) {
+        reject(new Error(`${opts.engine} exited ${code}: ${(err || out).slice(0, 300)}`))
+        return
+      }
+      if (opts.engine === 'ollama') {
+        try {
+          const parsed = JSON.parse(out) as { response?: string; error?: string }
+          if (parsed.error) reject(new Error(`ollama error: ${parsed.error}`))
+          else resolve((parsed.response ?? '').trim())
+        } catch (e) {
+          reject(e)
+        }
+      } else {
+        resolve(out.trim())
+      }
+    })
+
+    child.stdin.write(stdinData)
+    child.stdin.end()
+  })
+}
+
+export async function runPool<T>(
+  tasks: T[],
+  concurrency: number,
+  worker: (task: T, index: number) => Promise<void>,
+): Promise<void> {
+  const limit = Math.max(1, concurrency)
+  let next = 0
+  const runners = Array.from({ length: Math.min(limit, tasks.length) }, async () => {
+    while (true) {
+      const idx = next++
+      if (idx >= tasks.length) break
+      await worker(tasks[idx], idx)
+    }
+  })
+  await Promise.all(runners)
+}
+
+export function extractJsonArray<T>(raw: string): T[] | null {
+  const stripped = raw
+    .replace(/<think>[\s\S]*?<\/think>/gi, '')
+    .replace(/```json\s*/gi, '')
+    .replace(/```/g, '')
+    .trim()
+  const start = stripped.indexOf('[')
+  const end = stripped.lastIndexOf(']')
+  if (start === -1 || end === -1 || end <= start) return null
+  try {
+    const parsed = JSON.parse(stripped.slice(start, end + 1))
+    return Array.isArray(parsed) ? (parsed as T[]) : null
+  } catch {
+    return null
+  }
 }
 
 export function extractJsonObject<T>(raw: string): T | null {

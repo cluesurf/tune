@@ -82,9 +82,26 @@ export function scoreCandidateDynamic(
   chosenById: Map<string, ScoreRecord>,
   traitMaps: Map<string, Map<string, number>>,
   weights: ScoreWeights,
+  holdersByWord?: Map<string, Set<string>>,
 ): { total: number; reuse: number; misfit: number } {
   const myTraits = traitMaps.get(profile.id) ?? new Map<string, number>()
   const marks = cand.name.slice(0, -1)
+
+  // Collect ONLY assigned items that share at least one word with cand.name (O(degree) instead of O(N))
+  let neighborIds: Iterable<string>
+  if (holdersByWord) {
+    const set = new Set<string>()
+    for (const w of cand.name) {
+      const holders = holdersByWord.get(w)
+      if (!holders) continue
+      for (const oid of holders) {
+        if (oid !== profile.id) set.add(oid)
+      }
+    }
+    neighborIds = set
+  } else {
+    neighborIds = chosenById.keys()
+  }
 
   // Dynamic reuse penalty (free family reuse when trait weight >= 0.5 and holders share the trait)
   let reuseSum = 0
@@ -92,8 +109,12 @@ export function scoreCandidateDynamic(
     const m = marks[i]
     const myWeight = myTraits.get(m) ?? cand.trait_weights[i] ?? 0.35
     let unrelated = 0
-    for (const [otherId, otherCand] of chosenById) {
+    const markHolders = holdersByWord ? holdersByWord.get(m) : undefined
+    const scanIds = markHolders ?? chosenById.keys()
+    for (const otherId of scanIds) {
       if (otherId === profile.id) continue
+      const otherCand = chosenById.get(otherId)
+      if (!otherCand) continue
       const otherMarks = otherCand.name.slice(0, -1)
       if (!otherMarks.includes(m)) continue
       const otherTraits = traitMaps.get(otherId) ?? new Map<string, number>()
@@ -107,8 +128,10 @@ export function scoreCandidateDynamic(
   // Dynamic misfit: |name_overlap - profile_overlap| across assigned items sharing any word
   let misfitSum = 0
   let misfitCount = 0
-  for (const [otherId, otherCand] of chosenById) {
+  for (const otherId of neighborIds) {
     if (otherId === profile.id) continue
+    const otherCand = chosenById.get(otherId)
+    if (!otherCand) continue
     const nOv = nameOverlap(cand.name, otherCand.name)
     if (nOv === 0) continue
     const otherTraits = traitMaps.get(otherId) ?? new Map<string, number>()
@@ -161,6 +184,20 @@ export function solveAssignment(
   const usedNames = new Map<string, string>() // nameKey -> itemId
   const lockedIds = new Set<string>()
   const rounds: string[] = []
+  const holdersByWord = new Map<string, Set<string>>()
+  const indexItem = (id: string, words: string[]) => {
+    for (const w of words) {
+      let set = holdersByWord.get(w)
+      if (!set) {
+        set = new Set<string>()
+        holdersByWord.set(w, set)
+      }
+      set.add(id)
+    }
+  }
+  const unindexItem = (id: string, words: string[]) => {
+    for (const w of words) holdersByWord.get(w)?.delete(id)
+  }
 
   // Step 0: Lock shared hand-pinned compounds from deck/code/base/word/compound.csv
   if (!ignorePins) {
@@ -189,6 +226,7 @@ export function solveAssignment(
       chosenById.set(p.id, rec)
       keptById.set(p.id, [rec])
       usedNames.set(key, p.id)
+      indexItem(p.id, rec.name)
       lockedIds.add(p.id)
     }
   }
@@ -204,7 +242,7 @@ export function solveAssignment(
     const ranked = list
       .map(c => ({
         c,
-        dyn: scoreCandidateDynamic(c, p, chosenById, traitMaps, weights),
+        dyn: scoreCandidateDynamic(c, p, chosenById, traitMaps, weights, holdersByWord),
       }))
       .sort((a, b) => b.dyn.total - a.dyn.total || a.c.name.join(' ').localeCompare(b.c.name.join(' ')))
 
@@ -217,21 +255,27 @@ export function solveAssignment(
     if (pick) {
       chosenById.set(p.id, pick.c)
       usedNames.set(pick.c.name.join(' '), p.id)
+      indexItem(p.id, pick.c.name)
       greedyAssigned++
     }
   }
   rounds.push(`Pass 1 (greedy): ${greedyAssigned} assigned, ${ordered.length - chosenById.size} unassigned`)
 
-  // Pass 2: Repair rounds until a full round makes 0 swaps
+  // Pass 2: Repair rounds optimizing the EXACT global objective over all affected neighbors
+  // (strict monotonic ascent guarantees convergence to 0 swaps with zero 2-cycles).
   const familiarityWeight = (id: string) => Math.max(0.25, profileById.get(id)?.known ?? 0.5)
-  const pairScore = (idA: string, idB: string) => {
-    const pA = profileById.get(idA)!
-    const pB = profileById.get(idB)!
-    const cA = chosenById.get(idA)!
-    const cB = chosenById.get(idB)!
-    const sA = scoreCandidateDynamic(cA, pA, chosenById, traitMaps, weights).total
-    const sB = scoreCandidateDynamic(cB, pB, chosenById, traitMaps, weights).total
-    return familiarityWeight(idA) * sA + familiarityWeight(idB) * sB
+
+  const subsetScore = (ids: Set<string>) => {
+    let sum = 0
+    for (const id of ids) {
+      const p = profileById.get(id)
+      const c = chosenById.get(id)
+      if (!p || !c) continue
+      sum +=
+        familiarityWeight(id) *
+        scoreCandidateDynamic(c, p, chosenById, traitMaps, weights, holdersByWord).total
+    }
+    return sum
   }
 
   for (let round = 1; round <= 20; round++) {
@@ -256,7 +300,6 @@ export function solveAssignment(
     const triedPairs = new Set<string>()
     for (const ids of contendersByToken.values()) {
       if (ids.length < 2) continue
-      // Cap bucket fanout so repair stays fast
       const slice = ids.slice(0, 12)
       for (let i = 0; i < slice.length; i++) {
         for (let j = i + 1; j < slice.length; j++) {
@@ -270,14 +313,13 @@ export function solveAssignment(
           const origB = chosenById.get(idB)!
           const origKeyA = origA.name.join(' ')
           const origKeyB = origB.name.join(' ')
-          const before = pairScore(idA, idB)
 
-          let bestScore = before
+          let bestGain = 1e-4
           let bestA = origA
           let bestB = origB
 
-          const keptA = (keptById.get(idA) ?? [origA]).slice(0, 6)
-          const keptB = (keptById.get(idB) ?? [origB]).slice(0, 6)
+          const keptA = (keptById.get(idA) ?? [origA]).slice(0, 5)
+          const keptB = (keptById.get(idB) ?? [origB]).slice(0, 5)
 
           for (const candA of keptA) {
             const keyA = candA.name.join(' ')
@@ -291,25 +333,48 @@ export function solveAssignment(
               if (ownerB && ownerB !== idA && ownerB !== idB) continue
               if (keyA === origKeyA && keyB === origKeyB) continue
 
+              // Collect EVERY item whose dynamic score can change from this swap
+              const affected = new Set<string>([idA, idB])
+              for (const w of [...origA.name, ...origB.name, ...candA.name, ...candB.name]) {
+                for (const other of holdersByWord.get(w) ?? []) affected.add(other)
+              }
+
+              const before = subsetScore(affected)
+              unindexItem(idA, origA.name)
+              unindexItem(idB, origB.name)
               chosenById.set(idA, candA)
               chosenById.set(idB, candB)
-              const after = pairScore(idA, idB)
-              if (after > bestScore + 1e-4) {
-                bestScore = after
+              indexItem(idA, candA.name)
+              indexItem(idB, candB.name)
+              const after = subsetScore(affected)
+              unindexItem(idA, candA.name)
+              unindexItem(idB, candB.name)
+              chosenById.set(idA, origA)
+              chosenById.set(idB, origB)
+              indexItem(idA, origA.name)
+              indexItem(idB, origB.name)
+
+              const gain = after - before
+              if (gain > bestGain) {
+                bestGain = gain
                 bestA = candA
                 bestB = candB
               }
             }
           }
 
-          // Commit best pair (or restore originals)
-          chosenById.set(idA, bestA)
-          chosenById.set(idB, bestB)
           if (bestA !== origA || bestB !== origB) {
+            unindexItem(idA, origA.name)
+            unindexItem(idB, origB.name)
             usedNames.delete(origKeyA)
             usedNames.delete(origKeyB)
+
+            chosenById.set(idA, bestA)
+            chosenById.set(idB, bestB)
             usedNames.set(bestA.name.join(' '), idA)
             usedNames.set(bestB.name.join(' '), idB)
+            indexItem(idA, bestA.name)
+            indexItem(idB, bestB.name)
             swaps++
           }
         }
@@ -328,7 +393,7 @@ export function solveAssignment(
   for (const p of ordered) {
     const c = chosenById.get(p.id)
     if (!c) continue
-    const dyn = scoreCandidateDynamic(c, p, chosenById, traitMaps, weights)
+    const dyn = scoreCandidateDynamic(c, p, chosenById, traitMaps, weights, holdersByWord)
     const tune = vocab.spellTune(c.name)
     totalWeightedScore += familiarityWeight(p.id) * dyn.total
 
