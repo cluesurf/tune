@@ -15,8 +15,8 @@ describe('v24 compound naming pilot invariants', () => {
   const kinds = loadKinds()
   const sharedPins = loadSharedPins(vocab)
 
-  it('loads all 3,739 seated Tune v24 bases and verified kind.csv heads', () => {
-    expect(vocab.byConcept.size).toBe(3739)
+  it('loads all 3,756 seated Tune v24 bases and verified kind.csv heads', () => {
+    expect(vocab.byConcept.size).toBe(3756)
     expect(kinds.size).toBeGreaterThanOrEqual(180)
     for (const k of kinds.keys()) {
       expect(vocab.byConcept.has(k)).toBe(true)

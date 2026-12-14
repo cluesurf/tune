@@ -137,8 +137,8 @@ export const CODA_TWO = [
     'sk sp st tx zb zd zg ' +
     'ndj ntx qkc ' +
     // The voiced halves of pairs the list already had, plus the two
-    // liquid-nasal codas. `lv` answers `lf`, `gd` answers `kt`.
-    'gd kt rm rn lv'
+    // liquid-nasal codas. `lv` answers `lf`, `gd` answers `kt`, `ld` answers `lt`.
+    'gd kt rm rn lv ld'
   ).split(' '),
   ...more('V17_ADD_CODA'),
 ]

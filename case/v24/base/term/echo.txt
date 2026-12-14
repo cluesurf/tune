@@ -2,6 +2,7 @@ english    ipa          form        shape  state                 uses  head
 sound      saʊnd        saund       CDCC   free                   192   153
 cloth      klɔːθ        kloc        CCVC   free                    61    51
 land       lænd         land        CVCC   free                    64    43
+lead       lɛd          led         CVC    free                    56    43
 sign       saɪn         sain        CDC    free                    52    40
 plant      plænt        plant       CCVCC  free                    66    34
 house      haʊs         haus        CDC    free                    37    29
@@ -10,6 +11,7 @@ drink      dɹɪŋk        driqk       CCVCC  free                    42    26
 mind       maɪnd        maind       CDCC   free                    46    25
 ground     ɡɹaʊnd       graund      CCDCC  free                    34    23
 base       beɪs         bes         CVC    free                    27    24
+bone       boʊn         bon         CVC    free                    26    20
 wind       wɪnd         wind        CVCC   free                    32    17
 tube       tuːb         tub         CVC    free                    28    15
 gas        ɡæs          gas         CVC    free                    22    15
@@ -18,6 +20,7 @@ foot       fʊt          fut         CVC    free                    30    12
 bright     bɹaɪt        brait       CCDC   free                    28    11
 dog        dɔːɡ         dog         CVC    free                    19    12
 dish       dɪʃ          dix         CVC    free                    14    13
+pot        pɑːt         pat         CVC    free                    14    13
 ring       ɹɪŋ          riq         CVC    free                    19    10
 shout      ʃaʊt         xaut        CDC    free                    11     9
 chain      tʃeɪn        txen        CCVC   free                    12     8
@@ -29,16 +32,21 @@ fruit      fɹuːt        frut        CCVC   free                    11     6
 grass      ɡɹæs         gras        CCVC   free                    14     5
 dress      dɹɛs         dres        CCVC   free                     9     6
 floor      flɔːɹ        flor        CCVC   free                     9     6
+cap        kæp          kap         CVC    free                     7     6
 juice      dʒuːs        djus        CCVC   free                     7     6
 root       ruːt         rut         CVC    free                     6     6
 mound      maʊnd        maund       CDCC   free                     5     5
+cup        kʌp          kap         CVC    free                     8     4
 train      tɹeɪn        tren        CCVC   free                     8     4
 flame      fleɪm        flem        CCVC   free                     7     4
 town       taʊn         taun        CDC    free                     7     4
 paint      peɪnt        pent        CVCC   free                     6     4
 gauge      ɡeɪdʒ        gedj        CVCC   free                     5     4
+pin        pɪn          pin         CVC    free                     9     3
 snake      sneɪk        snek        CCVC   free                     5     4
 clock      klɑːk        klak        CCVC   free                     4     4
+nut        nʌt          nat         CVC    free                     5     3
+sauce      sɔːs         sos         CVC    free                     4     3
 spine      spaɪn        spain       CCDC   free                     7     2
 tooth      tuːθ         tuc         CVC    free                     7     2
 mask       mæsk         mask        CVCC   free                     5     2
@@ -58,17 +66,20 @@ sand       sænd         sand        CVCC   free                     7     0
 breeze     bɹiːz        briz        CCVC   free                     2     1
 corn       kɔːɹn        korn        CVCC   free                     2     1
 mouse      maʊs         maus        CDC    free                     2     1
+palm       pɑːm         pam         CVC    free                     2     1
 skull      skʌl         skal        CCVC   free                     2     1
 chant      tʃænt        txant       CCVCC  free                     1     1
 gem        dʒɛm         djem        CCVC   free                     1     1
+gum        ɡʌm          gam         CVC    free                     5     0
 haze       heɪz         hez         CVC    free                     1     1
+lake       leɪk         lek         CVC    free                     1     1
 peach      piːtʃ        pitx        CVCC   free                     1     1
 pool       puːl         pul         CVC    free                     1     1
 spade      speɪd        sped        CCVC   free                     1     1
 plain      pleɪn        plen        CCVC   free                     4     0
+noon       nuːn         nun         CVC    free                     3     0
 sink       sɪŋk         siqk        CVCC   free                     3     0
 swamp      swɑːmp       swamp       CCVCC  free                     3     0
-bean       biːn         bin         CVC    free                     2     0
 bruise     bɹuːz        bruz        CCVC   free                     1     0
 cheek      tʃiːk        txik        CCVC   free                     1     0
 dusk       dʌsk         dask        CVCC   free                     1     0
@@ -210,17 +221,14 @@ shin       ʃɪn          xin         CVC    crowded                  0     0
 tide       taɪd         taid        CDC    crowded                  0     0
 valve      vælv         valv        CVCC   crowded                  0     0
 vine       vaɪn         vain        CDC    crowded                  0     0
-zinc       zɪŋk         ziqk        CVCC   crowded                  0     0
 tool       tuːl         tul         CVC    held by tool           121   110
 light      laɪt         lait        CDC    held by light_weight   199    68
 path       pæθ          pac         CVC    held by path            75    67
-lead       lɛd          led         CVC    held by threshold       56    43
 room       ɹuːm         rum         CVC    held by realm           46    43
-name       neɪm         nem         CVC    held by minimum         56    39
+name       neɪm         nem         CVC    held by name            56    39
 case       keɪs         kes         CVC    held by exist           32    30
 home       hoʊm         hom         CVC    held by home            39    25
 face       feɪs         fes         CVC    held by face            35    21
-bone       boʊn         bon         CVC    held by exit            26    20
 seed       siːd         sid         CVC    held by seed            34    18
 bed        bɛd          bed         CVC    held by separate        36    15
 rock       ɹɑːk         rak         CVC    held by rock            25    14
@@ -228,42 +236,34 @@ sun        sʌn          san         CVC    held by sun             59     4
 wave       weɪv         wev         CVC    held by wave            25    11
 leaf       liːf         lif         CVC    held by leaf            20    12
 tone       toʊn         ton         CVC    held by contain         15    13
-pot        pɑːt         pat         CVC    held by passive         14    13
 wood       wʊd          wud         CVC    held by would           34     7
 wall       wɔːl         wol         CVC    held by we              17    10
 rain       ɹeɪn         ren         CVC    held by relate          12     7
 bread      bɹɛd         bred        CCVC   held by braid           14     6
 map        mæp          map         CVC    held by map             13     6
 shop       ʃɑːp         xap         CVC    held by chip             9     6
-cap        kæp          kap         CVC    held by tangent          7     6
 net        nɛt          net         CVC    held by network         11     4
 dream      dɹiːm        drim        CCVC   held by dream            9     4
-cup        kʌp          kap         CVC    held by tangent          8     4
-pin        pɪn          pin         CVC    held by purple           9     3
 tongue     tʌŋ          taq         CVC    held by way              5     4
 nose       noʊz         noz         CVC    held by nose             9     2
-nut        nʌt          nat         CVC    held by amount           5     3
-sauce      sɔːs         sos         CVC    held by possible         4     3
 hall       hɔːl         hol         CVC    held by whole            3     3
 vein       veɪn         ven         CVC    held by event            6     2
 door       dɔːɹ         dor         CVC    held by order            9     1
 pan        pæn          pan         CVC    held by span             5     2
 mud        mʌd          mad         CVC    held by model            8     1
-gate       ɡeɪt         get         CVC    held by gate             3     2
+gate       ɡeɪt         get         CVC    held by get              3     2
 moon       muːn         mun         CVC    held by intuition        7     1
 wool       wʊl          wul         CVC    held by will             3     1
-palm       pɑːm         pam         CVC    held by parallel         2     1
 tin        tɪn          tin         CVC    held by out              2     1
-gum        ɡʌm          gam         CVC    held by gain             5     0
-lake       leɪk         lek         CVC    held by select           1     1
 soap       soʊp         sop         CVC    held by stop             5     0
 sole       soʊl         sol         CVC    held by soul             1     1
-noon       nuːn         nun         CVC    held by union            3     0
+bean       biːn         bin         CVC    held by exit             2     0
 hip        hɪp          hip         CVC    held by group            2     0
 lamb       læm          lam         CVC    held by lack             1     0
 rat        ræt          rat         CVC    held by rate             0     0
 soot       sʊt          sut         CVC    held by past             0     0
 tar        tɑːɹ         tar         CVC    held by target           0     0
+zinc       zɪŋk         ziqk        CVCC   held by zinc             0     0
 word       wɜːɹd        werd               refused                110    86
 measure    ˈmɛʒəɹ       mejar              refused                 95    84
 body       ˈbɑːdi       badi               refused                109    48
@@ -354,6 +354,7 @@ stomach    ˈstʌmək      stamak             refused                 12     3
 seal       siːl         sil                refused                  7     4
 signal     ˈsɪɡnəl      signal             refused                 11     3
 table      ˈteɪbəl      tebal              refused                  7     4
+memory     ˈmɛmɚi       memeri             refused                 14     2
 screen     skɹiːn       skrin              refused                  6     4
 symbol     ˈsɪmbəl      simbal             refused                 10     3
 gold       ɡoʊld        gold               refused                  9     3
@@ -605,3 +606,4 @@ weasel     ˈwiːzəl      wizal              refused                  0     0
 whale      weɪl         wel                refused                  0     0
 whisper    ˈwɪspəɹ      wispar             refused                  0     0
 wolf       wʊlf         wulf               refused                  0     0
+quartz     kwɔːɹts      kworts             refused                  0     0

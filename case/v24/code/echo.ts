@@ -70,14 +70,20 @@ const OUT = resolve(here, '../base/term')
  * written in whatever order reads best.
  */
 const SOUND: Record<string, string> = {
-  /** the two diphthongs v17 carries */
+  /** the three diphthongs v24 carries (IPA + CMUdict glide spellings) */
   aɪ: 'ai',
+  aj: 'ai',
   aʊ: 'au',
+  aw: 'au',
+  ɔɪ: 'oi',
+  ɔj: 'oi',
+  oj: 'oi',
 
-  /** vowels, every length mark dropped */
+  /** vowels, every length mark dropped (including CMUdict ej/ow/r-colored) */
   iː: 'i',
   ɪ: 'i',
   eɪ: 'e',
+  ej: 'e',
   e: 'e',
   ɛ: 'e',
   æ: 'a',
@@ -87,8 +93,11 @@ const SOUND: Record<string, string> = {
   ə: 'a',
   ɜː: 'e',
   ɜ: 'e',
+  ɝ: 'er',
+  ɚ: 'er',
   oʊ: 'o',
   əʊ: 'o',
+  ow: 'o',
   ɔː: 'o',
   ɔ: 'o',
   ɒ: 'o',
@@ -154,6 +163,244 @@ export function ipaToTune(ipa: string): string | null {
     out += SOUND[hit]
     at += hit.length
   }
+  return out
+}
+
+const VOWEL_RE = /(ai|au|oi|[ieaou])/g
+
+const NEAR_VOWEL: Record<string, string[]> = {
+  i: ['i', 'e', 'ai'],
+  e: ['e', 'i', 'a'],
+  a: ['a', 'o', 'e', 'au'],
+  o: ['o', 'a', 'u', 'oi'],
+  u: ['u', 'o', 'au'],
+  ai: ['ai', 'a', 'i'],
+  au: ['au', 'a', 'o', 'u'],
+  oi: ['oi', 'o', 'i'],
+}
+
+const NEAR_CONS: Record<string, string[]> = {
+  p: ['p', 'b', 'f'],
+  b: ['b', 'p', 'v'],
+  t: ['t', 'd', 'c'],
+  d: ['d', 't', 'C'],
+  k: ['k', 'g', 'q'],
+  g: ['g', 'k'],
+  f: ['f', 'v', 'p'],
+  v: ['v', 'f', 'b'],
+  s: ['s', 'z', 'x', 'c'],
+  z: ['z', 's', 'j'],
+  x: ['x', 's', 'tx'],
+  j: ['j', 'z', 'dj'],
+  m: ['m', 'n'],
+  n: ['n', 'm', 'q'],
+  q: ['q', 'n', 'k'],
+  l: ['l', 'r'],
+  r: ['r', 'l'],
+  h: ['h', 'k'],
+  w: ['w', 'v'],
+  y: ['y', 'l'],
+  c: ['c', 's', 't'],
+  C: ['C', 'z', 'd'],
+}
+
+function ipaToRawTune(ipa: string): string {
+  let out = ''
+  let at = 0
+  while (at < ipa.length) {
+    if (SKIP.has(ipa[at])) {
+      at += 1
+      continue
+    }
+    const hit = KEYS.find(key => ipa.startsWith(key, at))
+    if (!hit) {
+      at += 1
+      continue
+    }
+    out += SOUND[hit]
+    at += hit.length
+  }
+  return out
+}
+
+function extractSyllables(
+  raw: string,
+): Array<{ on: string; nuc: string; co: string }> {
+  const matches = [...raw.matchAll(VOWEL_RE)]
+  if (!matches.length) return []
+  const out: Array<{ on: string; nuc: string; co: string }> = []
+  for (let i = 0; i < matches.length; i++) {
+    const m = matches[i]!
+    const nuc = m[0]
+    const vStart = m.index!
+    const vEnd = vStart + nuc.length
+    const prevEnd =
+      i === 0 ? 0 : matches[i - 1]!.index! + matches[i - 1]![0].length
+    const nextStart =
+      i + 1 < matches.length ? matches[i + 1]!.index! : raw.length
+    out.push({
+      on: raw.slice(prevEnd, vStart),
+      nuc,
+      co: raw.slice(vEnd, nextStart),
+    })
+  }
+  return out
+}
+
+/**
+ * Ranked English-sound 1-syllable Tune approximations for a concept:
+ *   tier 1  exact full-word IPA echo (`kold`, `blak`, `grin`, `smok`)
+ *   tier 2  exact stressed or opening syllable (`gran`, `grav`, `klor`, `kitx`)
+ *   tier 3  consonant-skeleton compression & metathesis (`pros`, `prim`, `slit`, `fros`, `plit`, `sond`, `laum`)
+ *   tier 4  single-sound vowel or coda tweak (`haut`, `trauk`, `dreg`, `plon`)
+ */
+export function approxCandidates(
+  concept: string,
+  ipa: string | undefined,
+  legal: Set<string>,
+): Array<{ form: string; tier: number }> {
+  const word = concept.split('_')[0] ?? concept
+  const raw = ipa
+    ? ipaToRawTune(ipa)
+    : word
+        .toLowerCase()
+        .replace(/ch/g, 'tx')
+        .replace(/sh/g, 'x')
+        .replace(/th/g, 'c')
+        .replace(/ng/g, 'q')
+        .replace(/ph/g, 'f')
+        .replace(/ck/g, 'k')
+        .replace(/qu/g, 'kw')
+        .replace(/c(?=[eiy])/g, 's')
+        .replace(/c/g, 'k')
+  if (!raw) return []
+
+  const seen = new Set<string>()
+  const out: Array<{ form: string; tier: number }> = []
+  const add = (f: string, tier: number) => {
+    if (!f || seen.has(f) || !legal.has(f)) return
+    seen.add(f)
+    out.push({ form: f, tier })
+  }
+
+  // Tier 1: exact full-word echo
+  add(raw, 1)
+
+  const syls = extractSyllables(raw)
+  if (!syls.length) return out
+
+  let stressIdx = 0
+  if (ipa && ipa.includes('ˈ')) {
+    const before = ipaToRawTune(ipa.split('ˈ')[0] ?? '')
+    const bCount = [...before.matchAll(VOWEL_RE)].length
+    if (bCount < syls.length) stressIdx = bCount
+  }
+
+  const targets =
+    stressIdx > 0 ? [syls[stressIdx]!, syls[0]!] : [syls[0]!]
+
+  // Tier 2: stressed or opening syllable clip
+  for (const s of targets) {
+    const onCands = [
+      s.on,
+      s.on.slice(-2),
+      s.on.slice(-1),
+      s.on.slice(0, 2),
+      s.on.slice(0, 1),
+    ].filter(Boolean)
+    const coCands = [
+      s.co,
+      s.co.slice(0, 2),
+      s.co.slice(0, 1),
+      s.co.slice(-2),
+      s.co.slice(-1),
+    ].filter(Boolean)
+    for (const o of onCands) {
+      for (const c of coCands) {
+        add(o + s.nuc + c, 2)
+      }
+    }
+  }
+
+  // Tier 3: consonant-skeleton compression across syllables + liquid metathesis
+  if (syls.length >= 2) {
+    const s0 = syls[0]!
+    const s1 = syls[1]!
+    if (s0.on && s0.co) {
+      const midC = s0.co[0]!
+      const endC = s1.co[0] ?? s0.co.slice(-1)
+      add(s0.on + midC + s0.nuc + endC, 3)
+      add(s0.on + midC + s1.nuc + endC, 3)
+      add(s0.on + s0.nuc + midC + endC, 3)
+      add(s0.on + s0.nuc + s1.co.slice(0, 2), 3)
+      add(s0.on + s0.nuc + s1.co.slice(0, 1), 3)
+      // Keep onset + vowel + nasal/liquid + second consonant (e.g. sodium -> sond, calcium -> kalk)
+      if (s1.co) {
+        add(s0.on + s0.nuc + 'n' + s0.co[0], 3)
+        add(s0.on + s0.nuc + 'l' + s1.co[0], 3)
+      }
+    }
+    // Vowel-initial words (e.g. aluminum -> lum/laum, island -> land, orange -> randj)
+    if (!s0.on && s0.co) {
+      add(s0.co.slice(-1) + s1.nuc + s1.co.slice(0, 2), 3)
+      add(s0.co.slice(-1) + s1.nuc + s1.co.slice(0, 1), 3)
+      add(s0.co.slice(0, 1) + s0.nuc + s1.co.slice(0, 1), 3)
+      add(s0.co.slice(-1) + 'au' + s1.co.slice(0, 1), 3)
+    }
+  }
+  // Liquid metathesis for banned il/ir/el/er/ul/ur (`silt -> slit`, `film -> flim`)
+  if (
+    syls[0] &&
+    syls[0].co.length >= 2 &&
+    (syls[0].co[0] === 'l' || syls[0].co[0] === 'r')
+  ) {
+    const s0 = syls[0]
+    add(s0.on + s0.co[0] + s0.nuc + s0.co.slice(1), 3)
+  }
+  // Liquid-onset expansion for 3-letter concrete nouns (e.g. `peat -> plit`)
+  if (syls[0] && syls[0].on.length === 1 && syls[0].co.length === 1) {
+    const s0 = syls[0]
+    add(s0.on + 'l' + s0.nuc + s0.co, 3)
+    add(s0.on + 'r' + s0.nuc + s0.co, 3)
+  }
+
+  // Open-syllable closure for English words ending in a vowel (`blue -> blus/blud`, `gray -> gres/gred`, `show -> xov/xos`, `snow -> snos`)
+  if (syls[0] && syls[0].on && !syls[0].co) {
+    const s0 = syls[0]
+    for (const endC of ['s', 'v', 'n', 'm', 'd', 'l', 'k', 'r', 'z', 't', 'f', 'g']) {
+      add(s0.on + s0.nuc + endC, 3)
+    }
+  }
+  // Common orthographic stop/cluster cues (`calcium -> kalk`, `phosphorus -> fosp/fost`)
+  if (syls.length >= 2 && syls[0] && syls[0].on && syls[0].co) {
+    const s0 = syls[0]
+    if (s0.co.startsWith('l') && word.includes('c')) add(s0.on + s0.nuc + 'lk', 3)
+    if (s0.co.startsWith('sf')) {
+      add(s0.on + 'o' + 'sp', 3)
+      add(s0.on + 'o' + 'st', 3)
+      add(s0.on + s0.nuc + 'sp', 3)
+      add(s0.on + s0.nuc + 'st', 3)
+    }
+  }
+
+  // Tier 4: near-vowel / near-coda approximation
+  for (const s of targets) {
+    const o = s.on.slice(0, 2) || s.on
+    const o1 = s.on.slice(0, 1)
+    const c1 = s.co.slice(0, 1)
+    const c2 = s.co.slice(0, 2)
+    for (const v of NEAR_VOWEL[s.nuc] ?? [s.nuc]) {
+      if (o && c2) add(o + v + c2, 4)
+      if (o && c1) add(o + v + c1, 4)
+      if (o1 && c2) add(o1 + v + c2, 4)
+      if (o1 && c1) add(o1 + v + c1, 4)
+      for (const nc of NEAR_CONS[c1] ?? []) {
+        if (o && nc) add(o + v + nc, 4)
+        if (o1 && nc) add(o1 + v + nc, 4)
+      }
+    }
+  }
+
   return out
 }
 

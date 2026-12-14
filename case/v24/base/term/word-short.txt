@@ -436,7 +436,6 @@ general                   pinned                      pinned at three sounds    
 heaven                    pinned                      pinned at three sounds        noun            7     0
 universe                  pinned                      pinned at three sounds        noun            3     1
 compare                   pinned                      pinned at three sounds        noun            2     1
-inhale                    pinned                      pinned at three sounds        verb            2     1
 nest                      pinned                      pinned at three sounds        noun            2     1
 select                    pinned                      pinned at three sounds        adjective       2     1
 specific                  pinned                      pinned at three sounds        adjective       2     1
@@ -502,7 +501,6 @@ boundary                  pinned                      pinned at three sounds    
 border                    pinned                      pinned at three sounds                        0     0
 cosine                    pinned                      pinned at three sounds                        0     0
 capability                pinned                      pinned at three sounds                        0     0
-exhale                    pinned                      pinned at three sounds                        0     0
 pole                      pinned                      pinned at three sounds        noun            7     6
 choose                    pinned                      pinned at three sounds        verb           13     4
 sine                      pinned                      pinned at three sounds                        0     0

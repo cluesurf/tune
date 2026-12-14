@@ -29,7 +29,7 @@ import { dirname, resolve } from 'path'
 import { fileURLToPath } from 'url'
 
 import { inTuneOrder } from '../../v16/code/order'
-import { ipaToTune } from './echo'
+import { approxCandidates, ipaToTune } from './echo'
 import { ceiling, everyRoot } from './rule'
 
 const here = dirname(fileURLToPath(import.meta.url))
@@ -283,19 +283,119 @@ try {
  * a speaker who meets `horn` for horn has nothing to learn. So the
  * echoes are computed first and seated alongside the pins.
  */
-const wantEcho = new Set<string>()
-for (const one of everyRoot()) {
-  // Only forms some concept actually wants are worth crowding for.
-  wantEcho.add(one.text)
+/**
+ * 3-LETTER (CVC) PRIORITY TIERS:
+ * Prime 3-letter CVC slots are reserved strictly for:
+ *   1. Actual Term language 4-letter keywords
+ *   2. Esoteric/spiritual insight, Vibe Theory, and experiential concepts
+ *   3. Base math operations and core programming primitives
+ *   4. Heavy compound-building heads and `word-short.txt`
+ * Low-load concrete nouns (like `peat`, `sodium`, `aluminum`, `gravel`) take
+ * 4-letter+ English-sound approximations and never consume a 3-letter slot.
+ */
+const TERM_KEYWORDS = new Set([
+  'back', 'base', 'bind', 'boot', 'call', 'case', 'code', 'deck', 'dock',
+  'down', 'find', 'fork', 'form', 'fuse', 'halt', 'hash', 'have', 'head',
+  'hold', 'hole', 'hook', 'host', 'kink', 'like', 'link', 'list', 'load',
+  'loan', 'make', 'mark', 'mask', 'mesh', 'mill', 'mine', 'mint', 'miss',
+  'must', 'name', 'next', 'note', 'open', 'read', 'role', 'rule', 'rune',
+  'save', 'seat', 'send', 'show', 'sift', 'size', 'slot', 'stem', 'suit',
+  'sure', 'take', 'task', 'term', 'test', 'text', 'tick', 'tree', 'turn',
+  'view', 'wait', 'walk', 'wear', 'zone',
+])
+
+const ESOTERIC_EXPERIENTIAL = new Set([
+  // Esoteric, spiritual, contemplative insight
+  'abyss', 'altar', 'angel', 'ash', 'aura', 'awe', 'bell', 'birth', 'bless',
+  'bliss', 'candle', 'chant', 'clear', 'curse', 'deep', 'demon', 'destiny',
+  'echo', 'ember', 'essence', 'faith', 'fate', 'fear', 'flame', 'flute',
+  'fortune', 'ghost', 'grace', 'grief', 'harmony', 'heal', 'heart', 'holy',
+  'hope', 'incense', 'insight', 'joy', 'light', 'lotus', 'love', 'luck',
+  'magic', 'meditate', 'miracle', 'mirror', 'mystery', 'myth', 'nectar',
+  'oath', 'omen', 'oracle', 'portal', 'pray', 'prophecy', 'pure', 'ritual',
+  'sacred', 'secret', 'shadow', 'shrine', 'sleep', 'spark', 'spell', 'spiral',
+  'still', 'subtle', 'symbol', 'temple', 'trance', 'trust', 'veil', 'vision',
+  'vital', 'vow', 'worship',
+  // Vibe Theory, sensory, & inner experiential primitives
+  'weave', 'feel', 'touch', 'taste', 'smell', 'hear', 'look', 'watch',
+  'think', 'wish', 'hate', 'sad', 'anger', 'mood', 'pulse', 'glow', 'shine',
+  'hum', 'ring', 'loud', 'warm', 'cool', 'hot', 'cold', 'heavy', 'sharp',
+  'smooth', 'rough', 'soft', 'hard', 'sweet', 'sour', 'bitter', 'free',
+  'raw', 'wild', 'gentle', 'kind',
+])
+
+const MATH_PROGRAMMING = new Set([
+  // Base math operations & structures
+  'add', 'subtract', 'multiply', 'divide', 'sum', 'ratio', 'angle', 'curve',
+  'arc', 'circle', 'sphere', 'grid', 'plane', 'slope', 'prime', 'equal',
+  'plus', 'minus', 'count', 'scale', 'range', 'bound', 'square', 'cube',
+  'area', 'mass', 'half', 'average', 'factor', 'degree', 'radius', 'chord',
+  'vector', 'matrix', 'tensor', 'set', 'pair', 'graph', 'norm', 'phase',
+  'spin', 'shift', 'fold', 'slice', 'join', 'split', 'cut',
+  // Core programming & logic primitives
+  'loop', 'push', 'pop', 'pull', 'pass', 'pipe', 'pack', 'port', 'rank',
+  'sort', 'skip', 'swap', 'sync', 'wrap', 'lock', 'seal', 'site', 'flag',
+  'file', 'wire', 'string', 'array', 'stack', 'queue', 'cache', 'index',
+  'query', 'parse', 'print', 'build', 'check', 'trace', 'trim', 'copy',
+  'guard', 'catch', 'throw', 'yield', 'log', 'bug', 'fix', 'patch', 'diff',
+  'branch', 'tag', 'scope', 'frame', 'layer', 'level', 'stage', 'mode',
+  'law', 'proof', 'claim', 'fact', 'guess', 'clock', 'delay', 'speed',
+  'cost', 'loss', 'noise', 'signal',
+])
+
+const cvcTierOf = (one: Seat): number => {
+  if (TERM_KEYWORDS.has(one.term)) return 0
+  if (ESOTERIC_EXPERIENTIAL.has(one.term)) return 1
+  if (MATH_PROGRAMMING.has(one.term)) return 2
+  if (one.short || one.head >= 8) return 3
+  return 4
 }
 
-const legal = new Set(wantEcho)
-wantEcho.clear()
+const legal = new Set(everyRoot().map(one => one.text))
+const approxMap = new Map<string, Array<{ form: string; tier: number }>>()
 for (const [concept] of seat) {
-  const said = sound.get(concept)
-  if (!said) continue
-  const form = ipaToTune(said)
-  if (form && legal.has(form)) wantEcho.add(form)
+  if (pinned.has(concept)) continue
+  const baseWord = concept.split('_')[0] ?? concept
+  const said = sound.get(concept) ?? sound.get(baseWord)
+  approxMap.set(concept, approxCandidates(concept, said, legal))
+}
+
+// Compute the exact set of concepts that earn a 3-letter CVC slot (top ~754 unpinned)
+const unpinnedByCvcPriority = [...seat.values()]
+  .filter(one => !pinned.has(one.term))
+  .sort(
+    (a, b) =>
+      cvcTierOf(a) - cvcTierOf(b) ||
+      Number(b.short) - Number(a.short) ||
+      b.head * 200 + b.uses - (a.head * 200 + a.uses) ||
+      a.term.localeCompare(b.term),
+  )
+
+const preCvcBudget = Math.max(
+  0,
+  1136 - [...pinned.values()].filter(f => f.length === 3).length,
+)
+const cvcEligible = new Set(
+  unpinnedByCvcPriority.slice(0, preCvcBudget).map(one => one.term),
+)
+
+// Reserve top Tier 1–3 English approximations in `ceiling()`, respecting the 3-letter gate
+const wantEcho = new Set<string>()
+for (const one of unpinnedByCvcPriority) {
+  const cands = approxMap.get(one.term) ?? []
+  const wantLen = cvcEligible.has(one.term)
+    ? (f: string) =>
+        f.length === 3 ||
+        (!TERM_KEYWORDS.has(one.term) && f.length === 4 && cands[0]?.tier === 1)
+    : (f: string) => f.length >= 4 && (!one.short || f.length <= 4)
+  let added = 0
+  for (const c of cands) {
+    if (c.tier <= 3 && wantLen(c.form)) {
+      wantEcho.add(c.form)
+      added++
+      if (added >= 2) break
+    }
+  }
 }
 
 const roots: Array<string> = ceiling(
@@ -308,19 +408,6 @@ const taken = new Set(pinned.values())
 
 /**
  * SHORTEST FIRST, THEN SPREAD ACROSS THE OPENING SOUND.
- *
- * Sorting by length and Tune order alone handed the twenty heaviest
- * concepts `kiC`, `keq`, `keb`, `kez`, `kef`, `kex`, `kej`, `keC`,
- * because the pins had already taken most of what opens on `m n b d
- * g p t` and the sort walked the remainder alphabetically. Every one
- * is legally distinct, and a language whose twenty commonest words
- * all begin alike is still a bad one: the opening sound is what a
- * listener keys on first.
- *
- * So the roots of each length are dealt ROUND ROBIN across their
- * opening consonant. Consecutive concepts by load then differ at the
- * front, which is where a difference is worth the most, and the run
- * stays repeatable because the deal is deterministic.
  */
 const free: Array<string> = []
 {
@@ -353,13 +440,81 @@ const free: Array<string> = []
 
 // ─── Hand them out ─────────────────────────────────────
 
-/**
- * Heaviest concept first. `head` outranks `uses` by a wide margin
- * because a heading concept is said inside every definition that
- * leans on it, so its cost is multiplied rather than counted.
- */
-const order = [...seat.values()]
-  .filter(one => !pinned.has(one.term))
+const gave = new Map<string, string>()
+for (const [concept, form] of pinned) gave.set(concept, form)
+
+const canEcho = new Set(free)
+const echoedAs = new Set<string>()
+const approxAs = new Set<string>()
+let echoed = 0
+let approximated = 0
+
+const free3Count = free.filter(f => f.length === 3).length
+const cvcWinners = unpinnedByCvcPriority.slice(0, free3Count)
+const cvcWinnerSet = new Set(cvcWinners.map(one => one.term))
+
+// Pass 1: Assign 3-letter CVC slots strictly to `cvcWinners` (Tiers 1..3 English approx first)
+for (const tier of [1, 2, 3]) {
+  for (const one of cvcWinners) {
+    if (gave.has(one.term)) continue
+    const cands = (approxMap.get(one.term) ?? []).filter(
+      c => c.tier === tier && c.form.length === 3 && canEcho.has(c.form),
+    )
+    if (!cands.length) continue
+    const pick = cands[0]!
+    gave.set(one.term, pick.form)
+    canEcho.delete(pick.form)
+    if (tier === 1) {
+      echoedAs.add(one.term)
+      echoed++
+    } else {
+      approxAs.add(one.term)
+      approximated++
+    }
+  }
+}
+
+// Non-Term `cvcWinners` with an EXACT Tier-1 4-letter echo (`cold=kold`, `flame=flem`, `spark=spark`, `spell=spel`) keep it rather than taking an unrelated CVC
+for (const one of cvcWinners) {
+  if (gave.has(one.term) || TERM_KEYWORDS.has(one.term)) continue
+  const exact4 = (approxMap.get(one.term) ?? []).find(
+    c => c.tier === 1 && c.form.length === 4 && canEcho.has(c.form),
+  )
+  if (!exact4) continue
+  gave.set(one.term, exact4.form)
+  canEcho.delete(exact4.form)
+  echoedAs.add(one.term)
+  echoed++
+}
+
+// Tier-4 3-letter near matches for remaining `cvcWinners`
+for (const one of cvcWinners) {
+  if (gave.has(one.term)) continue
+  const cands = (approxMap.get(one.term) ?? []).filter(
+    c => c.tier === 4 && c.form.length === 3 && canEcho.has(c.form),
+  )
+  if (!cands.length) continue
+  const pick = cands[0]!
+  gave.set(one.term, pick.form)
+  canEcho.delete(pick.form)
+  approxAs.add(one.term)
+  approximated++
+}
+
+// Remaining 3-letter CVC slots go to remaining `cvcWinners` (and next highest-load concepts) round-robin
+const remCvc = free.filter(f => f.length === 3 && canEcho.has(f))
+let cvcAt = 0
+for (const one of unpinnedByCvcPriority) {
+  if (gave.has(one.term)) continue
+  if (cvcAt >= remCvc.length) break
+  const form = remCvc[cvcAt++]!
+  gave.set(one.term, form)
+  canEcho.delete(form)
+}
+
+// Pass 2: Assign 4-letter+ English-sound approximations (Tiers 1..4) to all remaining concepts
+const restOrder = [...seat.values()]
+  .filter(one => !gave.has(one.term))
   .sort(
     (a, b) =>
       Number(b.short) - Number(a.short) ||
@@ -367,68 +522,46 @@ const order = [...seat.values()]
       a.term.localeCompare(b.term),
   )
 
-/**
- * THE ECHO: A ROOT SOUNDS LIKE ITS ENGLISH WORD WHERE IT CAN.
- *
- * A speaker who meets `lif` for leaf or `horn` for horn has nothing
- * to learn, so this is the cheapest vocabulary the language will ever
- * get. The pronunciations are read above, before the pool, because an
- * echo has to be seated before the distance rule the way a pin is.
- *
- * English first, and Sanskrit where English gives nothing. Not
- * Chinese or Arabic: those sound systems are far enough away that the
- * echo does not survive transcription, and a borrowed form that no
- * longer sounds like its source has bought nothing.
- */
-const gave = new Map<string, string>()
-for (const [concept, form] of pinned) gave.set(concept, form)
-
-const canEcho = new Set(free)
-let echoed = 0
-
-/** Take the echo if the sound rules and the pool both allow it. */
-const echoFor = (concept: string) => {
-  const said = sound.get(concept)
-  if (!said) return ''
-  const form = ipaToTune(said)
-  if (!form || !canEcho.has(form)) return ''
-  return form
+for (const tier of [1, 2, 3, 4]) {
+  for (const one of restOrder) {
+    if (gave.has(one.term)) continue
+    const cands = (approxMap.get(one.term) ?? [])
+      .filter(
+        c =>
+          c.tier === tier &&
+          c.form.length >= 4 &&
+          (!one.short || c.form.length <= 4) &&
+          (tier === 1 || c.form.length <= 4) &&
+          canEcho.has(c.form),
+      )
+      .sort((a, b) => a.form.length - b.form.length)
+    if (!cands.length) continue
+    const pick = cands[0]!
+    gave.set(one.term, pick.form)
+    canEcho.delete(pick.form)
+    if (tier === 1) {
+      echoedAs.add(one.term)
+      echoed++
+    } else {
+      approxAs.add(one.term)
+      approximated++
+    }
+  }
 }
 
+// Pass 3: Remaining concepts take remaining 4+ letter roots round-robin
 const missed: Array<string> = []
 const dealt: Array<string> = []
-
-/**
- * Noted as it happens, not asked again afterwards.
- *
- * `echoFor` answers whether a root is still FREE, and taking one
- * removes it, so asking a second time to build the report said no
- * every time and not one row was labelled an echo.
- */
-const echoedAs = new Set<string>()
-
-// Echoes first, so a dealt root is never spent on a concept that
-// could have kept the sound of its own word. Short-listed concepts
-// only accept echoes of four sounds or fewer.
-for (const one of order) {
-  const form = echoFor(one.term)
-  if (!form || (one.short && form.length > 4)) continue
-  gave.set(one.term, form)
-  canEcho.delete(form)
-  echoedAs.add(one.term)
-  echoed++
-}
-
 for (const one of free) if (canEcho.has(one)) dealt.push(one)
 
 let at = 0
-for (const one of order) {
+for (const one of restOrder) {
   if (gave.has(one.term)) continue
   if (at >= dealt.length) {
     missed.push(one.term)
     continue
   }
-  gave.set(one.term, dealt[at++])
+  gave.set(one.term, dealt[at++]!)
 }
 
 // ─── Write it ──────────────────────────────────────────
@@ -438,9 +571,13 @@ const why = (concept: string) =>
     ? 'pinned'
     : echoedAs.has(concept)
       ? 'echoes the english'
-      : seat.get(concept)?.short
-        ? 'holds a short form'
-        : 'by load'
+      : approxAs.has(concept)
+        ? 'approximates the english'
+        : seat.get(concept)?.short
+          ? 'holds a short form'
+          : cvcWinnerSet.has(concept)
+            ? 'core 3-letter'
+            : 'by load'
 
 const rows = [...gave.entries()].sort((a, b) => {
   const x = seat.get(a[0])
@@ -481,6 +618,7 @@ process.stdout.write(
     `    short listed  ${[...seat.values()].filter(one => one.short).length}\n` +
     `  roots free      ${free.length.toLocaleString()}\n` +
     `  echo the english${String(echoed).padStart(6)}\n` +
+    `  approx english  ${String(approximated).padStart(6)}\n` +
     `  given a form    ${gave.size.toLocaleString()}\n` +
     (missed.length ? `  NO ROOT LEFT    ${missed.length}\n` : '') +
     `\n  BY LENGTH\n\n` +
